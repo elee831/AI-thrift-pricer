@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thrift & Resale AI Pricer</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background">
+        <div class="blob blob1"></div>
+        <div class="blob blob2"></div>
+    </div>
+
+    <div class="container glass">
+        <header>
+            <h1>AI Resale Pricer</h1>
+            <p>Upload an item to predict its market value and generate an eBay/Poshmark listing instantly.</p>
+        </header>
+
+        <main>
+            <div class="left-panel">
+                <form id="pricerForm">
+                    <div class="upload-area" id="uploadArea">
+                        <input type="file" id="imageInput" accept="image/*" hidden>
+                        <div id="uploadPlaceholder">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                                <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                                <polyline points="21 15 16 10 5 21"></polyline>
+                            </svg>
+                            <p>Drag & Drop an image here<br>or <span>browse files</span></p>
+                        </div>
+                        <img id="imagePreview" src="" alt="Preview" style="display: none;">
+                    </div>
+
+                    <div class="form-row" style="display: flex; gap: 15px; margin-bottom: 15px;">
+                        <div class="form-group" style="flex: 1;">
+                            <label for="conditionSelect">Condition</label>
+                            <select id="conditionSelect" style="width: 100%; padding: 12px; border-radius: 12px; background: rgba(0,0,0,0.2); border: 1px solid var(--glass-border); color: var(--text-main); font-size: 1rem; outline: none;">
+                                <option value="Like New" style="color: black;">Like New</option>
+                                <option value="Excellent" style="color: black;">Excellent</option>
+                                <option value="Good" style="color: black;">Good</option>
+                                <option value="Fair" style="color: black;">Fair / Used</option>
+                                <option value="Poor" style="color: black;">Poor</option>
+                            </select>
+                        </div>
+                        <div class="form-group" style="flex: 1;">
+                            <label for="sizeInput">Size</label>
+                            <input type="text" id="sizeInput" placeholder="e.g. M, 10, One Size" style="width: 100%; padding: 12px; border-radius: 12px; background: rgba(0,0,0,0.2); border: 1px solid var(--glass-border); color: var(--text-main); font-size: 1rem; outline: none;">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="descriptionInput">Item Notes (Optional)</label>
+                        <textarea id="descriptionInput" placeholder="E.g., Vintage Nike hoodie, small tear on sleeve..."></textarea>
+                    </div>
+
+                    <button type="submit" id="submitBtn">
+                        <span id="btnText">Analyze & Price Item</span>
+                        <div class="loader" id="btnLoader" style="display: none;"></div>
+                    </button>
+                </form>
+            </div>
+
+            <div class="right-panel" id="resultsPanel">
+                <div class="placeholder-state" id="placeholderState">
+                    <div class="pulse-circle"></div>
+                    <p>Awaiting item data...</p>
+                </div>
+                
+                <div class="result-state" id="resultState" style="display: none;">
+                    <div class="price-card">
+                        <h3>Estimated Value</h3>
+                        <div class="price" id="predictedPrice">$0.00</div>
+                    </div>
+                    
+                    <div class="features-card">
+                        <h3>Extracted Details</h3>
+                        <div class="features-grid">
+                            <div class="feature"><span class="label">Category:</span> <span id="featCategory">-</span></div>
+                            <div class="feature"><span class="label">Brand:</span> <span id="featBrand">-</span></div>
+                            <div class="feature"><span class="label">Condition:</span> <span id="featCondition">-</span></div>
+                            <div class="feature"><span class="label">Size:</span> <span id="featSize">-</span></div>
+                        </div>
+                    </div>
+
+                    <div class="description-card">
+                        <h3>Ready-to-Post Listing</h3>
+                        <div class="desc-box">
+                            <p id="listingDesc">-</p>
+                            <button id="copyBtn" class="icon-btn" title="Copy to clipboard">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>

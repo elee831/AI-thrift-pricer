@@ -1,0 +1,3001 @@
+category,brand,condition,age_years,num_photos,seller_feedback,free_shipping,size,sale_price
+Bags,Mansur Gavriel,Good,2.7,10,466,1,9,158.78
+Shoes,Jordan,Like New,3.8,6,2433,1,XL,171.08
+Clothing,Ralph Lauren,Good,0.0,9,474,0,8,49.01
+Home & Kitchen,Vitamix,Excellent,12.3,9,3202,0,One Size,67.91
+Books,Rare Print,Like New,8.9,12,2061,0,7,26.21
+Bags,JanSport,Like New,7.2,4,1585,0,S,30.07
+Home & Kitchen,Dyson,Excellent,2.5,2,161,1,L,82.54
+Home & Kitchen,Roomba,Good,9.7,5,337,1,6,35.82
+Electronics,Nikon,Excellent,2.3,9,2062,1,7,192.72
+Shoes,New Balance,Good,0.2,7,3099,0,6,63.04
+Bags,Coach,Like New,1.4,8,804,0,6,187.29
+Shoes,Converse,Poor,5.7,5,502,0,One Size,7.83
+Shoes,Dr. Martens,Good,0.4,12,1484,1,One Size,81.01
+Bags,Tory Burch,Excellent,1.6,11,4636,1,One Size,132.41
+Shoes,New Balance,Excellent,8.0,9,3060,0,10,50.18
+Home & Kitchen,Staub,Excellent,0.4,9,3302,0,XS,97.65
+Clothing,Uniqlo,Excellent,5.1,9,1282,1,6,19.48
+Clothing,H&M,Excellent,0.8,11,3445,1,6,27.61
+Clothing,Nike,Excellent,10.7,4,1291,1,S,23.26
+Clothing,Uniqlo,Good,2.1,6,854,1,XS,20.08
+Clothing,H&M,Good,2.3,10,1733,1,L,13.54
+Clothing,Gap,Excellent,3.0,6,1930,0,XS,18.16
+Clothing,Ralph Lauren,Good,3.6,3,659,1,L,41.96
+Shoes,Vans,Good,0.6,1,1959,1,S,37.31
+Clothing,Uniqlo,Excellent,0.4,7,4061,0,One Size,31.78
+Clothing,Nike,Good,0.8,12,4548,0,9,40.77
+Clothing,Patagonia,Excellent,3.9,3,4499,0,6,52.43
+Home & Kitchen,All-Clad,Good,0.0,2,3777,0,11,113.9
+Clothing,Nike,Good,0.8,5,4911,0,6,36.39
+Clothing,Ralph Lauren,Good,3.0,6,1693,0,11,50.11
+Shoes,Jordan,Fair,1.7,5,4893,0,N/A,61.39
+Books,Paperback,Good,4.4,1,1243,1,12,4.26
+Books,Textbook,Excellent,0.0,8,3420,1,XL,16.75
+Bags,Tory Burch,Excellent,0.9,3,127,1,8,118.12
+Home & Kitchen,Lodge,Fair,0.2,2,4014,0,S,21.75
+Electronics,Apple,Fair,0.4,6,2806,1,S,176.14
+Clothing,Prada,Fair,2.1,9,4131,0,XS,81.87
+Home & Kitchen,IKEA,Fair,0.1,2,4929,1,N/A,11.09
+Home & Kitchen,Vitamix,Good,2.3,6,1715,1,N/A,81.32
+Clothing,Prada,Good,0.7,5,4869,1,L,122.5
+Home & Kitchen,Vitamix,Good,3.9,2,635,0,M,66.35
+Bags,Longchamp,Like New,0.1,5,2838,1,10,184.41
+Books,First Edition,Excellent,0.5,2,559,1,11,27.28
+Home & Kitchen,Roomba,Like New,2.5,3,2744,1,10,101.92
+Books,First Edition,Excellent,11.7,5,2959,1,XL,13.74
+Home & Kitchen,Instant Pot,Excellent,2.9,5,2849,1,8,43.65
+Electronics,Sony,Good,5.8,5,4611,0,One Size,149.73
+Bags,Coach,Good,0.4,3,3498,0,M,127.77
+Clothing,Levi's,Good,0.7,12,3373,1,M,24.3
+Electronics,Canon,Excellent,3.4,2,114,1,L,156.19
+Electronics,Dell,Excellent,8.3,8,728,0,7,69.43
+Shoes,Nike,Good,0.4,1,2143,1,12,92.13
+Books,Mass Market,Excellent,4.2,9,2914,1,XS,4.55
+Clothing,Gap,Excellent,0.3,4,395,0,M,27.79
+Bags,Fjallraven,Excellent,9.0,4,4946,1,XL,57.1
+Bags,Mansur Gavriel,Excellent,8.8,9,1062,1,8,135.05
+Electronics,Lenovo,Poor,0.2,3,732,1,S,36.41
+Home & Kitchen,Roomba,Excellent,0.8,9,2993,0,S,82.91
+Books,Vintage,Excellent,2.6,1,1365,0,N/A,14.88
+Bags,Fossil,Good,2.0,12,2214,1,8,72.73
+Shoes,Yeezy,Excellent,0.9,2,1243,0,L,182.99
+Books,Mass Market,Poor,1.4,1,823,1,XL,1.41
+Home & Kitchen,Lodge,Like New,10.5,5,4175,1,9,34.14
+Shoes,Vans,Like New,0.5,1,3486,0,XXL,61.22
+Home & Kitchen,Vitamix,Fair,0.1,12,1353,0,6,63.8
+Books,Limited Edition,Excellent,3.1,8,2745,1,10,20.31
+Bags,Tory Burch,Poor,12.9,6,2508,0,11,19.3
+Books,Rare Print,Excellent,8.1,2,4972,1,6,21.82
+Clothing,Gap,Fair,13.1,1,4948,0,7,5.44
+Shoes,Nike,Like New,0.2,12,2000,1,XL,166.67
+Home & Kitchen,Vitamix,Good,4.4,5,4809,0,XS,75.17
+Clothing,H&M,Excellent,0.7,1,4976,0,S,15.71
+Bags,JanSport,Like New,2.1,6,2165,0,S,47.88
+Books,Book Club,Excellent,0.4,7,3278,0,12,6.75
+Electronics,LG,Excellent,0.4,12,1329,0,12,102.05
+Electronics,Bose,Good,1.8,12,4637,0,M,179.38
+Clothing,Adidas,Good,1.8,1,2832,1,6,28.77
+Electronics,LG,Good,1.3,9,3445,0,L,80.12
+Bags,JanSport,Excellent,6.2,11,4188,0,11,34.34
+Books,Textbook,Like New,0.4,9,523,1,S,15.59
+Clothing,North Face,Good,0.1,9,2261,1,12,45.37
+Clothing,North Face,Fair,0.3,3,1276,0,N/A,23.94
+Home & Kitchen,Lodge,Good,2.3,2,364,1,9,32.98
+Home & Kitchen,Staub,Good,0.3,10,1906,1,7,81.83
+Books,Mass Market,Like New,1.2,7,125,1,XS,5.22
+Electronics,Sony,Good,2.0,4,4206,0,N/A,115.22
+Clothing,Ralph Lauren,Like New,1.0,6,2739,0,S,77.69
+Home & Kitchen,Instant Pot,Fair,0.0,5,1733,1,L,20.62
+Home & Kitchen,Staub,Like New,4.9,8,2870,0,M,76.98
+Bags,JanSport,Like New,1.5,12,4170,0,XXL,59.23
+Home & Kitchen,Le Creuset,Good,3.9,9,4289,0,6,128.6
+Books,Textbook,Poor,3.7,4,224,0,10,3.16
+Clothing,North Face,Good,0.3,11,2026,0,XXL,41.31
+Electronics,Asus,Excellent,3.5,4,320,1,7,83.26
+Clothing,Patagonia,Good,1.9,7,3490,1,XS,46.25
+Electronics,Dell,Good,8.4,12,1570,0,XXL,85.55
+Bags,JanSport,Fair,4.2,12,1314,1,XL,23.16
+Home & Kitchen,Cuisinart,Excellent,2.7,2,2343,1,6,47.28
+Home & Kitchen,Vitamix,Good,2.3,1,2712,1,N/A,94.68
+Shoes,Yeezy,Like New,8.4,7,1202,1,L,107.21
+Books,First Edition,Good,6.7,4,2204,1,XS,18.4
+Clothing,Nike,Good,4.3,11,1865,1,XXL,35.01
+Books,Signed Copy,Good,2.8,8,3228,1,10,31.68
+Electronics,LG,Good,5.3,10,2919,0,6,88.11
+Electronics,LG,Excellent,2.6,2,984,1,6,111.19
+Books,Limited Edition,Good,4.4,10,4146,0,6,16.2
+Clothing,Gap,Fair,0.4,5,3476,1,L,12.62
+Books,Rare Print,Good,0.7,9,4212,0,M,26.58
+Bags,Fjallraven,Fair,7.7,7,3281,1,9,26.78
+Bags,Mansur Gavriel,Like New,0.6,7,4805,1,XS,270.72
+Clothing,Uniqlo,Good,0.0,5,3120,1,L,27.89
+Home & Kitchen,IKEA,Good,0.6,7,1792,1,12,14.06
+Shoes,Puma,Good,1.3,1,4524,1,6,23.4
+Shoes,Adidas,Good,1.7,2,3293,0,N/A,67.04
+Bags,Louis Vuitton,Excellent,0.2,3,4895,1,M,489.79
+Bags,Coach,Fair,1.6,9,2806,1,One Size,109.37
+Shoes,Timberland,Like New,4.8,3,3675,1,S,73.45
+Bags,Michael Kors,Good,0.7,7,943,1,8,86.67
+Clothing,Gucci,Fair,0.4,3,1308,1,S,94.31
+Shoes,Reebok,Fair,1.4,7,4491,0,XL,25.18
+Home & Kitchen,All-Clad,Excellent,1.0,4,3577,0,6,123.6
+Shoes,Yeezy,Good,1.7,3,3280,1,6,116.99
+Electronics,Nikon,Excellent,0.5,11,2541,0,8,200.83
+Books,Book Club,Fair,2.3,10,40,1,XS,2.97
+Books,Rare Print,Good,3.8,5,341,1,7,19.78
+Electronics,Asus,Good,2.0,10,1708,0,XL,71.32
+Bags,Longchamp,Excellent,1.3,6,1386,1,XL,109.21
+Books,Book Club,Excellent,1.3,1,186,1,M,5.13
+Home & Kitchen,KitchenAid,Excellent,9.2,6,1785,1,L,64.39
+Clothing,Uniqlo,Good,1.2,10,1524,1,6,20.92
+Clothing,Levi's,Good,3.5,10,4120,1,M,24.97
+Shoes,Puma,Poor,4.7,9,3894,1,10,10.0
+Home & Kitchen,OXO,Good,3.1,1,1750,0,XXL,27.0
+Clothing,North Face,Like New,3.7,7,400,1,XL,62.9
+Home & Kitchen,Lodge,Excellent,0.4,7,4232,1,6,59.02
+Shoes,Adidas,Good,3.1,8,2667,1,S,65.91
+Shoes,Converse,Good,1.7,7,4459,0,6,41.71
+Clothing,Zara,Good,1.7,12,3521,1,8,19.59
+Electronics,LG,Fair,2.3,3,813,1,12,65.23
+Bags,Fjallraven,Good,1.6,7,4435,0,12,56.99
+Clothing,H&M,Good,1.1,2,145,1,7,12.39
+Clothing,Levi's,Excellent,0.4,11,2041,0,XL,34.9
+Shoes,Skechers,Excellent,6.3,8,10,0,S,22.49
+Books,Ex-Library,Like New,1.5,9,2800,0,6,6.12
+Home & Kitchen,Instant Pot,Like New,10.4,1,3170,0,XS,29.31
+Electronics,Samsung,Good,0.5,3,4069,0,11,115.3
+Clothing,Patagonia,Fair,5.9,11,1640,1,9,27.23
+Books,Book Club,Like New,1.6,6,3972,1,S,7.86
+Home & Kitchen,Instant Pot,Excellent,3.4,5,4688,1,11,57.81
+Electronics,Sony,Excellent,3.4,11,1996,1,XXL,198.5
+Shoes,Timberland,Excellent,0.5,9,362,1,XL,72.53
+Home & Kitchen,IKEA,Excellent,6.4,10,2808,1,One Size,22.19
+Electronics,JBL,Fair,0.8,7,3998,1,S,53.64
+Electronics,LG,Poor,3.0,2,4795,1,11,33.45
+Shoes,Jordan,Excellent,0.1,9,1247,0,10,157.76
+Books,Textbook,Fair,3.5,2,4826,1,10,6.96
+Home & Kitchen,Le Creuset,Good,1.3,10,3191,1,S,163.36
+Bags,Vera Bradley,Like New,0.1,6,3999,0,8,60.26
+Electronics,Samsung,Excellent,17.6,1,38,1,11,40.88
+Electronics,Bose,Good,1.0,1,3453,1,10,172.3
+Books,Vintage,Fair,5.8,4,1682,1,M,6.38
+Home & Kitchen,KitchenAid,Excellent,0.1,9,791,1,N/A,85.03
+Bags,Mansur Gavriel,Poor,0.6,1,3676,0,N/A,70.78
+Shoes,Skechers,Like New,7.6,3,526,1,12,15.54
+Clothing,Ralph Lauren,Excellent,2.5,9,116,0,6,54.5
+Books,Hardcover,Good,1.5,6,1567,0,7,5.93
+Clothing,Ralph Lauren,Good,0.1,6,3762,1,XS,57.19
+Home & Kitchen,Dyson,Excellent,1.3,8,4337,1,S,90.78
+Clothing,Levi's,Fair,0.3,4,917,1,XXL,21.02
+Electronics,Samsung,Like New,3.3,8,316,0,XXL,188.19
+Clothing,Gap,Good,2.8,9,715,0,S,17.5
+Shoes,Yeezy,Good,2.4,6,3385,0,N/A,137.12
+Shoes,Dr. Martens,Excellent,1.7,2,2134,0,7,60.67
+Home & Kitchen,Cuisinart,Good,6.2,5,4790,1,10,41.6
+Electronics,HP,Good,0.8,8,2920,1,10,114.42
+Books,Textbook,Like New,0.9,12,3888,0,N/A,16.36
+Electronics,Canon,Excellent,1.3,12,3453,0,6,215.8
+Clothing,Nike,Like New,1.5,4,2625,0,L,66.35
+Home & Kitchen,Roomba,Excellent,2.7,6,4732,1,11,89.44
+Clothing,H&M,Good,1.6,7,3369,1,12,14.01
+Electronics,Lenovo,Excellent,0.2,9,2365,1,11,156.28
+Clothing,Nike,Good,0.5,11,3928,0,S,24.95
+Shoes,Converse,Like New,2.7,12,4023,1,One Size,48.07
+Shoes,Jordan,Excellent,2.2,10,2891,0,XS,138.35
+Books,Signed Copy,Good,8.9,9,575,1,10,17.66
+Clothing,Prada,Fair,2.6,6,619,1,L,92.44
+Electronics,Samsung,Like New,0.8,10,2844,0,M,242.76
+Books,First Edition,Good,0.1,10,275,0,6,21.21
+Shoes,Puma,Like New,1.2,9,3249,1,XXL,57.06
+Electronics,Asus,Good,10.5,1,1014,0,XXL,37.26
+Books,Textbook,Excellent,3.3,7,2474,0,S,13.95
+Clothing,Ralph Lauren,Like New,4.8,4,3072,1,12,62.97
+Books,Vintage,Good,1.3,2,703,1,7,11.71
+Clothing,Uniqlo,Fair,1.6,4,1637,1,S,13.84
+Electronics,Nikon,Excellent,6.1,1,1367,1,One Size,109.27
+Books,Paperback,Excellent,1.8,1,735,1,10,4.94
+Home & Kitchen,Lodge,Good,0.6,10,961,1,M,40.89
+Electronics,HP,Fair,5.0,9,11,1,XL,53.97
+Bags,Michael Kors,Good,4.3,6,2545,0,9,67.24
+Shoes,New Balance,Like New,8.2,6,4882,1,11,66.22
+Bags,Tory Burch,Excellent,1.1,12,105,0,S,132.29
+Electronics,Nikon,Good,0.4,12,3654,1,XS,160.53
+Electronics,JBL,Fair,1.7,6,1798,0,10,46.78
+Shoes,Yeezy,Good,2.2,12,3976,0,N/A,136.3
+Electronics,Canon,Excellent,5.5,8,4815,0,9,139.79
+Shoes,Vans,Excellent,3.3,2,3040,1,XL,52.38
+Clothing,H&M,Fair,1.9,5,661,1,N/A,7.89
+Shoes,Reebok,Excellent,3.0,9,769,1,One Size,36.82
+Books,Hardcover,Excellent,1.7,7,4008,0,One Size,12.02
+Bags,Longchamp,Excellent,7.1,4,4839,0,L,92.76
+Shoes,Dr. Martens,Excellent,0.8,9,3046,1,XS,83.51
+Bags,Mansur Gavriel,Good,0.9,8,1585,0,10,181.0
+Books,Ex-Library,Excellent,3.3,7,2817,1,M,3.96
+Home & Kitchen,IKEA,Like New,9.8,9,4406,1,12,22.02
+Home & Kitchen,All-Clad,Fair,0.0,12,3719,0,12,71.08
+Home & Kitchen,Instant Pot,Good,4.4,1,285,1,XXL,22.0
+Home & Kitchen,KitchenAid,Good,6.0,5,2831,1,L,50.57
+Electronics,Nikon,Like New,8.3,9,2496,1,L,141.17
+Home & Kitchen,Roomba,Fair,6.2,6,1442,0,N/A,31.16
+Shoes,Timberland,Good,3.8,3,3919,1,12,43.21
+Clothing,Adidas,Like New,0.5,3,4361,0,7,35.63
+Home & Kitchen,Le Creuset,Good,4.3,4,2946,0,XXL,96.16
+Clothing,Adidas,Like New,2.0,4,536,1,11,44.51
+Bags,Michael Kors,Excellent,0.3,6,2719,1,12,114.86
+Electronics,Asus,Excellent,1.5,5,1953,1,S,125.81
+Clothing,Gucci,Excellent,0.5,9,1179,1,M,187.05
+Bags,Louis Vuitton,Good,17.1,1,2148,0,L,127.31
+Home & Kitchen,Roomba,Good,4.7,3,2139,1,One Size,43.08
+Books,Textbook,Poor,0.9,11,2293,0,XL,4.17
+Books,First Edition,Excellent,5.4,5,2385,1,L,24.74
+Clothing,H&M,Excellent,3.1,5,2355,1,XL,14.11
+Bags,Vera Bradley,Good,5.0,4,3493,1,8,34.61
+Books,First Edition,Poor,4.6,9,424,0,10,6.57
+Electronics,JBL,Excellent,4.6,12,714,1,6,79.9
+Shoes,Jordan,Good,2.9,12,3926,1,M,108.53
+Clothing,Gucci,Good,0.2,8,2711,1,L,149.37
+Books,Limited Edition,Excellent,1.1,11,4531,0,One Size,21.77
+Electronics,Dell,Good,5.3,8,1573,1,10,106.15
+Clothing,Prada,Good,2.9,2,2993,1,L,124.25
+Clothing,Patagonia,Good,0.1,2,2196,1,9,45.21
+Electronics,HP,Good,7.6,12,522,1,XS,65.19
+Bags,Longchamp,Good,8.6,4,3243,1,12,54.22
+Clothing,Prada,Poor,3.3,7,38,0,7,45.72
+Home & Kitchen,Instant Pot,Poor,4.1,7,4758,0,9,13.46
+Home & Kitchen,Dyson,Poor,8.3,2,4865,1,N/A,16.5
+Bags,Fossil,Good,2.7,8,514,1,M,55.94
+Books,Graphic Novel,Good,6.3,5,361,0,6,6.19
+Clothing,Nike,Like New,1.5,10,3562,1,XL,51.13
+Home & Kitchen,Roomba,Good,3.5,9,2547,1,8,52.47
+Electronics,Dell,Excellent,1.2,3,3895,1,8,154.02
+Bags,Michael Kors,Good,6.5,3,1828,0,XXL,47.34
+Clothing,Nike,Excellent,6.2,3,4431,1,L,40.87
+Bags,JanSport,Good,3.4,2,3259,0,XS,24.29
+Books,Mass Market,Good,3.7,4,2066,1,L,3.51
+Home & Kitchen,Roomba,Good,0.8,4,1136,0,9,59.92
+Home & Kitchen,Le Creuset,Excellent,3.0,11,398,1,12,161.26
+Bags,Mansur Gavriel,Good,9.0,5,499,1,S,108.58
+Home & Kitchen,Dyson,Excellent,2.2,3,3986,1,12,80.72
+Electronics,Sony,Excellent,1.9,4,2096,1,XL,226.49
+Home & Kitchen,Roomba,Fair,7.2,8,3384,1,7,38.92
+Home & Kitchen,IKEA,Like New,1.5,4,4643,1,6,25.77
+Bags,Herschel,Excellent,7.1,8,905,1,XXL,47.13
+Electronics,Nikon,Good,0.2,4,1719,1,S,97.78
+Home & Kitchen,KitchenAid,Good,2.4,8,3726,0,XL,77.55
+Electronics,JBL,Excellent,0.9,9,4260,0,S,104.36
+Books,Limited Edition,Excellent,1.1,5,4479,0,11,19.55
+Clothing,Levi's,Excellent,0.8,10,597,0,XS,36.83
+Home & Kitchen,Le Creuset,Good,0.3,6,2657,1,XL,92.56
+Books,Hardcover,Good,0.7,10,97,0,M,8.25
+Home & Kitchen,IKEA,Excellent,11.5,3,1854,1,One Size,14.86
+Books,Signed Copy,Good,4.3,4,2791,0,XXL,21.24
+Books,Rare Print,Good,4.2,1,4542,0,6,16.3
+Home & Kitchen,Vitamix,Fair,2.3,4,2274,1,L,45.67
+Shoes,New Balance,Excellent,0.7,12,3657,1,10,73.33
+Bags,Fjallraven,Good,3.0,7,4654,1,12,52.25
+Bags,Fossil,Good,1.1,3,2924,0,S,58.47
+Shoes,Timberland,Good,2.7,7,612,0,9,47.45
+Home & Kitchen,Dyson,Fair,0.4,11,3958,0,N/A,51.32
+Books,Graphic Novel,Like New,3.9,2,1283,0,8,8.43
+Shoes,Converse,Good,2.2,9,1939,0,12,33.09
+Home & Kitchen,Instant Pot,Poor,1.2,9,1395,0,XXL,11.96
+Shoes,Adidas,Fair,1.8,5,1154,0,12,48.02
+Electronics,Dell,Like New,0.3,1,980,1,S,143.78
+Electronics,LG,Good,2.9,6,1674,0,9,54.77
+Shoes,Nike,Like New,3.4,2,4578,0,10,96.25
+Bags,Vera Bradley,Poor,0.2,3,441,1,XXL,15.56
+Books,Paperback,Good,1.6,4,459,1,7,5.27
+Electronics,Sony,Fair,3.3,7,1466,1,6,118.01
+Home & Kitchen,Dyson,Excellent,1.4,3,3917,1,XS,90.34
+Clothing,H&M,Poor,5.2,3,2331,1,One Size,4.44
+Home & Kitchen,All-Clad,Excellent,5.3,12,4882,0,12,109.67
+Bags,JanSport,Excellent,0.1,1,3447,1,12,41.48
+Shoes,Converse,Excellent,1.1,9,67,0,S,46.89
+Clothing,Prada,Excellent,0.2,1,2479,1,M,184.25
+Shoes,Adidas,Good,3.2,4,3940,0,XS,61.84
+Clothing,Nike,Fair,0.2,1,342,1,10,25.45
+Home & Kitchen,IKEA,Good,0.4,3,2073,1,XXL,19.84
+Bags,Fjallraven,Good,0.8,7,2395,1,XXL,74.94
+Bags,Kate Spade,Good,9.0,2,2394,0,XS,57.87
+Home & Kitchen,All-Clad,Like New,0.1,6,729,0,M,114.29
+Bags,Longchamp,Poor,1.2,1,4962,1,M,32.65
+Clothing,Gap,Fair,0.2,8,4650,0,XS,8.81
+Electronics,Lenovo,Fair,2.5,10,2429,1,6,71.54
+Books,Paperback,Fair,2.6,7,4492,0,12,3.32
+Shoes,Puma,Like New,1.0,1,3239,1,10,46.45
+Books,Mass Market,Good,1.1,10,987,0,6,4.14
+Clothing,Uniqlo,Like New,3.8,7,3760,0,S,31.27
+Clothing,Nike,Excellent,0.4,12,935,0,XS,39.97
+Bags,Longchamp,Excellent,4.2,2,3868,0,S,112.82
+Home & Kitchen,KitchenAid,Like New,0.4,7,770,0,9,117.8
+Books,Hardcover,Good,5.3,8,4008,1,M,6.62
+Electronics,Dell,Like New,2.5,9,1431,0,10,155.55
+Books,Textbook,Fair,1.6,7,2120,1,8,6.37
+Shoes,New Balance,Fair,7.5,7,359,0,8,26.58
+Shoes,Dr. Martens,Like New,1.5,8,4774,1,10,78.96
+Clothing,Levi's,Fair,1.2,10,913,0,9,16.92
+Shoes,Puma,Excellent,3.4,5,929,0,6,32.31
+Bags,Louis Vuitton,Like New,2.0,8,3415,1,9,676.96
+Books,Signed Copy,Like New,0.7,11,1257,1,XXL,44.18
+Home & Kitchen,Lodge,Fair,0.4,10,123,1,One Size,29.64
+Home & Kitchen,Cuisinart,Poor,2.4,11,1936,1,XXL,16.3
+Clothing,Zara,Excellent,0.9,7,946,1,S,22.72
+Books,Paperback,Excellent,2.1,12,1556,0,One Size,6.07
+Books,Paperback,Excellent,5.1,4,3170,0,6,5.83
+Home & Kitchen,All-Clad,Good,1.9,7,2567,1,XS,102.81
+Shoes,Converse,Good,1.3,12,2293,1,9,40.69
+Bags,Tory Burch,Good,1.0,10,882,1,10,120.8
+Electronics,Bose,Excellent,0.7,8,2454,1,9,229.41
+Clothing,H&M,Good,6.0,11,4177,1,N/A,13.02
+Books,Paperback,Excellent,0.3,4,2384,0,6,8.2
+Shoes,Jordan,Excellent,0.1,7,2767,0,XXL,168.9
+Home & Kitchen,Lodge,Like New,1.1,12,3752,1,6,70.9
+Home & Kitchen,All-Clad,Good,14.0,2,2311,0,6,43.66
+Clothing,Adidas,Like New,8.3,12,200,0,L,33.77
+Shoes,Adidas,Like New,1.5,2,413,1,9,82.28
+Bags,Coach,Like New,0.3,6,2422,0,10,183.59
+Home & Kitchen,IKEA,Like New,3.7,8,2158,1,S,26.61
+Home & Kitchen,OXO,Excellent,7.1,7,1588,0,XS,25.15
+Clothing,Adidas,Like New,0.7,3,1304,1,XS,48.96
+Electronics,JBL,Fair,2.4,4,159,1,S,43.28
+Bags,Michael Kors,Excellent,1.0,4,1228,0,6,97.54
+Home & Kitchen,KitchenAid,Like New,3.0,11,1264,1,8,85.47
+Electronics,HP,Good,0.2,2,2437,1,7,95.98
+Clothing,Uniqlo,Fair,2.5,2,818,1,XS,12.29
+Home & Kitchen,OXO,Poor,0.3,10,470,1,XS,10.32
+Books,Vintage,Fair,0.6,8,522,0,N/A,9.45
+Clothing,Patagonia,Like New,4.6,12,1316,1,XL,43.21
+Clothing,H&M,Good,0.7,3,4968,1,7,14.09
+Books,Hardcover,Good,1.6,2,4744,0,9,8.4
+Bags,Herschel,Good,1.0,8,775,0,S,54.08
+Shoes,Skechers,Poor,0.2,12,4917,1,L,11.47
+Home & Kitchen,Lodge,Good,0.3,10,4653,1,XXL,44.59
+Electronics,HP,Good,8.9,3,386,1,XS,57.36
+Books,Book Club,Fair,0.1,10,2277,0,One Size,3.43
+Bags,Louis Vuitton,Good,11.2,11,3764,1,N/A,261.28
+Home & Kitchen,Roomba,Like New,1.0,1,4025,1,7,91.65
+Home & Kitchen,IKEA,Like New,1.1,4,972,0,N/A,24.63
+Clothing,Gucci,Good,1.8,6,643,0,11,148.86
+Clothing,Zara,Good,1.9,12,1241,0,6,17.03
+Bags,Fossil,Excellent,0.8,12,3270,1,8,95.74
+Clothing,North Face,Excellent,1.0,5,3431,0,N/A,47.3
+Clothing,Nike,Excellent,3.9,9,2606,1,12,46.91
+Electronics,JBL,Like New,0.0,4,2295,1,S,126.98
+Books,Ex-Library,Good,0.2,6,3645,0,S,3.08
+Home & Kitchen,Lodge,Excellent,1.8,3,1116,1,11,40.31
+Home & Kitchen,All-Clad,Excellent,9.1,8,2493,0,9,90.0
+Books,Rare Print,Fair,0.6,6,885,1,XXL,16.0
+Shoes,Adidas,Good,1.5,2,929,0,11,54.2
+Electronics,Canon,Good,1.1,1,4282,0,S,126.75
+Clothing,Adidas,Like New,1.3,12,4009,0,XL,61.29
+Electronics,Asus,Excellent,2.2,11,2837,1,7,126.48
+Books,Ex-Library,Fair,0.5,7,666,0,XS,2.1
+Clothing,Gucci,Excellent,1.5,5,1629,0,XS,131.23
+Clothing,Zara,Poor,1.5,5,3162,1,XS,6.29
+Electronics,Apple,Excellent,7.5,4,4410,1,7,283.02
+Clothing,Nike,Good,1.7,3,660,1,8,27.2
+Shoes,New Balance,Like New,1.7,7,4647,1,12,87.4
+Electronics,Bose,Excellent,0.9,3,4207,0,10,245.38
+Home & Kitchen,All-Clad,Excellent,1.0,3,2468,1,N/A,128.81
+Books,Signed Copy,Good,4.4,10,3075,1,7,27.27
+Clothing,Gucci,Like New,1.0,5,4958,1,12,286.38
+Bags,Fossil,Excellent,3.9,8,3156,1,M,84.26
+Shoes,Jordan,Good,10.2,6,4082,0,N/A,80.15
+Electronics,Samsung,Fair,5.1,11,205,1,9,73.88
+Home & Kitchen,Cuisinart,Poor,4.2,5,309,0,XS,11.82
+Electronics,JBL,Like New,0.9,9,976,0,8,83.99
+Home & Kitchen,All-Clad,Excellent,8.9,9,2964,0,XS,107.78
+Bags,Louis Vuitton,Fair,5.3,8,3854,0,9,332.93
+Home & Kitchen,Le Creuset,Like New,0.4,9,3664,1,7,194.33
+Home & Kitchen,Cuisinart,Poor,5.8,1,1099,0,11,11.01
+Clothing,Levi's,Excellent,0.5,4,368,1,L,32.08
+Clothing,Zara,Excellent,0.8,11,2972,0,7,23.18
+Clothing,Levi's,Good,1.7,5,3407,0,11,25.04
+Bags,Vera Bradley,Excellent,6.2,3,4408,0,One Size,41.82
+Home & Kitchen,OXO,Fair,5.7,7,4690,0,L,15.81
+Clothing,Ralph Lauren,Excellent,1.1,11,139,0,XS,64.16
+Books,Rare Print,Fair,2.8,8,3104,1,7,13.07
+Electronics,Lenovo,Fair,3.1,6,2438,0,12,70.02
+Shoes,Jordan,Good,13.9,8,2761,0,6,51.59
+Clothing,Zara,Poor,0.4,9,1988,1,L,6.53
+Clothing,Levi's,Excellent,1.5,11,2434,1,7,39.67
+Electronics,HP,Poor,2.8,7,4314,1,XXL,44.11
+Bags,Mansur Gavriel,Excellent,3.6,3,4691,1,S,222.95
+Home & Kitchen,All-Clad,Good,0.9,2,4508,1,M,107.85
+Electronics,Nikon,Excellent,8.7,6,2994,0,9,129.13
+Home & Kitchen,All-Clad,Like New,3.0,4,816,1,M,146.87
+Clothing,North Face,Excellent,5.5,10,175,0,8,42.33
+Shoes,Vans,Good,7.4,12,4462,1,11,34.45
+Shoes,Dr. Martens,Excellent,16.8,12,3856,1,7,31.16
+Clothing,Adidas,Fair,4.0,1,4164,1,S,16.06
+Shoes,Adidas,Good,2.8,11,1551,1,One Size,71.81
+Shoes,Vans,Fair,2.4,3,1993,1,One Size,27.34
+Shoes,Timberland,Like New,1.4,9,2556,0,7,84.52
+Clothing,Gap,Fair,0.1,11,2817,0,9,12.48
+Shoes,Skechers,Fair,2.1,2,1358,1,S,15.91
+Electronics,Nikon,Excellent,2.7,7,3644,1,6,177.98
+Bags,Vera Bradley,Like New,4.3,6,120,1,XXL,50.04
+Clothing,North Face,Fair,4.1,3,2668,0,M,21.22
+Shoes,Vans,Excellent,1.1,12,2330,1,One Size,66.19
+Electronics,Bose,Fair,5.3,7,3935,0,12,85.61
+Electronics,Apple,Good,8.5,1,1236,0,XXL,166.68
+Home & Kitchen,All-Clad,Fair,3.4,1,2942,0,11,73.86
+Books,Graphic Novel,Excellent,3.6,7,3318,1,S,11.99
+Home & Kitchen,Dyson,Good,1.3,11,498,1,8,74.27
+Bags,Kate Spade,Excellent,2.2,12,2253,1,N/A,119.31
+Home & Kitchen,IKEA,Good,12.9,9,3360,1,M,8.68
+Shoes,Reebok,Excellent,4.2,2,4236,0,S,35.06
+Books,Graphic Novel,Like New,3.5,7,1348,0,M,13.39
+Electronics,Apple,Poor,4.5,1,250,1,N/A,74.49
+Electronics,Asus,Fair,3.9,9,2679,0,11,53.68
+Clothing,Gap,Fair,2.0,3,3816,1,11,11.86
+Books,Paperback,Like New,1.6,9,1255,1,S,8.22
+Home & Kitchen,Dyson,Excellent,2.3,4,3406,1,7,89.61
+Books,Textbook,Excellent,17.6,11,1769,1,M,5.08
+Shoes,Jordan,Good,2.8,7,2621,1,10,117.54
+Shoes,Puma,Excellent,5.3,1,670,0,11,31.33
+Clothing,Nike,Good,2.6,5,3439,0,One Size,35.58
+Shoes,Converse,Excellent,3.7,11,4678,0,N/A,49.47
+Bags,Fossil,Good,7.2,7,990,0,8,44.33
+Home & Kitchen,Lodge,Excellent,1.6,11,53,1,6,49.93
+Shoes,Dr. Martens,Excellent,0.7,12,649,1,N/A,95.15
+Electronics,Asus,Excellent,1.8,1,383,1,7,105.22
+Shoes,Jordan,Good,0.8,12,3988,0,11,137.3
+Electronics,Lenovo,Good,5.2,7,2934,1,L,91.04
+Electronics,Dell,Good,0.5,8,768,1,XXL,116.26
+Home & Kitchen,KitchenAid,Good,1.7,11,3575,1,11,64.36
+Books,Textbook,Like New,4.1,1,1205,0,XXL,14.45
+Books,Ex-Library,Like New,1.9,1,2850,1,9,4.19
+Books,Paperback,Excellent,0.0,12,2850,1,N/A,9.09
+Bags,Herschel,Fair,2.9,3,514,0,XL,31.4
+Books,Ex-Library,Excellent,0.2,3,2730,0,11,3.48
+Shoes,Yeezy,Fair,7.9,7,2587,1,9,65.87
+Books,Paperback,Excellent,2.0,6,2217,0,7,7.19
+Books,Hardcover,Excellent,6.0,8,1098,1,XL,8.65
+Clothing,Uniqlo,Good,3.1,10,917,1,One Size,16.59
+Bags,Fossil,Good,3.3,2,3475,0,XS,54.42
+Shoes,Puma,Good,1.8,4,2690,0,8,24.04
+Books,First Edition,Excellent,7.6,10,1610,0,6,20.29
+Shoes,Jordan,Good,0.2,10,4735,0,One Size,127.4
+Books,Book Club,Fair,0.7,5,3327,0,M,3.31
+Shoes,Vans,Excellent,3.5,7,1230,0,12,44.04
+Books,Graphic Novel,Excellent,3.3,10,924,1,9,9.02
+Electronics,Samsung,Excellent,0.6,11,2323,1,6,160.51
+Shoes,Timberland,Excellent,0.1,10,4134,1,L,71.32
+Books,Signed Copy,Excellent,5.0,2,4261,0,N/A,26.64
+Shoes,Skechers,Good,0.5,6,1289,1,12,21.42
+Shoes,Skechers,Excellent,2.0,1,3136,1,N/A,31.21
+Books,Limited Edition,Excellent,0.6,9,687,1,10,20.01
+Clothing,North Face,Excellent,2.3,7,2896,0,6,45.54
+Electronics,Nikon,Good,2.0,3,226,0,One Size,103.72
+Bags,Mansur Gavriel,Good,0.4,1,2032,1,M,159.27
+Home & Kitchen,Dyson,Excellent,2.4,9,2892,0,XXL,110.58
+Home & Kitchen,OXO,Excellent,1.0,12,1666,1,S,42.51
+Home & Kitchen,OXO,Good,1.4,6,1229,1,8,30.75
+Shoes,Puma,Excellent,3.9,5,307,0,7,30.78
+Bags,Herschel,Good,4.2,10,275,1,XS,33.88
+Home & Kitchen,Cuisinart,Good,1.3,1,3129,1,9,41.82
+Shoes,Yeezy,Like New,4.4,7,3073,0,N/A,165.79
+Clothing,Gucci,Fair,1.4,2,2828,0,12,79.86
+Shoes,Vans,Good,1.9,12,4660,1,L,40.1
+Home & Kitchen,Le Creuset,Fair,7.9,1,1067,1,S,49.22
+Bags,Louis Vuitton,Good,7.4,8,71,0,10,232.94
+Clothing,Uniqlo,Fair,1.5,11,2662,1,XS,16.04
+Books,Vintage,Fair,7.9,6,4709,1,M,5.99
+Home & Kitchen,OXO,Good,0.8,11,816,1,S,32.18
+Bags,Mansur Gavriel,Good,3.4,6,1051,0,One Size,141.39
+Books,Paperback,Good,1.3,1,3747,0,L,5.28
+Bags,Herschel,Excellent,4.7,12,1378,1,6,73.16
+Shoes,Skechers,Excellent,1.3,8,2656,0,6,28.48
+Home & Kitchen,IKEA,Excellent,0.8,8,3358,1,12,25.87
+Books,Rare Print,Fair,0.6,8,3049,0,L,16.63
+Shoes,Timberland,Fair,4.2,1,270,1,7,29.89
+Books,Mass Market,Excellent,1.5,2,4235,0,One Size,4.29
+Home & Kitchen,All-Clad,Good,8.5,5,4947,0,XXL,63.8
+Books,First Edition,Like New,3.4,10,249,1,N/A,25.58
+Clothing,North Face,Good,7.0,12,1326,1,9,33.95
+Electronics,Dell,Fair,2.5,7,191,0,S,68.52
+Shoes,Converse,Like New,0.2,5,4538,0,11,57.07
+Books,Rare Print,Fair,4.6,8,2866,0,10,13.83
+Books,Book Club,Good,2.5,6,731,0,7,3.63
+Electronics,Dell,Excellent,0.5,4,1611,1,XXL,151.71
+Clothing,Patagonia,Good,1.3,5,1232,1,M,34.48
+Books,Limited Edition,Excellent,0.2,6,2649,1,XXL,18.77
+Home & Kitchen,Vitamix,Excellent,1.4,6,3580,1,XS,85.34
+Books,Limited Edition,Fair,0.4,6,406,1,8,10.77
+Home & Kitchen,Dyson,Good,2.9,4,4621,0,One Size,68.32
+Bags,Herschel,Good,4.5,12,2466,1,M,51.72
+Electronics,Asus,Fair,2.8,1,3398,1,XS,43.99
+Shoes,Vans,Excellent,3.4,5,4558,1,L,47.98
+Home & Kitchen,Cuisinart,Excellent,0.6,2,4866,1,6,64.39
+Shoes,Dr. Martens,Excellent,5.4,7,3575,1,One Size,72.58
+Shoes,Reebok,Excellent,0.1,5,2780,1,S,53.13
+Shoes,Yeezy,Fair,2.3,10,2541,1,11,95.88
+Electronics,Canon,Good,1.0,10,1235,1,6,149.68
+Shoes,New Balance,Fair,3.7,4,1475,1,M,37.56
+Home & Kitchen,Vitamix,Fair,1.5,7,778,1,8,54.73
+Shoes,Dr. Martens,Good,3.2,1,840,1,M,43.32
+Bags,Herschel,Excellent,0.5,8,2415,1,8,77.56
+Home & Kitchen,Lodge,Like New,1.5,7,1960,1,M,48.21
+Shoes,Puma,Like New,5.4,7,3792,1,S,42.21
+Bags,Fjallraven,Excellent,0.2,11,783,0,S,87.3
+Home & Kitchen,All-Clad,Good,1.1,10,75,1,L,99.82
+Home & Kitchen,KitchenAid,Like New,2.3,8,1902,1,N/A,108.0
+Home & Kitchen,Staub,Fair,0.8,8,1827,0,XL,54.01
+Electronics,Bose,Good,1.2,12,925,1,12,113.18
+Shoes,Vans,Good,2.4,10,3092,0,9,38.96
+Bags,Michael Kors,Good,1.3,2,2965,1,S,93.84
+Books,Book Club,Good,0.9,6,691,0,L,3.62
+Clothing,Gucci,Like New,3.1,4,3406,0,7,164.15
+Books,Signed Copy,Good,2.3,6,1977,1,10,26.63
+Electronics,JBL,Excellent,2.1,4,1170,1,N/A,93.9
+Books,Paperback,Poor,4.4,11,1907,1,S,2.41
+Bags,JanSport,Good,5.7,7,244,1,6,25.58
+Bags,Herschel,Like New,5.1,1,4042,0,XS,67.22
+Bags,Tory Burch,Good,0.9,8,1131,1,9,99.19
+Electronics,LG,Good,2.8,2,2077,1,10,80.27
+Clothing,North Face,Good,0.8,8,1384,0,N/A,47.63
+Shoes,Puma,Good,1.3,10,3672,0,6,33.02
+Clothing,Ralph Lauren,Like New,2.9,9,3809,0,One Size,66.65
+Bags,Michael Kors,Excellent,1.1,9,526,0,10,125.12
+Bags,Herschel,Good,0.2,5,1751,1,8,44.02
+Bags,Michael Kors,Good,4.6,4,4535,0,XS,66.29
+Books,Signed Copy,Good,2.6,7,479,0,9,22.8
+Shoes,Yeezy,Like New,3.9,1,3213,1,12,189.38
+Bags,Louis Vuitton,Fair,7.5,2,2156,0,One Size,208.27
+Shoes,Nike,Like New,1.2,12,4178,1,12,158.46
+Books,Book Club,Fair,6.9,6,1534,1,XXL,2.14
+Clothing,Nike,Like New,0.3,7,4078,0,9,46.65
+Books,Textbook,Fair,16.3,3,2240,1,XL,2.42
+Books,Signed Copy,Good,1.1,3,3744,0,M,20.92
+Books,Book Club,Like New,2.6,4,3144,0,M,7.34
+Books,Book Club,Excellent,0.1,6,1499,1,XL,5.95
+Books,Textbook,Excellent,0.8,8,857,1,8,12.66
+Clothing,Nike,Good,5.4,3,4875,1,One Size,25.26
+Home & Kitchen,Staub,Good,5.1,6,2657,1,XXL,64.42
+Electronics,Asus,Fair,5.0,11,3957,0,One Size,44.89
+Shoes,Yeezy,Good,0.6,10,1893,0,9,143.39
+Books,Limited Edition,Fair,11.1,6,3637,1,XXL,7.51
+Bags,Mansur Gavriel,Fair,3.4,10,2570,1,7,105.3
+Bags,Mansur Gavriel,Poor,1.4,6,2829,1,12,61.69
+Bags,Louis Vuitton,Like New,0.4,4,3164,0,12,607.82
+Electronics,LG,Good,1.8,4,505,1,One Size,81.61
+Clothing,North Face,Good,0.4,1,1192,1,7,46.72
+Home & Kitchen,Staub,Excellent,0.4,5,1211,1,XS,132.97
+Bags,Mansur Gavriel,Good,0.7,7,4552,1,6,203.88
+Electronics,Bose,Like New,2.5,9,507,0,M,209.44
+Shoes,Puma,Excellent,2.9,7,4399,1,One Size,32.52
+Home & Kitchen,Staub,Good,7.4,4,692,1,11,57.29
+Clothing,North Face,Poor,1.2,6,4677,0,6,17.48
+Home & Kitchen,Instant Pot,Like New,6.8,10,1547,0,9,29.67
+Clothing,Gap,Like New,5.1,1,746,1,N/A,18.75
+Bags,Fossil,Like New,0.6,2,1771,0,8,87.27
+Clothing,Ralph Lauren,Like New,5.2,4,890,0,XS,53.23
+Electronics,Asus,Fair,1.9,7,3256,1,9,58.19
+Home & Kitchen,Roomba,Good,0.7,7,4528,0,11,65.67
+Books,Ex-Library,Excellent,5.4,11,3878,1,One Size,4.2
+Books,Book Club,Excellent,0.6,12,28,1,XXL,6.48
+Books,Paperback,Fair,0.9,10,339,1,M,3.64
+Books,Paperback,Like New,2.6,3,3567,1,12,8.05
+Books,Mass Market,Like New,8.8,8,2999,1,S,3.6
+Bags,Fjallraven,Like New,0.4,9,419,1,9,108.82
+Clothing,Zara,Fair,0.3,12,2705,0,N/A,14.61
+Clothing,Ralph Lauren,Good,1.6,9,4563,0,L,54.01
+Home & Kitchen,Instant Pot,Like New,0.6,2,1089,0,11,52.28
+Electronics,Asus,Like New,1.0,9,3510,0,M,151.41
+Home & Kitchen,Dyson,Good,2.0,1,4658,0,XXL,55.77
+Home & Kitchen,Vitamix,Excellent,3.9,12,1979,0,M,105.86
+Home & Kitchen,Le Creuset,Poor,6.6,3,1191,1,11,33.32
+Home & Kitchen,Roomba,Good,0.2,12,4079,0,11,63.68
+Shoes,Puma,Excellent,1.3,11,3729,0,XS,36.16
+Books,Rare Print,Excellent,1.1,12,3159,0,6,30.32
+Bags,Mansur Gavriel,Excellent,3.6,9,2580,0,11,157.82
+Books,First Edition,Like New,0.9,5,1627,0,7,29.71
+Clothing,Gap,Fair,0.8,6,1098,0,6,9.87
+Shoes,Yeezy,Good,0.2,3,4241,0,L,145.73
+Home & Kitchen,Le Creuset,Excellent,0.1,12,3197,0,7,123.84
+Electronics,Sony,Fair,2.8,6,2888,0,M,99.0
+Electronics,Samsung,Excellent,2.7,5,1514,1,8,155.74
+Electronics,Nikon,Excellent,1.0,4,4476,0,N/A,196.88
+Books,Rare Print,Excellent,0.9,3,3332,0,S,26.25
+Electronics,Bose,Poor,3.8,9,66,1,12,41.54
+Bags,JanSport,Like New,2.2,6,571,1,6,40.1
+Books,Graphic Novel,Excellent,1.4,5,4086,1,N/A,10.88
+Clothing,Zara,Poor,1.7,12,1129,0,M,6.9
+Electronics,Sony,Excellent,3.1,5,1850,1,12,208.93
+Clothing,Nike,Good,1.2,3,2917,0,12,29.55
+Shoes,Nike,Like New,2.0,8,3655,1,L,177.59
+Books,Graphic Novel,Fair,4.3,9,4613,0,One Size,4.64
+Home & Kitchen,All-Clad,Like New,3.3,11,3454,1,S,150.53
+Books,Textbook,Good,4.2,8,1811,1,XXL,9.75
+Shoes,Yeezy,Like New,3.7,8,1335,0,M,181.38
+Shoes,Nike,Good,5.7,12,3158,1,9,76.26
+Electronics,Dell,Good,1.5,5,382,1,XL,97.3
+Home & Kitchen,Le Creuset,Excellent,0.4,2,1073,1,S,159.15
+Home & Kitchen,Staub,Good,3.0,8,3662,1,N/A,84.09
+Home & Kitchen,Cuisinart,Good,11.2,12,2381,1,S,32.35
+Electronics,HP,Good,0.1,9,4645,1,9,111.9
+Home & Kitchen,All-Clad,Good,1.6,5,4852,0,XL,92.5
+Electronics,JBL,Good,0.4,10,2550,0,XL,87.13
+Clothing,Gucci,Fair,0.9,3,3236,1,XL,103.69
+Electronics,Nikon,Like New,2.4,6,2721,1,XXL,219.47
+Clothing,Levi's,Good,1.1,2,1706,0,XS,23.95
+Bags,Longchamp,Like New,0.1,6,2365,1,One Size,151.03
+Clothing,Prada,Fair,1.3,5,170,0,8,78.75
+Clothing,Zara,Fair,0.0,10,4961,1,M,13.07
+Home & Kitchen,Dyson,Good,6.5,1,51,0,11,49.26
+Books,Ex-Library,Excellent,0.0,12,2738,1,L,4.42
+Shoes,Jordan,Good,1.0,3,4669,1,XXL,100.66
+Shoes,Vans,Fair,4.0,10,2657,0,12,25.54
+Clothing,Gap,Excellent,0.5,8,1301,0,One Size,21.36
+Shoes,Dr. Martens,Like New,7.2,1,4915,0,XXL,62.77
+Bags,Mansur Gavriel,Fair,0.0,12,4160,0,9,124.42
+Clothing,Patagonia,Fair,11.9,5,3398,1,S,13.93
+Home & Kitchen,Roomba,Good,3.6,2,124,1,10,36.95
+Home & Kitchen,Dyson,Good,3.1,6,4846,1,XXL,64.83
+Clothing,Gucci,Poor,0.7,12,26,1,N/A,56.97
+Bags,Herschel,Excellent,8.9,2,1590,0,One Size,36.75
+Books,Ex-Library,Good,3.0,2,2728,0,M,3.56
+Electronics,Samsung,Fair,5.1,4,1759,0,8,75.48
+Bags,Tory Burch,Excellent,0.4,10,4078,1,10,134.75
+Clothing,Uniqlo,Good,0.6,11,4593,1,N/A,27.74
+Home & Kitchen,Lodge,Excellent,0.2,5,2223,1,XXL,42.39
+Clothing,Prada,Like New,1.1,1,4823,0,S,142.66
+Clothing,Nike,Fair,0.5,8,3001,0,XL,22.97
+Electronics,Lenovo,Excellent,0.3,1,2321,0,L,115.78
+Clothing,Levi's,Like New,0.0,11,4654,0,7,48.37
+Books,Book Club,Good,0.8,3,2905,0,7,3.62
+Clothing,Zara,Fair,0.6,1,2857,0,10,12.08
+Clothing,Ralph Lauren,Fair,1.3,11,4662,0,6,45.07
+Books,Textbook,Excellent,0.2,10,2511,1,6,17.61
+Books,Graphic Novel,Excellent,3.0,7,3304,1,8,9.63
+Electronics,Nikon,Good,0.7,4,67,0,9,103.05
+Electronics,Asus,Good,6.8,12,3661,1,S,72.82
+Bags,JanSport,Like New,11.4,7,1299,0,M,34.5
+Bags,JanSport,Good,11.1,3,2721,0,12,17.07
+Shoes,Jordan,Good,1.5,7,4575,0,XXL,100.41
+Bags,Mansur Gavriel,Fair,0.3,7,442,0,N/A,91.68
+Books,Vintage,Like New,0.5,6,4500,0,7,21.2
+Shoes,Jordan,Fair,3.3,3,4726,0,12,58.88
+Home & Kitchen,KitchenAid,Like New,3.9,1,962,1,M,93.82
+Clothing,Ralph Lauren,Like New,0.6,2,4309,0,S,79.41
+Clothing,North Face,Good,0.6,3,3338,0,N/A,42.15
+Bags,Fjallraven,Excellent,1.0,12,3380,0,XL,82.58
+Books,Ex-Library,Excellent,3.2,6,853,0,S,3.83
+Home & Kitchen,Roomba,Fair,1.5,9,4505,0,XXL,41.09
+Electronics,Lenovo,Like New,0.2,3,241,1,M,152.24
+Electronics,Canon,Poor,2.2,5,2086,1,9,54.35
+Bags,Vera Bradley,Excellent,0.7,9,3865,1,One Size,66.02
+Electronics,Nikon,Like New,5.4,7,4384,0,S,172.35
+Bags,Kate Spade,Fair,1.3,2,2669,1,6,61.07
+Books,Mass Market,Excellent,1.6,1,138,0,8,4.07
+Clothing,Nike,Fair,3.5,3,953,0,XXL,21.12
+Clothing,Ralph Lauren,Fair,0.2,8,4152,1,8,32.43
+Books,Paperback,Fair,2.5,10,3326,1,9,4.11
+Bags,Vera Bradley,Good,5.9,12,4377,0,10,37.22
+Bags,Fjallraven,Excellent,6.4,5,3401,0,7,53.99
+Books,Hardcover,Fair,1.9,7,2971,0,N/A,4.81
+Home & Kitchen,Le Creuset,Excellent,3.6,5,3734,1,11,151.61
+Books,First Edition,Poor,0.7,7,2682,1,11,8.32
+Bags,Vera Bradley,Excellent,1.1,1,1755,1,XL,55.59
+Home & Kitchen,Cuisinart,Excellent,5.3,5,2529,0,11,45.86
+Electronics,LG,Fair,1.0,1,4166,0,6,34.56
+Books,Paperback,Excellent,4.8,6,2446,1,M,5.64
+Home & Kitchen,Cuisinart,Fair,0.1,4,4310,1,L,32.61
+Books,Paperback,Good,5.7,11,4002,1,7,5.72
+Bags,Fjallraven,Like New,0.8,12,2729,0,L,93.38
+Books,Hardcover,Good,0.6,10,2415,0,6,9.7
+Electronics,Apple,Excellent,4.8,4,432,1,L,282.94
+Electronics,Apple,Good,3.2,8,2607,1,S,260.69
+Electronics,Nikon,Good,6.0,4,4573,1,L,127.38
+Shoes,Jordan,Good,6.0,2,587,1,6,83.49
+Electronics,Lenovo,Excellent,0.2,7,164,1,XS,130.22
+Electronics,Dell,Fair,1.1,2,4157,1,L,73.61
+Clothing,Ralph Lauren,Like New,1.4,2,4150,0,8,86.66
+Clothing,Gucci,Fair,1.9,6,1467,0,XL,89.82
+Home & Kitchen,Instant Pot,Good,0.2,1,4164,1,12,33.96
+Bags,JanSport,Excellent,0.1,4,445,1,XS,45.23
+Electronics,LG,Good,7.8,8,3309,1,L,63.52
+Home & Kitchen,Dyson,Fair,0.9,5,4114,1,XS,59.78
+Shoes,Dr. Martens,Excellent,3.9,6,4076,1,L,69.28
+Bags,Coach,Excellent,10.2,7,372,0,One Size,96.07
+Shoes,New Balance,Good,2.5,10,314,1,XS,58.51
+Shoes,Adidas,Excellent,3.5,1,4518,0,XXL,92.59
+Bags,JanSport,Excellent,11.4,5,203,0,11,26.91
+Clothing,Nike,Good,3.6,2,1961,0,10,28.24
+Shoes,New Balance,Excellent,3.7,5,2480,0,8,45.88
+Shoes,Puma,Excellent,0.6,6,1903,0,9,43.12
+Clothing,Zara,Fair,2.6,2,1425,1,9,11.92
+Clothing,Uniqlo,Good,0.4,3,2594,0,12,21.47
+Bags,Fjallraven,Fair,0.5,6,3230,1,L,43.83
+Books,Textbook,Like New,5.2,9,1158,1,10,14.52
+Electronics,HP,Good,2.2,2,4681,1,10,95.66
+Electronics,Apple,Excellent,3.4,3,2042,1,One Size,311.39
+Books,Ex-Library,Excellent,1.5,6,3428,1,M,4.28
+Shoes,Jordan,Good,0.4,12,3164,1,One Size,136.73
+Electronics,Lenovo,Good,0.9,3,324,0,7,80.28
+Shoes,New Balance,Like New,6.0,8,954,1,L,57.93
+Bags,Fjallraven,Good,5.9,11,1767,1,XS,47.77
+Clothing,Zara,Like New,1.6,4,4266,0,XXL,27.99
+Shoes,Skechers,Excellent,3.9,4,3686,0,7,22.72
+Clothing,Adidas,Good,2.3,10,3957,0,11,37.96
+Books,Limited Edition,Good,3.8,3,3783,1,11,14.85
+Books,Hardcover,Fair,0.4,4,2488,1,7,4.55
+Books,Book Club,Excellent,1.1,6,1189,0,XXL,5.68
+Bags,Fjallraven,Excellent,0.1,8,3748,0,XS,104.33
+Electronics,HP,Like New,6.0,3,4574,1,N/A,85.3
+Electronics,LG,Good,4.8,1,2063,1,M,88.95
+Books,Rare Print,Excellent,7.2,12,2790,0,6,18.87
+Books,Book Club,Excellent,2.9,10,2175,1,N/A,5.25
+Bags,Coach,Poor,1.8,3,1928,0,XXL,34.84
+Books,Ex-Library,Excellent,18.2,3,4124,0,XS,1.22
+Home & Kitchen,KitchenAid,Like New,5.2,2,2170,0,M,69.21
+Shoes,Skechers,Poor,7.3,6,595,1,M,6.8
+Clothing,Zara,Good,4.6,10,3185,1,XXL,16.81
+Books,First Edition,Excellent,7.4,3,969,0,8,21.18
+Home & Kitchen,IKEA,Like New,1.3,11,1280,1,M,31.46
+Bags,JanSport,Poor,2.0,2,437,0,8,9.61
+Home & Kitchen,All-Clad,Fair,0.8,5,3270,1,XL,56.23
+Shoes,Jordan,Fair,4.3,4,2311,0,N/A,65.21
+Clothing,North Face,Good,3.9,4,2933,1,One Size,47.99
+Clothing,Prada,Like New,2.2,6,4254,0,XS,139.0
+Shoes,Timberland,Poor,1.7,1,3291,0,11,17.52
+Books,Ex-Library,Excellent,1.3,11,1081,1,7,4.84
+Electronics,JBL,Excellent,0.3,3,636,1,XL,101.58
+Electronics,JBL,Good,5.4,12,4757,0,One Size,64.11
+Clothing,Levi's,Excellent,0.1,9,4141,0,6,37.82
+Home & Kitchen,IKEA,Like New,2.0,8,2558,0,6,27.7
+Shoes,Nike,Excellent,6.8,9,4065,0,N/A,86.27
+Electronics,Sony,Fair,7.9,10,1098,1,One Size,83.19
+Bags,Herschel,Fair,0.7,2,2502,1,L,38.34
+Electronics,Dell,Fair,3.4,1,3259,1,12,64.25
+Clothing,Adidas,Like New,0.4,11,1132,1,XL,45.96
+Bags,Michael Kors,Like New,0.8,2,1487,0,XXL,103.7
+Bags,Herschel,Like New,0.3,10,1620,1,10,76.36
+Shoes,Dr. Martens,Excellent,1.3,2,4271,0,9,58.53
+Electronics,Sony,Good,0.3,3,3665,1,10,183.78
+Books,Graphic Novel,Excellent,0.2,5,3408,1,8,12.3
+Bags,Michael Kors,Fair,1.0,2,2509,1,XXL,46.08
+Electronics,Bose,Good,0.5,12,3302,1,12,211.28
+Bags,Longchamp,Like New,4.9,4,886,0,10,120.88
+Bags,Tory Burch,Like New,4.4,5,926,1,8,122.15
+Home & Kitchen,KitchenAid,Excellent,5.1,9,3869,1,S,77.52
+Home & Kitchen,Vitamix,Good,1.6,7,2722,0,7,107.56
+Electronics,Samsung,Excellent,2.0,10,1353,0,9,191.14
+Clothing,Zara,Good,0.2,6,885,1,11,17.4
+Books,Textbook,Good,2.7,10,2763,1,S,10.74
+Shoes,Yeezy,Fair,0.5,4,615,1,10,85.96
+Electronics,LG,Good,1.2,8,1633,1,7,89.52
+Shoes,Vans,Good,3.3,11,3967,1,One Size,43.23
+Shoes,New Balance,Good,0.0,7,4264,1,XL,65.32
+Shoes,Nike,Excellent,5.0,10,3935,1,XL,91.55
+Clothing,North Face,Good,4.0,12,2720,1,XS,41.82
+Shoes,Adidas,Excellent,3.0,7,2976,1,XS,82.65
+Home & Kitchen,KitchenAid,Good,3.8,11,1095,0,XS,58.75
+Home & Kitchen,Lodge,Fair,1.2,6,1561,1,M,27.0
+Electronics,Nikon,Good,1.8,5,3766,1,N/A,141.84
+Bags,Coach,Fair,8.1,10,4898,1,N/A,79.18
+Shoes,New Balance,Excellent,1.1,12,4228,0,7,65.43
+Home & Kitchen,Cuisinart,Good,3.4,2,332,1,XL,44.57
+Electronics,Sony,Good,0.1,10,2024,1,8,168.62
+Clothing,H&M,Excellent,0.0,6,1906,1,11,19.85
+Clothing,Levi's,Like New,3.0,2,1416,0,XL,30.19
+Clothing,Levi's,Excellent,8.8,6,3062,0,L,23.08
+Shoes,Timberland,Excellent,0.7,7,3319,1,One Size,64.46
+Home & Kitchen,Instant Pot,Excellent,9.1,3,2775,0,One Size,31.7
+Books,Vintage,Excellent,9.2,5,2908,0,11,11.62
+Home & Kitchen,Cuisinart,Good,2.1,10,453,1,M,40.24
+Books,Paperback,Good,0.5,3,1314,1,XL,5.58
+Electronics,HP,Excellent,0.1,6,2434,0,L,82.17
+Home & Kitchen,Le Creuset,Like New,2.4,12,331,1,8,181.0
+Clothing,Prada,Like New,1.8,8,2737,0,9,187.53
+Clothing,Adidas,Excellent,3.8,8,4241,0,8,39.86
+Books,Mass Market,Excellent,1.8,10,3734,0,N/A,6.02
+Clothing,Gucci,Good,9.0,4,2513,1,12,91.19
+Clothing,Gucci,Good,2.7,6,1554,1,M,137.34
+Clothing,Nike,Poor,4.5,11,858,0,11,14.49
+Books,First Edition,Like New,1.2,10,2063,0,10,38.77
+Shoes,Vans,Excellent,0.6,6,4055,1,7,49.39
+Electronics,Nikon,Good,0.1,3,2003,0,XS,132.82
+Books,Hardcover,Good,1.9,9,3253,1,N/A,8.73
+Electronics,Canon,Excellent,1.0,1,3491,1,6,187.02
+Electronics,Samsung,Fair,2.0,3,4415,1,XXL,89.68
+Electronics,HP,Like New,0.4,3,1982,0,XS,144.16
+Shoes,Skechers,Good,3.3,5,2510,0,9,22.51
+Electronics,Asus,Like New,0.3,4,213,0,One Size,112.33
+Bags,JanSport,Poor,4.0,11,3300,0,12,13.55
+Electronics,HP,Excellent,15.1,11,1726,0,M,60.56
+Shoes,Jordan,Good,7.7,2,1174,1,L,81.24
+Bags,JanSport,Excellent,12.9,5,4756,1,XS,17.92
+Clothing,Uniqlo,Excellent,6.5,3,4491,1,11,20.19
+Electronics,Samsung,Good,2.1,7,2269,0,10,118.05
+Shoes,Adidas,Like New,0.3,6,1313,0,N/A,99.36
+Shoes,Jordan,Excellent,0.8,12,4939,1,10,170.39
+Electronics,Sony,Good,7.8,11,3793,1,10,149.36
+Electronics,HP,Like New,1.5,11,992,0,12,197.37
+Electronics,Nikon,Good,1.3,8,2523,1,XL,157.53
+Electronics,HP,Poor,4.6,9,1030,1,XL,28.11
+Electronics,JBL,Fair,3.1,11,871,0,One Size,46.11
+Books,Graphic Novel,Like New,2.4,10,2568,0,S,11.82
+Clothing,Nike,Like New,2.4,7,2166,1,9,48.55
+Electronics,Bose,Good,2.9,5,1658,0,XS,141.25
+Home & Kitchen,Vitamix,Excellent,1.9,2,3893,0,9,127.79
+Bags,Mansur Gavriel,Excellent,7.9,2,224,0,10,107.27
+Bags,Louis Vuitton,Fair,0.7,8,748,0,9,299.6
+Clothing,Uniqlo,Excellent,1.8,5,4880,1,7,26.57
+Shoes,Adidas,Poor,1.2,4,1777,0,10,22.79
+Home & Kitchen,Roomba,Good,1.4,6,3722,0,One Size,69.94
+Home & Kitchen,OXO,Excellent,1.4,8,1569,1,10,37.83
+Clothing,Levi's,Good,3.3,9,1824,0,11,18.21
+Books,Ex-Library,Good,3.7,1,1299,1,12,2.86
+Electronics,Nikon,Poor,1.6,12,920,1,7,56.96
+Books,Ex-Library,Like New,0.4,1,4151,0,11,5.84
+Home & Kitchen,IKEA,Excellent,3.1,6,3306,0,L,19.51
+Shoes,Timberland,Good,3.7,11,395,1,9,42.71
+Electronics,JBL,Good,1.8,7,344,1,XS,82.49
+Electronics,Asus,Fair,3.0,8,462,1,8,55.2
+Bags,Tory Burch,Excellent,8.2,11,664,1,XL,104.39
+Electronics,LG,Like New,0.6,11,1394,1,One Size,140.1
+Home & Kitchen,Vitamix,Poor,0.9,7,597,1,XS,39.41
+Clothing,North Face,Excellent,2.5,11,1159,1,8,65.16
+Books,First Edition,Good,4.8,2,1231,0,6,16.16
+Books,Rare Print,Good,0.7,12,3403,1,N/A,24.38
+Clothing,Gucci,Excellent,1.5,9,3174,0,XXL,182.37
+Shoes,Adidas,Excellent,1.7,5,209,1,7,81.77
+Home & Kitchen,Lodge,Excellent,4.0,10,843,1,XXL,51.4
+Clothing,North Face,Like New,2.3,6,3263,1,L,81.23
+Shoes,Yeezy,Like New,20.0,6,1127,1,9,74.18
+Electronics,Apple,Like New,2.1,8,3189,0,M,421.73
+Shoes,Jordan,Good,12.0,12,4253,0,8,80.48
+Books,Mass Market,Excellent,0.9,1,1726,0,8,4.38
+Shoes,Jordan,Good,2.4,2,356,0,6,75.25
+Shoes,New Balance,Good,2.9,3,2350,1,6,49.64
+Electronics,Bose,Excellent,1.7,1,2443,1,One Size,164.81
+Bags,Tory Burch,Like New,1.4,9,2686,1,11,159.38
+Home & Kitchen,Roomba,Like New,1.9,11,3400,1,N/A,106.04
+Books,Graphic Novel,Excellent,7.7,8,1103,0,S,5.92
+Shoes,Adidas,Excellent,2.3,2,1894,0,11,71.13
+Books,Vintage,Poor,0.1,3,3685,1,XL,5.83
+Electronics,Nikon,Fair,7.8,10,4088,1,XXL,69.82
+Electronics,Sony,Good,10.6,9,4260,1,12,109.87
+Clothing,Patagonia,Good,3.3,6,2577,0,9,39.13
+Bags,Louis Vuitton,Like New,4.3,11,3949,0,XL,445.07
+Electronics,Dell,Good,2.8,2,1877,1,L,94.98
+Home & Kitchen,Instant Pot,Excellent,4.1,7,2208,1,L,42.76
+Clothing,Adidas,Poor,5.2,8,1363,1,6,11.2
+Clothing,Zara,Good,0.3,2,2605,1,11,17.39
+Clothing,Adidas,Excellent,4.7,8,4846,0,XS,32.21
+Home & Kitchen,IKEA,Excellent,7.6,1,2855,1,7,16.85
+Bags,Mansur Gavriel,Good,1.9,10,2410,0,L,160.78
+Shoes,Reebok,Good,0.2,1,2437,1,7,33.66
+Clothing,North Face,Excellent,1.1,6,252,0,M,57.13
+Bags,Longchamp,Fair,3.5,10,3057,0,9,68.39
+Bags,Michael Kors,Good,8.0,9,4409,1,7,66.4
+Clothing,North Face,Excellent,4.2,3,4906,1,M,54.32
+Shoes,Vans,Good,0.6,9,1585,1,N/A,41.7
+Electronics,Canon,Good,2.2,7,2653,1,9,149.69
+Clothing,Zara,Excellent,5.0,5,4566,1,L,22.42
+Electronics,Apple,Like New,1.3,4,3524,1,10,381.69
+Books,Limited Edition,Good,6.2,2,421,0,XS,14.5
+Home & Kitchen,Roomba,Excellent,3.4,3,1161,0,12,75.27
+Bags,Longchamp,Fair,2.5,10,3442,1,11,69.0
+Home & Kitchen,OXO,Good,1.4,9,4897,0,XS,33.48
+Clothing,Nike,Good,3.2,8,556,1,7,25.21
+Electronics,LG,Like New,0.5,7,2511,1,XS,129.74
+Shoes,Converse,Fair,4.1,1,4287,1,12,21.06
+Electronics,Bose,Like New,0.0,10,1527,1,L,268.29
+Books,Rare Print,Excellent,6.6,8,3247,1,M,25.33
+Books,Ex-Library,Poor,3.4,12,1646,0,7,1.36
+Books,Rare Print,Like New,2.2,7,4663,1,7,32.99
+Electronics,Nikon,Excellent,1.0,3,2747,1,N/A,167.45
+Electronics,Nikon,Good,2.5,4,2804,0,8,124.21
+Bags,Fossil,Good,4.9,6,4521,1,N/A,42.75
+Electronics,JBL,Like New,1.3,7,4372,1,L,107.25
+Clothing,Zara,Fair,5.7,2,4838,0,XXL,7.41
+Bags,Louis Vuitton,Like New,3.5,1,539,0,11,476.02
+Books,Book Club,Good,1.4,11,3391,0,N/A,4.13
+Clothing,North Face,Fair,2.5,2,2756,1,N/A,23.36
+Bags,Michael Kors,Fair,5.9,9,981,1,8,46.03
+Electronics,LG,Good,4.1,2,3201,1,8,76.18
+Books,Mass Market,Fair,7.0,2,2194,1,9,1.8
+Shoes,Converse,Excellent,2.6,2,2889,0,12,33.7
+Books,Textbook,Like New,0.8,7,4240,0,M,12.91
+Clothing,Gap,Excellent,3.0,9,3175,0,One Size,16.53
+Books,Rare Print,Excellent,2.6,12,1612,1,11,30.51
+Books,Textbook,Excellent,1.0,2,3167,1,8,15.46
+Clothing,North Face,Excellent,1.9,10,4938,0,10,53.1
+Books,First Edition,Like New,2.1,9,1293,1,XXL,33.9
+Clothing,H&M,Fair,3.0,3,1259,1,XS,9.59
+Bags,Louis Vuitton,Fair,1.4,5,1299,1,N/A,317.45
+Bags,Mansur Gavriel,Good,0.3,12,4655,1,XL,182.38
+Bags,Michael Kors,Fair,2.4,9,3587,0,11,60.84
+Electronics,Lenovo,Excellent,0.4,3,3148,1,10,137.76
+Books,Hardcover,Good,1.1,10,3808,1,L,8.96
+Home & Kitchen,Staub,Poor,4.7,1,42,1,M,21.66
+Books,Mass Market,Fair,3.1,11,2224,0,9,1.93
+Home & Kitchen,Staub,Fair,6.1,12,1814,0,XS,48.67
+Books,Graphic Novel,Like New,0.2,6,941,1,XXL,11.45
+Home & Kitchen,All-Clad,Excellent,0.4,3,3137,1,XS,119.39
+Clothing,Patagonia,Fair,1.1,7,60,1,XXL,24.65
+Home & Kitchen,Dyson,Fair,2.6,9,337,0,XS,39.33
+Clothing,Uniqlo,Good,1.5,5,3654,0,6,21.29
+Books,Graphic Novel,Excellent,0.7,3,4424,0,One Size,7.66
+Electronics,Samsung,Good,0.1,9,12,1,M,130.56
+Bags,Louis Vuitton,Excellent,5.9,8,620,1,10,440.47
+Home & Kitchen,Cuisinart,Excellent,0.5,9,1379,0,7,71.97
+Home & Kitchen,KitchenAid,Poor,0.5,4,267,0,9,23.81
+Clothing,Zara,Fair,1.4,4,4784,0,XS,12.91
+Books,Rare Print,Fair,2.0,6,3677,1,XS,15.24
+Electronics,Apple,Excellent,1.8,10,2990,0,12,329.61
+Shoes,Timberland,Good,0.5,3,496,1,One Size,56.91
+Bags,Tory Burch,Good,0.6,1,2393,0,One Size,87.3
+Books,Mass Market,Excellent,0.1,8,10,0,N/A,3.77
+Electronics,Nikon,Poor,2.0,12,3088,1,8,65.69
+Electronics,HP,Excellent,10.3,12,1076,0,One Size,84.03
+Electronics,HP,Excellent,0.2,10,104,1,11,154.53
+Shoes,Adidas,Good,0.5,5,3127,1,N/A,66.31
+Clothing,Gucci,Good,2.5,8,4053,0,8,135.01
+Home & Kitchen,Le Creuset,Good,0.6,2,838,0,6,103.37
+Home & Kitchen,Roomba,Good,0.0,11,364,0,One Size,66.44
+Shoes,Nike,Good,2.5,2,3960,0,6,78.9
+Home & Kitchen,Instant Pot,Good,4.4,1,4507,0,XXL,29.92
+Shoes,Puma,Excellent,3.9,9,4563,0,8,42.26
+Electronics,Asus,Good,1.7,11,3380,0,XXL,77.36
+Books,Book Club,Fair,1.4,11,2169,1,8,3.65
+Books,Mass Market,Good,1.8,4,924,1,10,3.32
+Bags,Longchamp,Good,1.9,2,3160,1,8,87.22
+Shoes,Puma,Good,2.1,7,3574,1,XL,30.12
+Electronics,Lenovo,Good,0.4,9,1362,1,One Size,111.89
+Shoes,Vans,Good,1.8,9,295,0,7,42.15
+Clothing,Levi's,Fair,7.3,9,3693,1,10,17.93
+Books,Ex-Library,Fair,10.7,9,1069,1,9,1.39
+Bags,Longchamp,Good,1.2,12,2933,0,8,107.28
+Clothing,Zara,Fair,7.1,7,625,0,XL,8.33
+Electronics,Apple,Fair,5.8,1,1901,0,8,129.27
+Shoes,Nike,Like New,0.1,5,4236,0,9,139.13
+Books,Textbook,Fair,0.2,11,881,1,N/A,7.2
+Electronics,Dell,Like New,0.4,7,2985,1,S,164.73
+Books,First Edition,Poor,3.2,9,4505,1,10,10.47
+Clothing,Adidas,Excellent,2.1,1,3399,0,6,37.36
+Home & Kitchen,All-Clad,Like New,3.1,10,3714,1,10,164.47
+Shoes,Adidas,Good,0.4,12,1389,1,XS,71.59
+Electronics,Sony,Good,2.0,1,3364,0,N/A,148.37
+Clothing,Uniqlo,Excellent,0.2,6,4833,1,6,28.39
+Home & Kitchen,All-Clad,Excellent,0.7,3,2586,0,11,125.7
+Electronics,LG,Like New,2.6,9,4332,1,11,112.07
+Bags,Mansur Gavriel,Excellent,9.7,11,4207,1,XXL,144.04
+Home & Kitchen,Roomba,Good,2.2,3,1896,0,XL,54.21
+Books,First Edition,Like New,0.5,5,2969,1,M,35.72
+Electronics,Apple,Fair,0.7,10,4599,1,10,249.03
+Clothing,Prada,Excellent,2.0,11,1212,1,9,162.56
+Electronics,JBL,Good,0.3,10,1848,1,6,55.74
+Shoes,Yeezy,Like New,1.7,8,2620,0,S,224.39
+Electronics,LG,Excellent,6.8,11,1440,1,One Size,86.78
+Home & Kitchen,IKEA,Good,5.0,1,4218,1,9,13.69
+Clothing,Patagonia,Like New,3.5,7,565,1,XL,59.89
+Shoes,Reebok,Excellent,0.2,7,1113,1,11,58.3
+Bags,Louis Vuitton,Fair,2.0,2,1194,1,11,245.83
+Books,Signed Copy,Excellent,1.6,3,1716,1,XS,32.79
+Bags,Kate Spade,Like New,6.6,7,2176,1,XL,145.19
+Clothing,H&M,Good,5.9,9,4284,0,8,11.16
+Bags,Louis Vuitton,Like New,3.1,6,2223,0,XL,517.3
+Books,Book Club,Excellent,6.7,10,4695,1,11,5.27
+Bags,Kate Spade,Excellent,0.8,3,3757,1,12,128.58
+Bags,Louis Vuitton,Excellent,5.4,7,1330,0,XS,426.3
+Clothing,Adidas,Like New,6.1,9,864,1,8,38.56
+Books,Paperback,Like New,0.2,1,3483,1,11,7.28
+Books,First Edition,Fair,5.0,8,66,0,One Size,10.95
+Books,Graphic Novel,Good,5.9,8,774,1,XS,5.82
+Bags,JanSport,Excellent,2.1,5,1505,1,XS,31.83
+Electronics,Apple,Fair,5.4,5,1708,1,N/A,137.22
+Electronics,Lenovo,Good,1.2,10,4107,0,7,102.79
+Clothing,North Face,Good,3.9,3,1249,0,6,31.57
+Clothing,Zara,Excellent,0.3,3,4512,0,XL,20.68
+Electronics,Dell,Excellent,0.6,2,4370,0,8,157.14
+Clothing,North Face,Poor,1.8,9,707,0,M,15.57
+Bags,JanSport,Good,0.9,9,4268,1,8,32.68
+Home & Kitchen,Vitamix,Good,1.3,7,380,0,6,80.71
+Bags,Fossil,Like New,9.1,8,3853,0,12,71.33
+Bags,Mansur Gavriel,Fair,2.0,11,3507,0,M,118.93
+Clothing,Prada,Excellent,5.2,1,4299,1,One Size,110.52
+Books,Book Club,Fair,18.1,1,1461,1,M,1.0
+Shoes,Adidas,Good,1.1,2,4988,0,N/A,58.27
+Home & Kitchen,All-Clad,Excellent,1.1,9,3231,1,9,138.26
+Bags,Louis Vuitton,Fair,9.8,8,1796,1,M,179.38
+Shoes,Nike,Good,3.2,12,2440,1,S,86.07
+Books,First Edition,Good,6.5,5,1677,0,One Size,14.07
+Home & Kitchen,KitchenAid,Good,0.2,6,1161,1,7,58.94
+Books,Textbook,Good,2.2,4,1971,0,6,9.25
+Electronics,Dell,Fair,2.5,8,1082,0,10,76.42
+Books,Rare Print,Good,0.1,8,4637,1,7,28.67
+Shoes,Converse,Good,6.1,8,4522,0,L,34.7
+Books,Vintage,Like New,0.2,3,4674,1,M,23.44
+Shoes,Yeezy,Excellent,0.6,12,4581,0,11,217.0
+Clothing,Patagonia,Good,5.6,4,4576,1,XS,29.26
+Books,Vintage,Like New,2.5,8,3523,0,M,24.2
+Shoes,Dr. Martens,Like New,1.4,12,3885,1,N/A,99.67
+Books,Graphic Novel,Excellent,7.7,3,1329,1,XS,7.19
+Shoes,Puma,Fair,0.6,11,1160,0,N/A,19.25
+Home & Kitchen,Instant Pot,Fair,0.7,12,1095,1,10,28.8
+Shoes,Adidas,Good,0.6,12,1212,1,XS,68.9
+Bags,Fjallraven,Excellent,5.1,12,1440,0,12,74.25
+Home & Kitchen,KitchenAid,Excellent,2.9,8,1292,1,10,85.08
+Books,Rare Print,Poor,2.3,6,3512,0,One Size,9.77
+Clothing,Adidas,Excellent,0.1,3,684,1,S,38.46
+Home & Kitchen,OXO,Excellent,3.1,8,1709,1,12,41.41
+Bags,Louis Vuitton,Excellent,3.2,4,69,0,7,518.01
+Bags,Herschel,Excellent,0.1,8,3496,0,N/A,74.91
+Bags,Mansur Gavriel,Like New,0.8,1,1425,1,6,246.78
+Books,Book Club,Excellent,8.5,11,2015,0,S,4.9
+Books,Paperback,Fair,8.7,12,3192,1,L,2.74
+Electronics,Bose,Like New,2.3,1,3157,0,XS,154.24
+Shoes,Reebok,Good,0.4,8,716,0,M,28.8
+Home & Kitchen,KitchenAid,Like New,0.0,10,232,1,10,112.88
+Electronics,JBL,Excellent,0.8,9,2538,1,8,78.32
+Electronics,Canon,Good,1.1,12,4297,1,L,202.03
+Electronics,Bose,Excellent,1.5,6,4261,0,8,260.69
+Clothing,Prada,Fair,0.3,6,2978,1,9,88.3
+Home & Kitchen,Le Creuset,Good,4.9,4,2594,0,11,103.38
+Home & Kitchen,All-Clad,Excellent,1.6,3,306,0,One Size,97.78
+Shoes,Timberland,Excellent,2.3,1,646,1,7,62.08
+Books,Ex-Library,Like New,0.4,4,1504,1,N/A,4.66
+Home & Kitchen,Cuisinart,Good,2.7,8,901,1,M,47.36
+Books,Textbook,Fair,0.1,10,3765,0,XS,9.02
+Electronics,Bose,Excellent,0.2,8,549,0,N/A,235.23
+Electronics,Asus,Poor,0.8,7,755,0,11,32.9
+Shoes,Reebok,Excellent,0.3,5,4354,0,9,52.64
+Books,First Edition,Fair,4.2,10,2636,0,N/A,16.0
+Shoes,Timberland,Excellent,2.0,3,1287,0,7,59.8
+Home & Kitchen,Dyson,Fair,2.8,2,2529,0,M,46.68
+Bags,Fjallraven,Good,3.5,1,4087,0,6,50.67
+Bags,Michael Kors,Excellent,3.5,11,4737,0,L,101.38
+Bags,Fossil,Excellent,1.1,6,1673,0,8,87.16
+Electronics,Lenovo,Fair,4.8,9,4403,0,S,57.07
+Home & Kitchen,Staub,Excellent,3.1,10,472,0,12,103.28
+Shoes,Adidas,Excellent,5.0,11,11,1,XS,68.79
+Home & Kitchen,Instant Pot,Good,0.1,8,3659,1,7,49.28
+Shoes,Dr. Martens,Good,7.3,12,2048,1,6,44.43
+Bags,Herschel,Good,0.9,11,3092,0,7,42.96
+Electronics,LG,Excellent,5.1,4,4857,1,9,109.46
+Books,Graphic Novel,Excellent,2.4,12,4942,1,8,11.04
+Books,Rare Print,Excellent,0.5,9,4387,0,L,32.57
+Home & Kitchen,Lodge,Excellent,0.8,4,1244,0,9,43.93
+Books,Paperback,Like New,0.6,1,819,0,8,6.75
+Shoes,Vans,Fair,9.8,9,227,0,XL,19.35
+Electronics,JBL,Excellent,10.9,1,277,1,S,41.74
+Home & Kitchen,All-Clad,Good,13.6,5,4419,1,12,52.19
+Books,Book Club,Fair,6.1,3,392,0,XXL,2.02
+Home & Kitchen,Instant Pot,Excellent,2.9,6,1434,1,8,44.8
+Books,Ex-Library,Excellent,0.1,1,4549,1,6,4.06
+Shoes,New Balance,Good,0.7,11,3631,1,M,72.48
+Bags,Kate Spade,Good,1.5,11,1389,0,XL,85.73
+Clothing,Patagonia,Fair,0.3,6,2910,0,M,18.38
+Books,Book Club,Good,3.2,10,2407,1,One Size,3.63
+Clothing,H&M,Like New,0.2,7,3775,1,M,25.86
+Books,Vintage,Excellent,14.1,8,3654,1,11,6.43
+Bags,Fossil,Excellent,1.2,10,2800,1,6,91.47
+Books,Limited Edition,Good,3.5,11,2065,1,8,13.86
+Clothing,Patagonia,Excellent,0.5,4,2822,0,XL,59.82
+Books,Mass Market,Good,1.4,10,1135,0,N/A,4.24
+Electronics,HP,Excellent,0.9,1,738,0,9,97.67
+Shoes,Jordan,Excellent,0.0,8,4244,1,11,146.65
+Books,Book Club,Fair,0.3,6,1250,0,S,3.01
+Electronics,HP,Good,1.3,5,484,1,M,76.89
+Electronics,Canon,Excellent,0.4,8,1151,1,12,226.51
+Shoes,Reebok,Fair,0.1,3,2494,0,10,25.45
+Bags,Fossil,Fair,2.0,10,2888,0,8,34.75
+Shoes,Timberland,Excellent,1.5,1,3718,0,One Size,61.96
+Books,Mass Market,Fair,3.3,12,3529,1,L,2.94
+Bags,JanSport,Excellent,4.4,12,2727,0,S,42.05
+Clothing,Gap,Excellent,0.1,12,661,1,M,26.02
+Shoes,New Balance,Good,12.8,10,3897,0,8,29.17
+Clothing,Uniqlo,Excellent,0.2,4,3544,0,6,28.99
+Clothing,Adidas,Like New,5.2,8,1515,0,6,46.01
+Home & Kitchen,Instant Pot,Fair,1.7,2,4796,1,6,23.49
+Shoes,Nike,Good,4.6,11,815,0,9,74.72
+Electronics,Asus,Excellent,9.8,4,3912,1,XS,72.62
+Bags,Fossil,Excellent,6.7,6,570,1,6,56.12
+Home & Kitchen,Instant Pot,Good,4.3,6,4443,0,One Size,29.49
+Home & Kitchen,Vitamix,Excellent,1.7,9,2766,1,S,113.75
+Shoes,Timberland,Good,1.7,2,3660,1,M,45.03
+Bags,Louis Vuitton,Excellent,2.0,12,1387,1,One Size,512.11
+Shoes,Vans,Good,1.8,8,303,0,XL,38.84
+Home & Kitchen,Lodge,Fair,5.6,7,668,1,One Size,17.96
+Bags,Fossil,Good,1.3,12,4910,0,9,67.1
+Bags,Longchamp,Like New,4.5,11,3279,0,XL,184.45
+Electronics,HP,Like New,1.1,3,1914,0,XS,130.96
+Books,Textbook,Good,0.2,8,2079,0,12,10.55
+Shoes,Vans,Excellent,0.9,5,2604,0,7,45.46
+Electronics,Asus,Good,2.5,8,1677,1,S,72.73
+Shoes,Yeezy,Fair,7.3,9,4514,0,6,77.41
+Books,Graphic Novel,Good,4.3,6,2550,0,XL,6.62
+Shoes,New Balance,Like New,0.7,2,11,1,6,58.14
+Shoes,Reebok,Good,4.6,7,2350,1,11,29.63
+Bags,Mansur Gavriel,Good,0.3,5,488,1,10,156.33
+Bags,Michael Kors,Good,6.9,5,2524,0,XS,50.89
+Clothing,H&M,Excellent,1.1,6,3017,0,9,18.1
+Shoes,Jordan,Like New,2.7,6,3196,0,M,179.96
+Electronics,Lenovo,Excellent,0.9,9,3598,0,M,151.21
+Bags,Herschel,Excellent,1.7,10,1513,1,7,47.81
+Books,Limited Edition,Poor,0.3,3,2992,1,XL,6.94
+Clothing,North Face,Excellent,0.4,4,1588,1,10,62.5
+Home & Kitchen,OXO,Good,1.5,6,975,0,12,27.85
+Bags,Vera Bradley,Poor,9.6,11,2429,1,N/A,13.48
+Electronics,Bose,Good,5.3,5,51,0,XL,102.52
+Clothing,Prada,Good,1.0,5,2692,1,7,120.5
+Home & Kitchen,Cuisinart,Excellent,1.0,2,1733,0,S,60.38
+Bags,Tory Burch,Excellent,0.7,2,2659,1,XS,125.58
+Electronics,Nikon,Good,2.3,3,722,1,XXL,123.08
+Bags,JanSport,Fair,4.0,11,330,1,7,17.08
+Electronics,Dell,Good,5.9,10,2375,1,XXL,75.59
+Shoes,Dr. Martens,Good,0.5,9,3118,1,XL,69.84
+Bags,Vera Bradley,Good,1.0,12,2278,1,XXL,46.15
+Electronics,HP,Fair,2.3,3,2666,0,M,76.59
+Electronics,LG,Excellent,1.6,4,2504,1,S,92.85
+Books,Graphic Novel,Good,1.6,5,3466,0,8,8.3
+Electronics,Nikon,Excellent,2.3,7,2521,1,11,146.52
+Electronics,Sony,Poor,0.0,5,2290,0,8,62.37
+Shoes,Skechers,Excellent,2.2,7,321,1,One Size,26.01
+Electronics,Sony,Good,2.3,5,2067,0,9,155.11
+Home & Kitchen,KitchenAid,Good,1.1,6,100,0,XS,53.36
+Bags,Longchamp,Good,0.9,11,1179,1,XS,101.92
+Bags,Vera Bradley,Good,7.9,10,4576,1,XL,32.55
+Books,Book Club,Fair,3.4,11,3809,1,S,2.81
+Electronics,Sony,Fair,2.2,12,3439,1,XS,151.37
+Books,Hardcover,Excellent,1.5,12,818,1,L,12.03
+Shoes,Puma,Good,0.9,4,3911,1,12,26.72
+Bags,Coach,Like New,0.3,5,987,1,12,173.64
+Shoes,Skechers,Good,0.5,3,4420,1,N/A,22.41
+Shoes,Adidas,Good,0.7,1,2331,0,8,58.47
+Clothing,Gap,Good,0.1,5,2205,1,7,15.11
+Bags,Longchamp,Good,0.2,5,4684,1,7,104.37
+Shoes,Jordan,Like New,2.3,6,2868,1,XL,151.19
+Clothing,Prada,Good,1.3,4,2163,1,11,94.17
+Books,Ex-Library,Good,0.3,10,4356,0,XXL,2.7
+Electronics,Bose,Excellent,0.1,4,3694,1,8,270.82
+Home & Kitchen,IKEA,Like New,2.4,8,2135,1,12,25.11
+Books,Rare Print,Like New,0.4,7,4687,1,12,43.31
+Bags,Michael Kors,Good,1.3,3,1446,1,XXL,65.1
+Home & Kitchen,OXO,Like New,6.3,10,847,0,11,38.81
+Books,Paperback,Excellent,3.8,2,2412,1,One Size,6.16
+Books,Vintage,Good,4.6,9,3427,1,7,12.87
+Home & Kitchen,All-Clad,Good,0.2,1,1036,1,7,74.81
+Bags,JanSport,Excellent,0.2,12,4840,1,9,53.94
+Home & Kitchen,IKEA,Like New,3.6,8,2,1,11,22.08
+Electronics,Sony,Good,0.8,2,3914,0,9,151.09
+Books,First Edition,Fair,8.4,1,2063,1,6,9.05
+Home & Kitchen,Dyson,Good,1.1,8,2367,1,S,78.57
+Bags,Herschel,Good,2.1,8,2893,0,XL,46.26
+Bags,Fjallraven,Excellent,1.2,4,1457,0,9,76.77
+Bags,Fjallraven,Like New,1.7,7,2487,0,8,100.05
+Home & Kitchen,Le Creuset,Good,5.3,1,3218,1,7,95.69
+Clothing,Gap,Good,0.0,6,3862,1,9,17.83
+Bags,Michael Kors,Good,0.3,6,1203,1,11,73.1
+Bags,Michael Kors,Excellent,6.0,6,342,1,One Size,93.55
+Shoes,Jordan,Fair,13.0,10,3535,1,One Size,42.24
+Books,Signed Copy,Like New,2.5,2,2902,0,N/A,36.17
+Shoes,Dr. Martens,Good,9.2,9,2172,0,7,38.74
+Shoes,Yeezy,Like New,2.7,1,3932,1,7,226.83
+Bags,Michael Kors,Good,3.5,8,2220,0,7,71.74
+Bags,Vera Bradley,Good,5.4,2,1296,1,11,36.77
+Shoes,Vans,Good,1.1,12,1972,1,XS,51.06
+Books,Hardcover,Good,3.9,9,4641,0,XS,5.84
+Clothing,Nike,Excellent,0.4,1,4813,1,M,38.38
+Shoes,Skechers,Good,1.1,10,730,1,L,24.75
+Home & Kitchen,Roomba,Like New,0.1,4,4121,1,M,95.97
+Books,Hardcover,Like New,5.6,12,4617,0,12,13.07
+Books,Textbook,Excellent,1.6,9,1986,1,XL,15.88
+Electronics,Canon,Fair,2.4,2,4661,1,One Size,90.29
+Clothing,Adidas,Fair,0.8,7,806,0,6,18.9
+Home & Kitchen,KitchenAid,Excellent,8.0,11,4872,0,XS,85.24
+Shoes,Converse,Like New,3.2,8,2337,0,One Size,56.15
+Books,Hardcover,Good,1.7,5,376,1,XL,8.12
+Bags,Kate Spade,Good,1.7,2,3465,0,N/A,91.73
+Clothing,Uniqlo,Fair,2.2,2,4215,1,N/A,11.77
+Shoes,Yeezy,Good,0.4,2,2711,1,XS,130.86
+Bags,Herschel,Good,4.9,3,4719,1,6,27.85
+Home & Kitchen,IKEA,Poor,8.3,12,3841,1,12,5.65
+Clothing,Gap,Poor,1.6,11,4953,0,L,7.32
+Clothing,Levi's,Good,3.5,4,2459,0,8,25.57
+Shoes,Adidas,Fair,2.3,10,4676,1,XL,50.19
+Home & Kitchen,Vitamix,Excellent,2.1,5,769,1,XS,120.21
+Bags,Louis Vuitton,Good,1.1,10,4654,0,XS,382.03
+Bags,Tory Burch,Good,0.3,3,4301,1,10,83.71
+Shoes,Puma,Excellent,0.4,4,3718,1,6,40.98
+Bags,Mansur Gavriel,Good,2.8,5,1753,0,6,135.95
+Electronics,Apple,Good,1.8,8,4722,1,7,276.48
+Books,First Edition,Fair,7.0,4,4030,0,10,9.15
+Bags,Michael Kors,Excellent,2.1,10,2398,0,L,105.3
+Home & Kitchen,OXO,Good,8.1,5,3693,1,12,20.49
+Home & Kitchen,Instant Pot,Good,4.8,3,2335,0,XXL,30.36
+Shoes,New Balance,Excellent,4.7,12,2537,0,XS,71.88
+Shoes,New Balance,Good,2.2,12,730,0,8,48.85
+Shoes,New Balance,Good,0.8,3,133,0,10,44.71
+Electronics,HP,Good,3.7,5,158,1,12,69.76
+Books,Vintage,Good,5.4,12,4374,1,10,14.03
+Electronics,Bose,Excellent,13.7,8,3557,1,11,102.32
+Shoes,New Balance,Excellent,0.6,1,722,1,XL,63.89
+Electronics,JBL,Good,4.3,7,845,0,7,59.42
+Bags,Michael Kors,Good,1.0,4,3909,0,L,80.93
+Clothing,North Face,Fair,3.1,4,2787,0,11,26.35
+Home & Kitchen,KitchenAid,Good,1.8,6,4536,0,XXL,68.34
+Books,Book Club,Excellent,0.2,10,2369,0,XS,5.81
+Shoes,Vans,Excellent,1.3,11,4905,0,XL,68.92
+Shoes,Puma,Excellent,2.9,2,1028,1,9,33.17
+Home & Kitchen,Le Creuset,Poor,5.6,2,4071,1,N/A,35.49
+Books,Rare Print,Excellent,3.8,12,3188,0,XXL,32.53
+Home & Kitchen,Staub,Good,2.3,9,1160,0,8,83.59
+Clothing,Patagonia,Good,5.8,11,615,0,XS,27.81
+Electronics,Asus,Good,2.2,11,4971,1,8,92.78
+Shoes,Dr. Martens,Excellent,0.6,12,1083,1,N/A,96.72
+Electronics,Dell,Good,2.6,7,4263,0,6,115.26
+Home & Kitchen,Staub,Fair,1.1,1,4210,1,One Size,49.36
+Clothing,Gucci,Good,6.3,8,66,0,S,102.62
+Books,Graphic Novel,Like New,3.0,7,248,0,XXL,10.49
+Clothing,Nike,Good,0.1,10,3842,1,10,38.66
+Home & Kitchen,IKEA,Excellent,3.3,1,3049,1,11,18.69
+Books,Paperback,Good,0.5,6,4908,1,6,7.59
+Clothing,Patagonia,Good,1.0,12,3055,1,S,56.43
+Books,Hardcover,Fair,1.3,9,2415,1,XL,5.41
+Home & Kitchen,Dyson,Like New,0.8,7,2429,1,N/A,123.35
+Bags,Fjallraven,Good,0.4,4,2424,1,6,59.0
+Bags,Vera Bradley,Good,5.2,11,3664,0,S,29.07
+Electronics,JBL,Like New,4.0,4,857,0,7,96.13
+Books,Graphic Novel,Excellent,3.9,1,3574,1,9,10.2
+Books,Graphic Novel,Fair,1.0,10,475,0,11,5.18
+Clothing,Gucci,Excellent,2.1,4,2558,1,N/A,176.05
+Books,Textbook,Fair,2.5,1,806,1,9,7.63
+Home & Kitchen,IKEA,Good,9.0,7,613,0,10,10.51
+Shoes,Adidas,Good,2.9,11,3667,1,S,51.1
+Electronics,Asus,Poor,5.4,6,3124,1,11,29.12
+Bags,Vera Bradley,Like New,13.5,9,2849,1,12,31.13
+Shoes,Nike,Excellent,3.0,9,2022,1,11,97.67
+Shoes,Vans,Excellent,1.3,12,3325,1,N/A,50.5
+Electronics,JBL,Fair,0.3,1,962,1,S,35.75
+Home & Kitchen,KitchenAid,Excellent,3.1,4,3689,0,XL,68.13
+Home & Kitchen,Staub,Excellent,2.9,10,1379,1,9,113.21
+Electronics,Apple,Like New,0.2,12,1295,1,8,528.42
+Electronics,Sony,Excellent,1.0,6,2882,1,XL,246.59
+Books,Hardcover,Excellent,0.2,11,1091,1,6,10.83
+Home & Kitchen,KitchenAid,Excellent,0.9,10,2877,1,9,128.74
+Books,Mass Market,Like New,4.4,6,4070,0,XL,4.72
+Clothing,Prada,Excellent,1.8,11,4944,0,12,157.82
+Home & Kitchen,Lodge,Good,0.6,5,2653,1,7,34.07
+Shoes,New Balance,Good,6.2,11,4268,0,XL,54.99
+Electronics,Samsung,Good,1.0,3,3330,0,8,123.98
+Clothing,Prada,Excellent,0.4,6,1217,0,6,150.13
+Shoes,Nike,Poor,1.1,5,3424,1,12,39.77
+Electronics,JBL,Fair,7.5,3,1857,1,7,33.79
+Electronics,Bose,Excellent,0.1,6,4592,0,11,269.81
+Home & Kitchen,Vitamix,Good,3.6,11,4889,1,L,77.63
+Electronics,Asus,Like New,2.1,2,3678,1,XS,84.99
+Shoes,Nike,Fair,10.3,3,1420,1,12,29.1
+Books,Ex-Library,Good,0.8,4,1842,1,6,3.01
+Bags,Michael Kors,Good,7.3,6,45,0,12,48.66
+Electronics,Canon,Good,0.6,9,639,1,11,133.5
+Shoes,Vans,Like New,3.0,12,3597,1,8,66.66
+Electronics,Dell,Excellent,0.5,12,1623,0,8,148.66
+Bags,Mansur Gavriel,Good,1.9,5,3973,1,One Size,160.65
+Shoes,Converse,Good,1.5,8,3395,1,N/A,32.55
+Electronics,HP,Good,3.1,9,4427,1,L,111.08
+Electronics,Sony,Good,2.6,6,3275,1,12,175.01
+Clothing,Ralph Lauren,Good,4.0,11,3338,0,XXL,49.23
+Books,Signed Copy,Excellent,1.9,1,3178,1,XL,38.42
+Electronics,Canon,Excellent,0.1,12,1914,1,XL,197.12
+Bags,Fjallraven,Good,8.3,12,4145,0,L,45.75
+Clothing,Levi's,Like New,4.3,2,3628,1,L,33.86
+Home & Kitchen,IKEA,Fair,3.1,3,3392,0,12,10.02
+Clothing,Nike,Excellent,1.1,7,3212,0,9,47.6
+Clothing,Nike,Good,0.1,11,639,0,One Size,27.52
+Books,Ex-Library,Fair,1.9,3,3187,0,8,2.07
+Bags,Fjallraven,Good,3.2,8,1614,0,XS,60.08
+Bags,Louis Vuitton,Good,1.3,3,173,1,XL,363.27
+Bags,Vera Bradley,Excellent,5.7,7,1778,1,10,45.41
+Books,Mass Market,Good,6.0,6,2196,1,6,3.13
+Books,Graphic Novel,Excellent,5.7,1,3071,0,L,6.6
+Books,Limited Edition,Good,0.7,9,3154,0,XXL,19.8
+Electronics,Asus,Like New,0.2,10,4439,0,XS,145.15
+Home & Kitchen,Instant Pot,Excellent,3.8,10,883,1,One Size,49.63
+Books,Mass Market,Like New,5.0,12,4561,0,11,6.1
+Bags,Fjallraven,Like New,0.1,3,2292,0,XXL,104.16
+Shoes,Reebok,Fair,3.0,4,3039,1,XS,21.93
+Home & Kitchen,All-Clad,Like New,0.9,12,2811,1,S,157.2
+Books,Vintage,Like New,2.2,9,3257,1,10,25.45
+Bags,Vera Bradley,Good,12.0,2,443,1,N/A,22.24
+Electronics,Nikon,Good,6.2,1,1884,1,6,84.62
+Books,Signed Copy,Excellent,2.1,2,248,1,8,33.08
+Shoes,Reebok,Excellent,0.5,4,1913,0,One Size,35.22
+Books,Hardcover,Good,2.0,2,791,1,10,7.76
+Books,Hardcover,Like New,4.2,5,2673,1,9,12.03
+Electronics,Sony,Excellent,1.5,7,4035,0,One Size,227.8
+Bags,Fossil,Fair,6.1,3,1439,1,N/A,24.45
+Electronics,HP,Like New,5.8,8,4913,1,11,124.95
+Bags,Coach,Excellent,2.8,11,4690,0,7,160.38
+Bags,Fjallraven,Fair,3.9,8,3373,1,9,43.22
+Shoes,Timberland,Like New,0.8,5,393,1,6,71.94
+Electronics,LG,Excellent,7.3,7,4314,1,7,92.34
+Books,First Edition,Poor,2.9,1,2841,1,9,8.35
+Books,Limited Edition,Good,15.0,1,345,0,9,5.13
+Shoes,Timberland,Excellent,0.1,3,3075,0,11,70.1
+Books,Signed Copy,Good,1.9,6,4050,1,7,27.55
+Electronics,Asus,Like New,2.8,11,1676,1,L,127.21
+Shoes,Converse,Excellent,0.3,4,1877,1,One Size,56.31
+Bags,Coach,Excellent,0.2,1,4353,0,7,179.6
+Home & Kitchen,Dyson,Good,3.8,2,4029,1,6,56.14
+Bags,Vera Bradley,Good,11.5,4,1120,1,N/A,19.48
+Clothing,Zara,Poor,2.9,7,3384,1,L,7.08
+Home & Kitchen,Cuisinart,Good,3.4,2,557,1,M,32.21
+Clothing,Zara,Good,7.4,5,1447,1,S,13.32
+Clothing,Gucci,Good,0.0,8,1217,0,XXL,123.84
+Electronics,Canon,Good,1.9,4,1003,1,12,154.43
+Bags,JanSport,Like New,1.1,6,4231,0,10,47.01
+Bags,Coach,Good,5.9,4,3348,0,N/A,92.66
+Books,Textbook,Good,2.0,12,468,1,XXL,11.29
+Clothing,H&M,Good,2.9,12,559,1,6,12.86
+Clothing,Nike,Excellent,1.8,8,2072,1,M,44.74
+Home & Kitchen,Vitamix,Like New,4.3,10,4682,0,6,111.98
+Electronics,Sony,Excellent,2.3,1,2182,0,One Size,207.71
+Bags,Fjallraven,Like New,3.0,1,3299,0,L,79.5
+Books,Book Club,Good,12.8,11,3606,1,M,2.13
+Shoes,Reebok,Excellent,9.8,8,2186,0,N/A,28.77
+Books,Vintage,Good,5.7,8,1857,0,12,11.65
+Books,Signed Copy,Good,0.3,7,105,0,6,28.72
+Books,Limited Edition,Like New,2.4,9,4464,0,11,19.82
+Books,Vintage,Good,3.1,3,3973,0,10,10.14
+Shoes,Adidas,Excellent,0.1,7,427,1,N/A,68.0
+Home & Kitchen,All-Clad,Poor,0.5,5,4250,0,S,36.21
+Electronics,Dell,Excellent,0.1,10,3899,0,One Size,159.67
+Shoes,Yeezy,Like New,3.4,7,4111,0,XS,255.46
+Shoes,Jordan,Like New,9.3,5,104,1,10,73.48
+Electronics,Sony,Poor,0.3,11,1051,1,L,61.42
+Clothing,North Face,Good,4.8,10,4665,1,XS,44.74
+Clothing,Patagonia,Good,0.5,4,669,0,One Size,44.14
+Shoes,Jordan,Fair,2.6,6,564,0,L,55.15
+Home & Kitchen,Roomba,Good,4.9,3,1309,0,S,45.91
+Books,Rare Print,Fair,0.8,10,491,0,7,15.76
+Electronics,Canon,Excellent,3.7,7,2892,0,XS,156.84
+Home & Kitchen,Le Creuset,Good,10.9,10,192,1,N/A,54.21
+Bags,Longchamp,Excellent,1.2,3,110,1,7,121.78
+Electronics,HP,Good,1.0,6,296,1,8,88.3
+Home & Kitchen,KitchenAid,Good,0.7,4,3239,1,7,77.65
+Shoes,Converse,Good,1.4,6,4870,0,6,29.02
+Electronics,Nikon,Excellent,1.2,12,3163,0,XXL,168.19
+Clothing,Ralph Lauren,Poor,2.0,2,1180,1,M,18.88
+Electronics,HP,Fair,6.7,3,2415,1,XL,54.81
+Books,Mass Market,Good,0.8,7,3220,1,L,3.88
+Clothing,Prada,Excellent,3.0,8,2091,0,M,159.88
+Shoes,Nike,Poor,0.5,7,1659,0,S,32.26
+Bags,Louis Vuitton,Excellent,8.3,4,4993,1,One Size,377.2
+Bags,Mansur Gavriel,Good,1.0,3,3892,0,XXL,181.2
+Electronics,Bose,Fair,0.5,9,3021,1,S,114.74
+Home & Kitchen,OXO,Excellent,2.1,11,4899,1,8,44.43
+Electronics,Canon,Excellent,3.8,11,2520,0,7,176.21
+Clothing,Gap,Good,9.1,7,1368,1,8,9.18
+Books,Textbook,Like New,2.2,5,4237,1,6,16.16
+Home & Kitchen,Vitamix,Excellent,1.7,1,2911,0,S,137.63
+Home & Kitchen,OXO,Good,0.7,6,3445,1,9,26.7
+Bags,Fjallraven,Excellent,3.6,7,1706,1,XS,75.12
+Electronics,Samsung,Excellent,0.0,4,3727,1,12,203.35
+Shoes,Reebok,Good,2.7,8,4374,1,XS,30.65
+Clothing,Prada,Good,6.4,5,2231,1,7,93.93
+Electronics,Apple,Excellent,1.8,7,1600,1,7,424.12
+Electronics,Asus,Good,3.4,6,3267,1,12,80.08
+Electronics,Sony,Good,0.2,5,1748,1,10,170.83
+Bags,Tory Burch,Excellent,0.3,9,886,1,XXL,131.0
+Bags,Mansur Gavriel,Like New,0.6,9,2432,1,N/A,249.54
+Home & Kitchen,Cuisinart,Good,0.4,11,1446,1,One Size,49.76
+Shoes,Adidas,Like New,2.5,2,3495,0,8,92.61
+Clothing,Patagonia,Good,2.4,6,2591,0,12,42.98
+Shoes,Jordan,Excellent,0.8,8,2861,1,10,148.47
+Clothing,Zara,Good,2.3,10,4907,1,XXL,21.17
+Shoes,Skechers,Fair,2.0,4,2404,1,7,13.8
+Home & Kitchen,IKEA,Excellent,3.4,10,3619,0,8,21.0
+Electronics,Nikon,Good,7.3,2,4138,0,12,104.14
+Shoes,Puma,Fair,2.7,12,1843,1,10,22.27
+Bags,Michael Kors,Like New,0.6,4,2125,1,6,121.12
+Electronics,Apple,Fair,2.2,12,1197,0,N/A,186.63
+Books,Vintage,Good,5.6,9,104,0,N/A,9.05
+Clothing,Zara,Fair,1.9,10,789,0,M,12.37
+Clothing,Zara,Poor,1.5,7,3706,1,7,5.27
+Bags,Vera Bradley,Excellent,2.3,10,1404,0,8,58.31
+Electronics,JBL,Good,2.2,11,4040,0,8,81.0
+Clothing,Uniqlo,Good,0.2,7,3626,0,10,18.93
+Shoes,Vans,Good,9.0,6,1082,1,6,25.46
+Home & Kitchen,KitchenAid,Good,0.2,2,2303,0,10,81.23
+Electronics,Samsung,Poor,0.6,7,244,0,10,46.99
+Home & Kitchen,Instant Pot,Fair,1.2,3,944,1,S,22.68
+Shoes,Dr. Martens,Fair,4.3,10,2615,1,12,36.31
+Electronics,JBL,Excellent,2.1,10,2263,1,10,103.35
+Shoes,Timberland,Good,11.9,7,1167,0,10,26.82
+Clothing,H&M,Good,4.6,4,2060,1,L,10.89
+Clothing,North Face,Good,0.2,8,338,1,10,41.92
+Clothing,Gap,Good,1.2,4,4559,1,12,19.83
+Electronics,Dell,Excellent,2.1,5,3501,1,XL,126.92
+Clothing,Levi's,Like New,8.9,2,570,0,XXL,20.19
+Books,Vintage,Like New,6.6,6,1806,1,L,15.14
+Electronics,Sony,Excellent,1.3,6,2857,0,7,224.0
+Bags,Mansur Gavriel,Good,1.3,9,1596,1,6,167.51
+Clothing,North Face,Excellent,1.3,5,3696,0,XL,53.38
+Home & Kitchen,Staub,Fair,12.9,2,1643,1,M,33.26
+Electronics,Nikon,Like New,5.4,6,2762,0,N/A,192.95
+Books,Vintage,Excellent,1.7,2,2563,1,L,16.98
+Clothing,Uniqlo,Excellent,0.3,3,3198,1,M,34.53
+Books,Vintage,Good,4.8,9,1774,0,XXL,11.12
+Electronics,Canon,Good,6.1,3,1245,1,One Size,127.86
+Electronics,Samsung,Fair,0.2,2,3368,0,9,84.22
+Shoes,Converse,Good,0.4,3,1301,0,XS,36.29
+Bags,Fjallraven,Good,1.7,9,209,1,11,64.83
+Electronics,JBL,Good,20.0,7,2569,0,M,23.28
+Shoes,Skechers,Excellent,9.8,3,4700,0,XXL,18.28
+Bags,Kate Spade,Like New,1.0,2,2188,1,11,196.31
+Books,Hardcover,Fair,1.3,12,3824,1,S,6.18
+Clothing,North Face,Good,3.2,6,3076,1,One Size,36.76
+Books,Vintage,Excellent,0.6,12,4039,1,12,21.08
+Electronics,Asus,Excellent,3.8,2,4126,1,11,83.16
+Bags,Louis Vuitton,Like New,7.7,1,2274,0,11,327.42
+Books,Graphic Novel,Like New,2.7,10,4511,1,XL,16.14
+Home & Kitchen,All-Clad,Excellent,1.2,1,2058,1,M,98.63
+Clothing,Nike,Like New,6.2,12,954,1,8,39.81
+Home & Kitchen,KitchenAid,Fair,1.1,3,1473,1,12,40.67
+Electronics,HP,Good,0.6,7,533,1,XS,91.87
+Bags,Longchamp,Excellent,8.3,4,1955,1,8,100.83
+Books,Mass Market,Excellent,1.1,8,183,1,9,4.3
+Electronics,Nikon,Excellent,4.8,3,2055,0,L,157.8
+Shoes,Converse,Excellent,2.5,3,1360,0,N/A,40.92
+Shoes,Reebok,Good,6.3,3,1169,1,L,25.48
+Clothing,Gucci,Fair,7.7,4,540,0,8,57.46
+Books,Graphic Novel,Good,0.1,4,2299,0,XL,6.93
+Clothing,Levi's,Fair,0.0,1,3692,1,10,18.36
+Home & Kitchen,IKEA,Excellent,3.0,12,1771,0,9,20.36
+Books,Limited Edition,Fair,1.9,9,2923,1,XXL,12.67
+Clothing,Zara,Good,2.3,5,3281,1,8,18.81
+Books,Hardcover,Good,4.2,1,347,0,XXL,4.66
+Books,Hardcover,Excellent,0.3,7,869,1,XS,11.48
+Shoes,Adidas,Like New,1.1,4,4385,1,7,105.11
+Home & Kitchen,Staub,Like New,0.5,8,4076,0,L,162.6
+Shoes,Skechers,Good,3.5,7,1896,0,12,18.83
+Home & Kitchen,Vitamix,Good,9.5,8,3773,1,L,72.29
+Home & Kitchen,Roomba,Excellent,4.0,3,4482,1,S,66.46
+Clothing,Uniqlo,Excellent,0.1,5,1976,1,6,28.01
+Books,Vintage,Like New,9.4,12,3604,0,XL,16.42
+Shoes,Converse,Fair,1.5,10,2637,0,XXL,26.4
+Electronics,HP,Good,0.5,2,3550,0,8,100.9
+Electronics,HP,Fair,0.7,5,1078,0,S,68.24
+Bags,Mansur Gavriel,Excellent,1.6,5,1418,0,S,208.58
+Books,Signed Copy,Good,0.9,12,3010,0,6,33.39
+Clothing,Adidas,Like New,2.9,10,270,0,One Size,32.04
+Bags,Longchamp,Good,2.7,11,1653,1,7,125.43
+Shoes,Reebok,Excellent,3.1,10,2493,1,L,47.42
+Books,Limited Edition,Like New,0.9,4,2804,1,S,25.79
+Bags,Tory Burch,Good,4.2,5,4126,1,6,71.37
+Clothing,Ralph Lauren,Excellent,0.5,4,1361,0,XL,59.06
+Clothing,Levi's,Like New,1.7,3,305,1,One Size,37.56
+Home & Kitchen,IKEA,Excellent,1.7,8,402,1,One Size,24.21
+Clothing,Levi's,Like New,3.0,3,4402,1,N/A,35.49
+Shoes,Jordan,Good,1.0,3,1597,0,10,115.11
+Books,Textbook,Good,1.3,6,1701,0,N/A,8.87
+Clothing,Adidas,Good,0.0,5,1024,1,9,29.82
+Shoes,Timberland,Excellent,2.8,7,2894,0,10,63.54
+Shoes,Converse,Fair,0.9,10,4239,0,One Size,25.24
+Shoes,Skechers,Fair,4.3,2,2866,0,XXL,10.98
+Books,Limited Edition,Excellent,0.2,4,4945,1,L,24.99
+Books,Hardcover,Good,3.9,7,1790,1,XS,8.85
+Clothing,Gap,Excellent,1.7,4,2945,0,M,19.89
+Books,Limited Edition,Poor,8.7,2,1934,1,9,4.16
+Clothing,Prada,Good,2.6,5,232,0,M,85.65
+Home & Kitchen,Dyson,Fair,0.5,4,316,1,10,45.25
+Electronics,JBL,Excellent,0.6,11,1178,0,8,91.5
+Bags,Mansur Gavriel,Excellent,9.1,3,1032,1,XXL,115.02
+Books,First Edition,Excellent,10.0,3,2138,0,10,17.17
+Home & Kitchen,Lodge,Good,1.7,11,386,1,N/A,33.71
+Home & Kitchen,Le Creuset,Good,0.9,1,561,0,8,96.94
+Bags,Michael Kors,Good,4.1,12,1651,0,S,87.36
+Electronics,LG,Good,2.8,3,2612,1,11,74.48
+Shoes,Converse,Excellent,3.2,6,1046,1,N/A,42.04
+Electronics,Sony,Excellent,1.8,8,294,1,S,209.23
+Home & Kitchen,All-Clad,Good,1.5,10,2883,1,12,116.15
+Clothing,Levi's,Excellent,1.1,7,2376,1,8,30.59
+Books,Ex-Library,Excellent,1.8,6,1921,1,6,3.75
+Clothing,Nike,Good,1.4,12,3667,0,11,42.89
+Home & Kitchen,KitchenAid,Excellent,6.9,11,3058,1,One Size,78.12
+Shoes,Nike,Good,5.3,7,2648,0,N/A,65.42
+Clothing,Adidas,Excellent,3.1,4,269,1,11,34.03
+Clothing,Nike,Good,1.2,9,1179,0,XS,28.95
+Electronics,HP,Fair,0.2,3,1276,0,10,70.06
+Books,Ex-Library,Excellent,2.8,7,155,1,10,3.62
+Home & Kitchen,Instant Pot,Good,0.5,3,4403,1,12,32.84
+Books,Signed Copy,Good,8.5,7,3249,0,9,23.74
+Books,Paperback,Excellent,0.9,5,4592,0,10,8.89
+Bags,Fossil,Excellent,0.3,6,4768,1,9,85.2
+Electronics,Samsung,Fair,1.4,4,3181,0,One Size,88.31
+Bags,Herschel,Fair,1.5,7,3884,1,N/A,36.28
+Electronics,Canon,Excellent,2.6,1,4816,0,L,143.11
+Home & Kitchen,OXO,Good,1.3,3,757,1,10,34.2
+Electronics,Nikon,Like New,5.0,12,3712,1,7,206.95
+Books,Paperback,Like New,6.0,7,3628,1,One Size,5.82
+Books,Signed Copy,Like New,5.7,9,104,1,8,33.01
+Home & Kitchen,Dyson,Fair,0.9,3,2539,1,N/A,44.11
+Clothing,Prada,Excellent,0.1,3,4857,0,S,175.39
+Home & Kitchen,Cuisinart,Excellent,2.1,10,1113,0,N/A,60.25
+Bags,Michael Kors,Good,2.3,5,1388,1,N/A,91.91
+Clothing,Adidas,Fair,4.8,2,1833,1,N/A,17.56
+Clothing,Uniqlo,Like New,3.6,4,3144,1,XXL,27.83
+Shoes,Converse,Fair,5.8,10,3044,0,M,18.67
+Clothing,Patagonia,Like New,0.2,7,4745,0,XS,56.84
+Bags,Vera Bradley,Excellent,7.9,10,3535,0,9,42.76
+Bags,Longchamp,Excellent,12.8,6,4286,0,6,75.42
+Electronics,Lenovo,Excellent,1.5,12,113,0,8,120.47
+Electronics,Bose,Excellent,0.2,1,1256,1,10,144.25
+Books,Mass Market,Good,4.8,12,2841,1,L,3.9
+Books,First Edition,Fair,4.1,9,2192,1,S,15.63
+Home & Kitchen,Dyson,Excellent,2.9,2,2087,1,S,80.9
+Home & Kitchen,Cuisinart,Excellent,5.0,6,377,0,7,47.9
+Home & Kitchen,IKEA,Good,0.6,5,2379,0,L,14.76
+Shoes,Vans,Excellent,10.5,5,1835,1,One Size,27.5
+Home & Kitchen,Lodge,Excellent,0.5,2,1932,0,S,42.85
+Electronics,Bose,Like New,2.3,2,4812,1,One Size,234.14
+Electronics,Samsung,Good,4.4,12,3865,0,10,172.6
+Electronics,Dell,Excellent,0.6,11,617,1,9,145.77
+Electronics,Lenovo,Excellent,1.1,5,4116,0,11,150.37
+Books,Book Club,Good,2.7,6,850,0,6,4.35
+Clothing,Adidas,Like New,0.1,7,4511,0,10,53.25
+Clothing,Levi's,Excellent,2.1,2,1333,0,XXL,30.55
+Electronics,Nikon,Good,0.2,11,1772,0,6,180.91
+Clothing,Zara,Like New,0.0,1,2410,1,N/A,22.78
+Electronics,Samsung,Excellent,13.0,10,3837,1,XL,105.73
+Home & Kitchen,All-Clad,Poor,3.7,12,952,1,10,38.64
+Clothing,Nike,Good,1.7,12,4848,1,12,41.74
+Clothing,Ralph Lauren,Good,0.2,2,2009,0,XS,57.05
+Clothing,Ralph Lauren,Excellent,1.4,8,4355,0,11,65.27
+Electronics,Canon,Excellent,4.5,4,1852,0,XXL,135.93
+Shoes,Vans,Fair,0.6,5,2137,1,12,33.8
+Electronics,Samsung,Fair,2.3,10,2886,0,XS,91.88
+Home & Kitchen,KitchenAid,Excellent,0.3,10,1637,1,7,110.86
+Books,Ex-Library,Fair,4.7,8,3239,0,9,1.9
+Home & Kitchen,OXO,Good,5.3,2,893,1,XS,20.51
+Bags,JanSport,Like New,3.0,10,147,1,XS,47.0
+Books,Ex-Library,Good,5.2,12,442,0,N/A,2.45
+Bags,Longchamp,Good,0.0,4,4602,0,XS,99.79
+Clothing,Nike,Excellent,2.5,2,3924,1,M,41.56
+Clothing,Adidas,Excellent,0.2,4,3562,0,8,35.14
+Shoes,Timberland,Good,2.2,12,1769,0,M,47.34
+Home & Kitchen,IKEA,Fair,3.8,5,303,0,S,8.73
+Bags,Mansur Gavriel,Fair,18.3,12,2774,0,11,33.19
+Home & Kitchen,Cuisinart,Like New,4.0,1,439,0,One Size,60.81
+Electronics,Sony,Good,5.1,8,518,1,9,142.4
+Electronics,JBL,Good,0.3,11,4576,1,12,78.63
+Bags,Michael Kors,Fair,1.2,12,3537,0,9,62.54
+Electronics,Sony,Fair,3.4,4,3996,1,S,101.66
+Bags,Mansur Gavriel,Excellent,0.4,1,4163,0,XL,229.7
+Clothing,Adidas,Good,0.3,2,2654,1,L,30.16
+Shoes,Puma,Excellent,1.5,9,3908,0,XL,37.22
+Bags,Mansur Gavriel,Like New,1.5,12,470,1,XL,243.59
+Clothing,Gucci,Like New,0.1,11,1148,0,S,231.51
+Clothing,Ralph Lauren,Good,0.3,5,376,1,8,48.0
+Electronics,Bose,Excellent,11.6,11,3477,0,8,122.87
+Shoes,Dr. Martens,Like New,5.4,10,2445,1,N/A,79.44
+Electronics,Dell,Poor,1.7,3,3597,0,N/A,30.24
+Clothing,Prada,Good,2.4,11,4527,1,10,122.16
+Shoes,Yeezy,Excellent,2.9,5,2086,0,9,158.36
+Shoes,Vans,Poor,3.4,10,372,1,6,13.7
+Electronics,Sony,Good,4.2,9,941,0,XS,115.2
+Shoes,Adidas,Like New,0.6,1,3754,1,S,108.22
+Home & Kitchen,Roomba,Excellent,1.9,6,626,1,7,80.83
+Home & Kitchen,KitchenAid,Excellent,3.3,6,1513,0,XS,78.38
+Home & Kitchen,KitchenAid,Excellent,4.9,12,4244,1,XL,72.61
+Home & Kitchen,Vitamix,Like New,5.7,2,1972,1,7,117.82
+Shoes,Reebok,Fair,0.2,5,4625,1,XS,24.22
+Bags,Coach,Good,1.1,5,2857,1,L,110.88
+Home & Kitchen,Cuisinart,Excellent,5.1,9,2737,1,6,53.1
+Home & Kitchen,Staub,Fair,1.1,5,2962,1,S,70.06
+Shoes,Vans,Excellent,13.5,5,4151,0,XXL,22.59
+Clothing,Uniqlo,Fair,0.8,12,3138,1,8,14.53
+Electronics,Asus,Good,0.6,1,4164,1,XS,88.66
+Home & Kitchen,Le Creuset,Excellent,7.7,7,757,0,7,116.33
+Bags,Coach,Like New,1.5,2,4896,0,12,162.56
+Books,Textbook,Good,2.4,6,37,1,N/A,7.99
+Home & Kitchen,OXO,Poor,3.3,12,2614,1,6,12.91
+Home & Kitchen,Vitamix,Good,1.7,3,2834,0,One Size,89.24
+Clothing,Gucci,Good,1.7,7,1208,1,XS,132.26
+Books,Ex-Library,Poor,2.1,5,1691,0,XS,1.3
+Books,Rare Print,Good,1.3,4,2054,1,M,24.19
+Electronics,Samsung,Like New,3.4,9,2749,1,XXL,207.15
+Electronics,Apple,Good,4.6,8,2768,0,7,244.12
+Bags,Tory Burch,Excellent,1.9,12,4941,0,11,145.48
+Clothing,Zara,Poor,0.3,4,4111,0,7,5.94
+Clothing,H&M,Poor,3.3,1,4928,0,11,4.48
+Home & Kitchen,Le Creuset,Good,1.1,4,1238,1,7,113.39
+Electronics,Sony,Like New,4.5,12,1840,1,XXL,247.2
+Electronics,JBL,Fair,9.7,11,1413,1,XS,35.56
+Shoes,Adidas,Poor,0.7,6,987,1,L,29.73
+Electronics,HP,Excellent,0.3,3,2288,1,8,142.79
+Electronics,Sony,Poor,3.6,11,4881,1,10,67.18
+Books,Limited Edition,Excellent,1.1,11,4990,0,9,25.25
+Bags,Tory Burch,Good,2.9,10,4614,1,12,107.61
+Home & Kitchen,Instant Pot,Good,0.0,7,2121,1,N/A,35.97
+Home & Kitchen,Vitamix,Like New,7.3,5,2144,0,S,106.34
+Home & Kitchen,IKEA,Excellent,3.5,1,62,1,S,15.51
+Clothing,Prada,Excellent,1.3,1,1278,1,6,147.94
+Clothing,Uniqlo,Good,0.2,9,241,0,XS,20.27
+Electronics,Lenovo,Good,1.5,6,3359,0,6,78.8
+Electronics,LG,Excellent,3.0,9,1735,1,S,98.21
+Books,Limited Edition,Poor,5.7,3,3412,0,7,5.44
+Electronics,Bose,Good,2.2,7,2025,1,N/A,102.58
+Clothing,Ralph Lauren,Good,1.8,4,3136,0,9,43.59
+Clothing,Patagonia,Good,0.4,12,1895,1,N/A,50.19
+Clothing,H&M,Good,1.1,2,2802,0,M,10.06
+Shoes,Yeezy,Poor,3.2,12,4643,1,10,57.18
+Clothing,Zara,Excellent,11.4,5,3032,0,9,10.92
+Home & Kitchen,Le Creuset,Excellent,2.4,7,4733,0,6,147.22
+Bags,Vera Bradley,Excellent,0.6,6,4836,0,8,55.36
+Bags,Herschel,Excellent,2.9,9,366,0,One Size,48.03
+Bags,Fossil,Like New,5.1,11,19,1,XS,54.89
+Home & Kitchen,KitchenAid,Fair,10.5,11,3716,0,N/A,29.69
+Home & Kitchen,Lodge,Excellent,0.4,4,3403,0,7,51.93
+Home & Kitchen,Staub,Excellent,5.9,9,3317,1,7,88.22
+Electronics,Lenovo,Fair,0.7,4,4371,0,6,66.8
+Home & Kitchen,Roomba,Good,5.5,5,641,0,L,40.77
+Bags,Coach,Excellent,3.0,12,3051,0,12,166.13
+Bags,Tory Burch,Good,1.4,7,1373,0,11,94.06
+Electronics,Canon,Excellent,0.9,11,4798,0,12,193.67
+Books,Hardcover,Fair,3.0,1,4021,1,12,4.4
+Books,Hardcover,Fair,11.8,5,686,1,7,3.56
+Bags,Tory Burch,Good,0.2,4,4180,1,6,96.57
+Bags,Herschel,Good,2.9,12,4445,1,11,58.5
+Books,Vintage,Good,3.1,4,1863,1,XL,13.66
+Electronics,HP,Good,2.6,11,1562,0,S,80.42
+Home & Kitchen,Roomba,Good,7.0,12,1421,0,8,49.84
+Home & Kitchen,All-Clad,Good,2.0,8,914,1,11,88.94
+Clothing,Uniqlo,Like New,2.3,3,1588,1,7,32.14
+Home & Kitchen,Vitamix,Like New,3.0,8,1410,0,9,126.28
+Books,Limited Edition,Good,1.5,10,1017,1,One Size,15.63
+Bags,Louis Vuitton,Excellent,1.9,6,2089,1,M,639.02
+Clothing,Levi's,Fair,6.0,4,3114,1,12,12.65
+Electronics,Apple,Good,0.3,4,4116,1,7,256.22
+Bags,Vera Bradley,Good,2.5,8,2274,1,L,37.27
+Clothing,Adidas,Good,4.0,8,83,1,10,21.44
+Books,Ex-Library,Good,5.0,7,2452,0,8,2.98
+Electronics,Samsung,Excellent,5.8,10,2539,1,6,136.22
+Books,First Edition,Fair,5.7,12,2782,1,L,16.43
+Books,Book Club,Excellent,1.3,11,944,1,6,5.46
+Clothing,Adidas,Good,2.5,9,1665,0,XXL,27.34
+Shoes,Yeezy,Fair,0.9,1,3861,0,XXL,82.0
+Shoes,Skechers,Good,0.8,10,4859,0,S,23.02
+Books,Signed Copy,Excellent,1.0,3,2122,0,XS,31.06
+Electronics,Samsung,Good,4.1,3,2791,1,10,104.61
+Home & Kitchen,Roomba,Good,2.4,10,1104,0,11,53.08
+Clothing,Ralph Lauren,Good,0.2,9,68,0,7,50.76
+Shoes,Reebok,Fair,2.5,2,343,1,M,19.16
+Electronics,Nikon,Excellent,1.9,2,526,0,M,147.29
+Clothing,North Face,Excellent,2.4,8,1959,0,XXL,49.74
+Bags,Louis Vuitton,Like New,5.0,1,4787,0,XL,551.72
+Bags,Longchamp,Good,2.2,1,4892,0,XL,96.74
+Books,Vintage,Good,4.3,8,1874,0,XS,10.51
+Shoes,Yeezy,Good,2.8,6,4261,1,11,126.24
+Electronics,Samsung,Excellent,7.7,7,724,1,XXL,130.27
+Clothing,H&M,Good,1.7,2,4731,1,11,10.71
+Clothing,Gap,Good,9.3,1,3020,0,XS,9.25
+Bags,Kate Spade,Excellent,1.7,1,4780,0,8,100.85
+Home & Kitchen,Roomba,Good,6.8,11,2101,1,XL,54.15
+Bags,Louis Vuitton,Good,16.5,7,4356,0,L,121.49
+Clothing,Gap,Good,0.5,7,1007,1,L,15.6
+Bags,Fossil,Good,0.3,12,2668,1,11,67.86
+Bags,Michael Kors,Good,7.5,2,4250,1,10,47.97
+Shoes,Dr. Martens,Poor,4.6,8,112,0,One Size,16.34
+Books,Hardcover,Good,2.0,11,4078,0,XS,6.45
+Home & Kitchen,Roomba,Good,1.9,7,3729,1,6,64.25
+Books,Vintage,Good,0.5,8,2675,1,11,15.51
+Shoes,Puma,Fair,1.4,10,2523,0,N/A,18.22
+Books,First Edition,Fair,2.9,2,497,1,6,12.74
+Bags,Fjallraven,Like New,0.3,10,3389,0,9,120.71
+Clothing,North Face,Excellent,3.8,12,2624,0,N/A,45.49
+Home & Kitchen,Lodge,Fair,6.0,5,1656,0,6,15.76
+Home & Kitchen,Cuisinart,Good,10.3,10,3272,0,M,29.63
+Shoes,Jordan,Fair,3.4,6,3204,1,S,80.29
+Home & Kitchen,Roomba,Good,1.5,8,3930,1,XS,73.95
+Bags,Coach,Like New,1.0,8,3130,0,10,189.49
+Electronics,Canon,Excellent,1.0,12,2968,0,N/A,209.75
+Shoes,Vans,Like New,0.4,12,4346,1,N/A,91.3
+Clothing,North Face,Good,2.3,5,4499,1,One Size,49.97
+Home & Kitchen,Roomba,Excellent,2.1,6,4315,0,XXL,93.33
+Home & Kitchen,Le Creuset,Good,0.2,1,797,0,M,93.75
+Home & Kitchen,All-Clad,Like New,1.3,2,1464,1,L,136.37
+Bags,Kate Spade,Fair,2.2,3,4128,1,S,68.09
+Clothing,Gucci,Good,4.7,4,1225,1,12,114.73
+Electronics,HP,Poor,10.1,10,391,0,XL,21.68
+Bags,Tory Burch,Excellent,4.3,7,85,1,XL,121.54
+Home & Kitchen,Lodge,Good,2.5,4,4746,1,10,37.08
+Clothing,Gucci,Excellent,1.3,6,4326,1,N/A,180.24
+Clothing,H&M,Good,1.8,1,4355,1,L,12.88
+Books,Mass Market,Good,0.6,2,2175,1,8,3.82
+Books,Limited Edition,Poor,2.6,10,4075,0,10,6.99
+Books,Signed Copy,Good,11.0,5,2705,0,XXL,14.22
+Shoes,Skechers,Good,0.9,8,1264,1,10,21.67
+Electronics,Samsung,Good,5.5,4,1670,1,M,101.82
+Electronics,Asus,Fair,1.1,11,2652,0,XXL,51.12
+Home & Kitchen,Cuisinart,Excellent,0.3,8,1896,1,6,64.01
+Books,Paperback,Excellent,1.7,4,949,0,XS,6.93
+Home & Kitchen,Vitamix,Fair,8.8,1,4621,1,M,51.34
+Home & Kitchen,OXO,Good,3.9,4,3272,1,8,24.45
+Electronics,Nikon,Good,1.3,4,1681,0,6,126.95
+Bags,Herschel,Fair,1.4,8,3037,1,XL,32.65
+Bags,Coach,Fair,2.8,7,4848,0,M,79.41
+Bags,Vera Bradley,Like New,1.3,10,3569,1,XXL,70.75
+Shoes,Reebok,Good,4.9,10,1310,1,8,25.11
+Books,Hardcover,Good,1.7,3,508,0,12,6.2
+Shoes,New Balance,Good,9.7,6,317,1,XS,26.64
+Electronics,Dell,Fair,0.8,3,2701,0,9,63.15
+Bags,Fossil,Like New,1.1,2,2690,0,XS,71.97
+Books,First Edition,Like New,1.1,7,2918,1,XXL,34.5
+Books,Signed Copy,Good,0.6,9,1291,1,S,29.68
+Electronics,LG,Excellent,3.3,2,782,1,10,83.16
+Electronics,JBL,Like New,1.5,1,579,0,8,86.45
+Bags,Coach,Excellent,0.1,2,4905,0,7,153.26
+Clothing,Levi's,Good,11.1,1,4552,1,12,12.17
+Home & Kitchen,Le Creuset,Excellent,1.2,7,2684,1,XS,163.9
+Shoes,Adidas,Excellent,0.9,12,1526,1,6,77.48
+Bags,Fjallraven,Good,1.2,8,225,0,N/A,61.1
+Shoes,Reebok,Poor,5.9,12,3025,1,7,9.92
+Electronics,Sony,Excellent,2.3,4,3340,0,XXL,164.39
+Home & Kitchen,OXO,Fair,1.6,3,4800,1,S,21.26
+Shoes,Timberland,Fair,3.0,10,2536,1,XS,38.63
+Electronics,Dell,Good,3.1,6,4693,0,N/A,96.8
+Home & Kitchen,Cuisinart,Good,7.9,11,252,0,XL,34.62
+Home & Kitchen,Lodge,Like New,0.7,7,440,0,7,44.32
+Electronics,Nikon,Good,7.9,10,1833,1,M,114.31
+Home & Kitchen,OXO,Excellent,1.1,8,1004,0,11,30.62
+Books,Rare Print,Excellent,1.3,11,4325,1,7,35.05
+Shoes,New Balance,Excellent,0.7,4,973,0,11,79.93
+Shoes,Puma,Fair,0.3,9,765,1,One Size,22.81
+Electronics,LG,Good,1.6,2,2049,1,11,88.66
+Books,Textbook,Like New,3.0,7,732,1,S,15.23
+Electronics,Nikon,Fair,10.5,11,1444,1,S,60.5
+Electronics,JBL,Like New,2.0,1,2490,0,10,99.7
+Books,Hardcover,Like New,1.2,6,3564,0,7,10.8
+Electronics,Apple,Good,0.1,10,1358,1,10,282.43
+Electronics,Asus,Excellent,3.1,7,3109,1,XS,76.01
+Bags,Tory Burch,Good,4.6,1,261,1,7,77.51
+Books,Mass Market,Good,1.0,11,2778,1,8,4.55
+Books,Mass Market,Good,0.9,9,3721,1,7,4.1
+Books,Textbook,Excellent,1.5,8,1905,1,12,15.55
+Clothing,H&M,Good,0.7,9,4743,0,XL,14.46
+Electronics,Dell,Good,0.0,12,2470,1,11,148.78
+Electronics,Lenovo,Good,2.4,8,3731,1,6,116.89
+Clothing,Zara,Good,5.6,9,1627,1,9,13.33
+Books,Mass Market,Excellent,1.5,1,4092,1,10,4.4
+Shoes,Timberland,Like New,12.1,6,66,0,10,42.7
+Home & Kitchen,Vitamix,Excellent,1.7,7,2925,1,N/A,139.9
+Bags,Fjallraven,Excellent,4.6,8,1556,0,M,70.5
+Electronics,Canon,Good,0.5,4,705,0,S,144.78
+Home & Kitchen,Roomba,Good,2.0,3,90,0,XL,48.74
+Home & Kitchen,All-Clad,Good,1.9,3,1832,1,L,73.06
+Home & Kitchen,Lodge,Good,3.6,3,3811,1,10,30.18
+Shoes,Skechers,Poor,1.6,9,4606,1,One Size,9.5
+Shoes,Converse,Fair,1.1,9,1841,1,M,25.2
+Clothing,Patagonia,Excellent,3.4,5,1071,0,M,44.78
+Books,First Edition,Good,3.9,6,3944,1,XL,22.15
+Bags,Kate Spade,Like New,2.2,4,4948,0,XL,110.76
+Clothing,Zara,Excellent,0.9,6,2122,1,M,26.35
+Shoes,New Balance,Good,2.3,11,2882,0,XXL,49.2
+Home & Kitchen,KitchenAid,Good,10.7,2,2337,0,9,41.22
+Shoes,Yeezy,Fair,5.2,12,2845,1,XS,64.49
+Shoes,New Balance,Excellent,0.2,3,860,1,6,59.45
+Clothing,Gap,Good,0.1,5,449,1,9,18.49
+Shoes,Adidas,Like New,2.0,12,2336,1,XS,115.18
+Books,Mass Market,Excellent,0.4,1,2170,0,L,4.05
+Home & Kitchen,Lodge,Good,0.1,12,2990,1,7,53.73
+Shoes,Jordan,Like New,3.2,8,1219,0,N/A,129.96
+Books,Vintage,Good,0.3,6,3086,0,S,15.47
+Bags,Vera Bradley,Excellent,1.2,3,560,0,10,49.74
+Bags,JanSport,Excellent,1.5,7,2330,0,One Size,33.68
+Clothing,Gap,Good,3.5,10,2529,1,7,16.27
+Bags,Fossil,Good,1.4,9,1153,0,S,56.04
+Shoes,Yeezy,Good,4.7,7,2135,0,N/A,129.86
+Clothing,Ralph Lauren,Excellent,15.7,10,3553,1,XXL,28.78
+Home & Kitchen,Le Creuset,Excellent,1.5,4,4074,0,XS,183.79
+Electronics,Lenovo,Poor,2.0,11,3309,0,12,31.43
+Books,Rare Print,Excellent,0.7,8,3322,0,S,25.65
+Books,Vintage,Fair,0.6,9,87,0,12,8.38
+Shoes,New Balance,Excellent,0.4,6,2755,1,N/A,72.35
+Books,First Edition,Fair,3.1,6,427,0,6,12.16
+Bags,Mansur Gavriel,Like New,1.0,3,3301,1,S,292.43
+Clothing,Gucci,Fair,0.5,9,4613,0,6,102.95
+Home & Kitchen,Instant Pot,Good,1.5,1,3,0,M,28.68
+Electronics,Apple,Like New,3.6,1,289,0,XXL,315.11
+Electronics,Canon,Excellent,1.0,7,2544,0,XL,184.58
+Books,Hardcover,Excellent,4.1,2,4897,0,7,7.91
+Home & Kitchen,IKEA,Good,0.4,5,1391,1,8,17.75
+Electronics,Sony,Excellent,2.7,6,2233,1,8,198.11
+Shoes,Adidas,Like New,0.6,9,419,0,10,87.06
+Shoes,Jordan,Fair,0.0,1,726,0,XS,67.65
+Home & Kitchen,Le Creuset,Excellent,0.4,11,415,1,7,162.84
+Shoes,Yeezy,Like New,3.6,5,2671,1,7,195.0
+Books,Graphic Novel,Excellent,1.6,7,4602,1,L,7.96
+Shoes,Converse,Excellent,1.1,8,1270,1,11,51.15
+Books,Ex-Library,Excellent,2.9,11,716,0,N/A,4.93
+Shoes,Converse,Excellent,7.1,11,1237,1,M,38.12
+Bags,Fossil,Good,0.3,5,4368,1,8,65.95
+Books,First Edition,Good,3.9,4,3425,0,M,17.89
+Shoes,Reebok,Poor,0.4,12,732,0,XL,14.56
+Electronics,Canon,Good,2.2,3,4865,1,12,149.53
+Shoes,Jordan,Excellent,0.2,1,1250,1,XXL,145.21
+Books,Vintage,Excellent,0.6,11,142,1,8,19.8
+Home & Kitchen,Instant Pot,Like New,0.1,12,2718,0,8,53.25
+Electronics,HP,Excellent,6.2,8,831,0,7,103.29
+Electronics,LG,Excellent,8.9,1,273,0,One Size,66.54
+Clothing,Uniqlo,Good,0.3,1,4222,0,XS,13.83
+Home & Kitchen,All-Clad,Good,1.2,9,4137,1,9,114.33
+Bags,Vera Bradley,Excellent,0.8,3,3162,0,S,52.09
+Bags,Kate Spade,Good,4.3,4,4328,0,8,69.26
+Shoes,Reebok,Excellent,0.3,8,1825,0,One Size,49.07
+Shoes,Yeezy,Excellent,0.4,3,4494,1,N/A,181.84
+Electronics,JBL,Excellent,1.0,6,3642,1,S,97.15
+Electronics,Apple,Fair,1.5,9,1739,0,XL,189.53
+Books,Textbook,Excellent,0.3,7,3405,0,N/A,15.31
+Electronics,Samsung,Fair,1.0,3,3826,1,8,110.3
+Clothing,H&M,Good,2.0,5,4946,0,8,11.17
+Clothing,Levi's,Good,1.0,11,1325,1,XL,20.46
+Electronics,Nikon,Fair,4.9,3,4611,1,L,65.32
+Clothing,Gucci,Good,3.4,9,32,1,XXL,116.26
+Home & Kitchen,All-Clad,Excellent,12.5,6,1401,0,11,70.66
+Shoes,Vans,Good,6.8,2,599,1,One Size,25.88
+Books,Mass Market,Fair,2.8,8,4913,0,L,2.77
+Bags,Fjallraven,Like New,1.2,4,1053,1,6,79.52
+Home & Kitchen,Cuisinart,Like New,0.6,5,1627,0,XS,77.68
+Electronics,Lenovo,Poor,3.6,3,1802,0,6,33.46
+Home & Kitchen,KitchenAid,Excellent,1.1,3,4035,1,XL,97.95
+Electronics,Sony,Good,0.6,5,4906,0,L,166.35
+Home & Kitchen,KitchenAid,Like New,0.4,3,3620,1,L,102.9
+Bags,JanSport,Excellent,1.8,5,899,0,XXL,30.92
+Electronics,JBL,Like New,1.4,6,1013,1,M,80.83
+Home & Kitchen,Cuisinart,Good,2.3,11,2634,1,M,55.23
+Shoes,Dr. Martens,Excellent,0.3,7,4995,1,7,79.58
+Shoes,New Balance,Good,3.3,1,3646,0,XL,43.69
+Clothing,Zara,Good,1.1,10,687,1,6,17.8
+Bags,Michael Kors,Fair,4.5,9,2124,1,XL,50.84
+Bags,Michael Kors,Excellent,6.2,10,3549,0,L,86.33
+Shoes,Timberland,Poor,1.1,1,1712,1,L,19.17
+Books,Limited Edition,Good,6.6,6,4758,1,12,14.98
+Bags,Coach,Good,6.0,9,4918,0,10,112.31
+Home & Kitchen,Staub,Like New,2.5,4,24,0,6,96.08
+Clothing,Ralph Lauren,Fair,11.9,11,1730,0,XS,20.86
+Shoes,Converse,Fair,7.9,3,937,0,8,14.42
+Shoes,Timberland,Fair,1.9,4,654,0,XXL,34.44
+Bags,Longchamp,Good,0.6,10,4376,1,M,112.62
+Electronics,Nikon,Good,9.3,8,3915,1,10,106.71
+Clothing,Gucci,Like New,6.9,10,419,0,M,141.86
+Shoes,Puma,Fair,1.3,1,415,1,10,15.23
+Clothing,Levi's,Good,2.1,11,3001,0,L,25.26
+Bags,Kate Spade,Like New,0.5,8,481,0,9,137.6
+Shoes,Yeezy,Like New,0.7,10,1759,0,8,237.99
+Clothing,Adidas,Good,4.5,5,114,0,XXL,17.76
+Books,Limited Edition,Fair,3.0,7,3787,0,7,8.25
+Electronics,Canon,Like New,3.5,3,611,0,8,164.68
+Bags,Herschel,Poor,6.5,8,2711,1,N/A,15.18
+Electronics,LG,Good,4.0,9,2498,0,One Size,68.83
+Electronics,Bose,Poor,4.9,8,4183,0,S,54.72
+Electronics,Bose,Excellent,1.4,2,1877,1,M,196.8
+Books,Hardcover,Excellent,6.3,10,432,0,L,7.19
+Electronics,HP,Excellent,0.9,3,4318,0,One Size,116.92
+Books,Hardcover,Good,1.8,5,2248,1,M,8.96
+Books,Ex-Library,Fair,5.4,11,2248,0,7,2.15
+Bags,Herschel,Like New,4.3,3,2155,0,11,65.82
+Bags,Herschel,Like New,0.1,1,2621,1,XXL,68.62
+Shoes,Adidas,Like New,0.2,12,1576,0,One Size,102.36
+Books,Vintage,Good,4.0,10,4324,0,8,11.24
+Books,Ex-Library,Like New,1.4,12,4914,1,6,5.94
+Books,Limited Edition,Poor,6.8,12,1229,0,S,4.79
+Shoes,Adidas,Excellent,4.9,3,4876,1,12,65.14
+Electronics,HP,Excellent,6.7,8,695,1,12,97.56
+Clothing,Gap,Excellent,5.9,12,2644,1,XL,17.32
+Clothing,Nike,Good,4.4,6,584,1,11,29.28
+Books,Book Club,Like New,4.4,3,1442,1,10,6.17
+Home & Kitchen,IKEA,Excellent,2.2,2,1,0,N/A,18.65
+Clothing,Zara,Excellent,0.1,7,2914,0,7,22.69
+Books,Rare Print,Fair,0.7,8,2235,0,6,16.59
+Books,Vintage,Good,8.9,4,4719,1,One Size,7.94
+Electronics,Canon,Like New,0.2,9,1780,1,12,220.82
+Home & Kitchen,KitchenAid,Excellent,5.9,12,1760,1,6,86.43
+Books,Signed Copy,Like New,3.9,12,43,1,XL,39.19
+Shoes,Skechers,Fair,1.8,4,340,0,12,8.56
+Clothing,Uniqlo,Excellent,2.8,5,797,1,XL,19.97
+Home & Kitchen,Dyson,Excellent,2.2,4,1069,0,6,89.38
+Shoes,Vans,Fair,10.4,9,4555,1,S,23.63
+Home & Kitchen,OXO,Like New,3.8,10,2910,1,7,32.56
+Home & Kitchen,OXO,Like New,12.6,7,4584,0,XXL,27.43
+Bags,Fossil,Excellent,1.7,8,3902,1,11,79.3
+Shoes,Adidas,Excellent,0.7,11,102,1,XXL,101.08
+Home & Kitchen,KitchenAid,Fair,2.7,8,4553,0,9,47.11
+Shoes,Timberland,Excellent,0.4,1,1181,1,XS,57.52
+Clothing,Uniqlo,Excellent,2.1,7,1733,0,One Size,24.3
+Electronics,LG,Good,3.6,4,3054,1,10,80.91
+Books,Mass Market,Excellent,1.2,8,189,0,9,3.59
+Books,First Edition,Excellent,0.6,7,1879,0,XXL,22.86
+Electronics,LG,Excellent,4.2,5,3513,1,M,97.21
+Home & Kitchen,Lodge,Poor,3.8,7,1548,0,N/A,12.13
+Clothing,Gap,Excellent,6.9,5,4429,0,L,16.67
+Bags,JanSport,Excellent,1.1,3,2028,1,8,35.68
+Bags,Fossil,Fair,0.7,10,4635,1,11,49.85
+Clothing,North Face,Fair,0.2,2,3251,1,One Size,28.17
+Electronics,Apple,Excellent,2.5,7,3242,1,L,352.4
+Shoes,Timberland,Excellent,5.3,3,2109,0,M,51.69
+Home & Kitchen,Cuisinart,Excellent,0.7,8,761,0,N/A,68.89
+Home & Kitchen,All-Clad,Good,7.4,1,1085,1,9,59.16
+Shoes,Timberland,Excellent,2.3,1,1994,1,One Size,56.17
+Books,Ex-Library,Excellent,2.8,8,796,0,7,4.13
+Home & Kitchen,KitchenAid,Poor,0.4,9,4902,1,XL,31.94
+Home & Kitchen,KitchenAid,Like New,1.7,9,4879,0,8,123.09
+Books,Graphic Novel,Poor,5.5,8,50,1,6,2.27
+Clothing,Prada,Good,1.7,6,2876,0,7,90.1
+Clothing,Patagonia,Like New,2.5,6,594,1,11,58.81
+Home & Kitchen,KitchenAid,Like New,5.9,9,3390,1,12,111.1
+Bags,Michael Kors,Poor,10.4,5,3680,1,6,21.88
+Shoes,Adidas,Good,4.0,10,3920,1,XL,63.59
+Bags,Michael Kors,Good,0.7,4,3604,1,One Size,65.51
+Electronics,Lenovo,Excellent,0.6,3,3008,0,10,124.94
+Electronics,Lenovo,Fair,3.3,8,4723,1,9,61.76
+Shoes,Yeezy,Excellent,2.7,7,4395,1,S,180.37
+Bags,Fjallraven,Like New,1.1,6,560,1,L,86.07
+Electronics,Canon,Good,6.6,9,580,0,S,116.34
+Bags,Michael Kors,Excellent,1.6,10,4591,0,N/A,114.24
+Clothing,Nike,Excellent,1.5,1,3948,1,M,34.12
+Shoes,Dr. Martens,Good,4.2,9,1479,1,XXL,59.05
+Books,First Edition,Excellent,1.6,12,4574,1,6,28.67
+Books,Ex-Library,Good,0.1,2,582,1,One Size,3.12
+Bags,Herschel,Excellent,1.6,9,3603,1,8,65.04
+Bags,Michael Kors,Good,1.6,10,2267,0,10,88.17
+Shoes,Vans,Fair,3.5,8,891,1,M,23.92
+Electronics,Samsung,Good,7.5,12,2875,1,XXL,99.13
+Bags,Louis Vuitton,Excellent,3.8,2,3105,1,L,485.38
+Home & Kitchen,Cuisinart,Fair,1.0,2,3539,1,XL,25.83
+Clothing,Nike,Good,2.2,8,245,0,XL,28.58
+Electronics,HP,Excellent,0.9,11,4053,0,8,141.96
+Home & Kitchen,KitchenAid,Fair,3.2,2,3427,0,M,35.88
+Clothing,Gap,Fair,7.5,5,2429,0,One Size,7.6
+Books,Mass Market,Good,0.5,7,2878,1,XXL,4.42
+Shoes,Jordan,Good,1.5,12,3511,1,M,128.38
+Bags,JanSport,Excellent,4.5,7,1602,1,9,35.27
+Clothing,Prada,Excellent,0.1,2,1771,1,XXL,165.38
+Clothing,Gucci,Good,2.3,11,1504,0,7,143.51
+Clothing,Patagonia,Fair,2.6,11,3117,1,XL,33.73
+Shoes,Jordan,Excellent,0.2,6,2529,1,10,146.96
+Bags,Michael Kors,Excellent,4.1,3,2906,0,7,92.06
+Clothing,Adidas,Good,2.8,4,2546,1,N/A,34.83
+Clothing,Patagonia,Good,1.4,1,4705,0,XXL,39.9
+Bags,JanSport,Excellent,0.9,4,4895,1,XL,47.15
+Shoes,Puma,Fair,2.8,11,1125,1,6,20.86
+Clothing,Patagonia,Excellent,2.3,11,226,1,11,56.67
+Clothing,Gucci,Good,3.3,11,2422,1,L,121.64
+Shoes,Skechers,Like New,6.6,4,2311,0,9,27.55
+Electronics,Apple,Like New,0.3,7,1220,1,S,426.97
+Electronics,Apple,Good,0.5,1,4550,0,One Size,268.81
+Home & Kitchen,Roomba,Excellent,1.0,2,2705,1,XL,71.04
+Clothing,Patagonia,Good,1.5,4,509,1,L,39.86
+Electronics,Canon,Excellent,0.2,10,3837,1,6,181.77
+Shoes,Skechers,Good,3.3,6,1998,1,7,21.05
+Electronics,Sony,Good,0.4,7,2467,0,9,158.81
+Home & Kitchen,Dyson,Good,7.0,2,571,1,XL,56.18
+Home & Kitchen,Staub,Good,2.8,1,3489,0,One Size,87.94
+Clothing,Prada,Good,2.1,2,4487,1,One Size,101.23
+Shoes,Adidas,Good,12.0,1,845,1,9,29.48
+Clothing,Adidas,Like New,0.2,10,2894,0,11,51.64
+Home & Kitchen,Le Creuset,Excellent,1.7,5,4213,0,12,124.43
+Home & Kitchen,KitchenAid,Like New,1.9,3,204,1,M,109.07
+Clothing,Nike,Good,4.9,7,2681,0,9,30.0
+Books,Graphic Novel,Like New,0.4,12,2322,1,8,15.23
+Clothing,H&M,Poor,0.2,11,3452,0,M,3.96
+Home & Kitchen,OXO,Fair,0.7,6,2375,0,L,19.59
+Books,Book Club,Excellent,2.9,7,4948,1,7,5.58
+Clothing,Ralph Lauren,Fair,2.3,11,240,1,XL,31.39
+Electronics,Bose,Excellent,5.4,12,2109,1,7,209.83
+Electronics,Canon,Poor,0.7,6,540,1,One Size,53.62
+Books,Signed Copy,Good,0.3,10,4578,1,7,27.41
+Home & Kitchen,Instant Pot,Fair,1.6,6,1824,0,12,21.38
+Clothing,North Face,Poor,1.4,4,354,1,One Size,14.51
+Books,First Edition,Good,10.2,2,3290,1,S,14.07
+Books,Signed Copy,Good,1.9,9,4139,1,12,33.37
+Home & Kitchen,Staub,Excellent,0.2,10,4578,0,9,112.34
+Home & Kitchen,Le Creuset,Excellent,3.2,7,161,0,9,147.6
+Shoes,Puma,Good,0.3,1,3988,0,One Size,28.68
+Books,Textbook,Excellent,6.7,10,4851,0,L,11.93
+Home & Kitchen,Instant Pot,Good,1.5,9,2447,0,7,42.78
+Books,Signed Copy,Good,8.0,2,3457,1,XS,16.3
+Shoes,Puma,Excellent,1.0,4,1970,1,12,40.95
+Clothing,Nike,Excellent,0.7,3,529,0,10,46.03
+Home & Kitchen,All-Clad,Excellent,1.0,2,2000,1,One Size,122.71
+Home & Kitchen,All-Clad,Like New,0.9,12,3254,0,XXL,197.83
+Shoes,Yeezy,Excellent,0.5,5,1783,1,One Size,149.42
+Electronics,Apple,Like New,3.3,10,3997,0,XS,424.9
+Bags,Herschel,Good,2.2,12,2039,0,N/A,49.09
+Clothing,Prada,Excellent,2.9,5,3983,0,8,142.54
+Shoes,Converse,Fair,0.7,11,2280,0,7,28.26
+Home & Kitchen,Staub,Fair,3.8,6,359,1,XL,57.66
+Clothing,Levi's,Fair,1.0,10,3857,0,11,17.77
+Clothing,H&M,Good,2.9,1,257,0,8,8.53
+Bags,Louis Vuitton,Excellent,5.8,11,639,1,XXL,464.59
+Books,Limited Edition,Like New,1.3,4,3448,1,S,30.23
+Home & Kitchen,Vitamix,Good,1.8,7,3699,0,9,87.03
+Bags,Coach,Excellent,2.9,3,4325,0,7,146.17
+Books,Rare Print,Excellent,1.4,11,3867,0,7,37.62
+Home & Kitchen,IKEA,Good,5.3,9,3445,0,M,13.9
+Electronics,Bose,Excellent,2.5,10,2215,0,XXL,191.61
+Electronics,Bose,Good,4.4,8,4907,1,N/A,145.05
+Books,Ex-Library,Fair,3.0,1,1807,0,L,1.67
+Bags,Longchamp,Good,0.3,4,965,1,9,101.52
+Books,Rare Print,Good,0.3,2,3702,0,S,22.33
+Shoes,New Balance,Good,0.6,9,51,1,One Size,40.11
+Books,Limited Edition,Excellent,1.1,5,1772,0,XS,22.52
+Clothing,Prada,Good,1.4,11,2165,1,7,132.98
+Clothing,Patagonia,Like New,3.5,12,1031,1,N/A,80.75
+Clothing,Patagonia,Poor,1.4,2,621,1,L,13.2
+Books,Mass Market,Excellent,0.9,12,85,0,One Size,5.16
+Books,Book Club,Excellent,7.0,4,3334,1,XXL,4.49
+Electronics,Canon,Excellent,0.1,12,4182,0,11,208.19
+Electronics,Canon,Excellent,1.5,1,3534,1,XS,174.68
+Bags,Vera Bradley,Good,1.0,7,4139,1,10,47.59
+Home & Kitchen,All-Clad,Excellent,0.8,4,2456,0,12,110.93
+Books,Textbook,Fair,2.5,5,1026,1,S,6.32
+Bags,Mansur Gavriel,Excellent,7.3,1,740,0,11,133.91
+Home & Kitchen,Roomba,Excellent,0.7,8,3171,1,One Size,78.79
+Home & Kitchen,All-Clad,Like New,2.9,3,1359,1,7,131.21
+Clothing,Zara,Good,0.7,3,1298,0,11,15.69
+Electronics,Nikon,Good,13.1,7,3063,0,XXL,63.43
+Clothing,Gap,Poor,2.3,11,3588,1,8,5.45
+Bags,Longchamp,Fair,3.9,5,111,1,9,44.57
+Electronics,Sony,Fair,0.3,12,3011,1,XL,110.77
+Bags,Vera Bradley,Good,0.3,10,3072,0,10,44.27
+Bags,Fjallraven,Excellent,1.6,1,3800,0,M,66.79
+Clothing,Adidas,Good,5.4,11,849,1,7,21.47
+Books,Graphic Novel,Poor,0.8,8,3244,1,XXL,2.45
+Bags,Michael Kors,Good,0.5,1,4617,1,8,80.5
+Shoes,Vans,Good,0.7,1,4488,0,6,42.05
+Shoes,Puma,Like New,4.3,7,2223,0,M,37.59
+Clothing,Prada,Fair,0.6,3,3147,0,8,81.43
+Electronics,LG,Good,0.0,5,3514,0,6,65.64
+Clothing,North Face,Like New,0.7,3,4357,1,M,73.22
+Bags,Fjallraven,Like New,4.7,4,3191,1,L,80.28
+Books,First Edition,Good,1.3,2,3370,1,12,22.28
+Home & Kitchen,Staub,Like New,2.0,1,4354,1,6,116.71
+Bags,Longchamp,Excellent,1.3,7,1929,1,N/A,127.8
+Electronics,JBL,Good,3.7,11,4692,0,M,70.2
+Electronics,Canon,Like New,1.6,11,4487,1,12,218.95
+Home & Kitchen,Roomba,Like New,1.0,8,3984,1,XXL,124.98
+Home & Kitchen,Roomba,Excellent,3.2,5,2687,1,One Size,76.42
+Clothing,H&M,Fair,3.1,6,1549,0,S,8.5
+Electronics,JBL,Good,1.5,12,2374,0,8,79.45
+Electronics,Nikon,Excellent,5.0,3,4999,1,N/A,145.97
+Home & Kitchen,Vitamix,Excellent,3.1,1,3944,0,12,98.96
+Bags,Tory Burch,Like New,2.8,4,651,1,XXL,120.67
+Electronics,HP,Fair,0.2,3,239,1,S,69.12
+Books,Mass Market,Excellent,1.1,4,4804,1,11,5.41
+Bags,Michael Kors,Excellent,1.8,8,486,0,N/A,80.07
+Books,Book Club,Like New,0.7,12,3708,1,9,9.04
+Shoes,Puma,Good,0.5,10,2125,1,S,30.32
+Books,Rare Print,Good,0.1,3,457,1,10,18.09
+Home & Kitchen,OXO,Excellent,2.5,6,3387,1,XL,35.36
+Home & Kitchen,Dyson,Like New,3.2,11,2101,1,6,121.78
+Electronics,Bose,Like New,0.2,4,1744,0,One Size,214.76
+Books,First Edition,Good,1.6,1,2332,1,M,18.79
+Home & Kitchen,OXO,Fair,2.7,5,3671,1,N/A,18.7
+Electronics,Samsung,Excellent,0.8,10,1276,1,XS,178.92
+Electronics,Lenovo,Excellent,0.8,4,1654,0,L,133.74
+Bags,Kate Spade,Like New,1.8,8,1379,0,6,117.57
+Books,Paperback,Excellent,1.7,5,364,1,8,6.41
+Bags,Longchamp,Like New,0.4,1,1105,1,L,145.19
+Clothing,Patagonia,Good,4.1,3,15,1,M,30.39
+Home & Kitchen,Dyson,Excellent,3.4,12,2252,0,One Size,83.31
+Books,Mass Market,Excellent,1.2,9,1745,1,6,7.11
+Bags,Fjallraven,Good,4.7,10,929,1,XL,46.24
+Bags,Tory Burch,Good,0.9,2,3930,0,XXL,97.29
+Electronics,Dell,Excellent,1.2,6,4752,0,XL,157.88
+Clothing,Levi's,Good,2.5,6,3774,1,XL,26.02
+Shoes,Dr. Martens,Excellent,10.0,12,2473,1,M,60.34
+Clothing,H&M,Fair,4.2,4,4418,1,N/A,8.72
+Books,Hardcover,Like New,4.8,10,3571,0,M,13.74
+Home & Kitchen,All-Clad,Excellent,13.8,1,3423,1,7,56.36
+Electronics,Canon,Excellent,5.0,2,2737,0,XXL,146.24
+Shoes,New Balance,Excellent,0.9,2,4334,1,6,74.67
+Electronics,Bose,Fair,2.6,12,3302,1,7,128.37
+Books,Signed Copy,Fair,1.3,8,3726,0,9,21.36
+Electronics,JBL,Good,2.9,1,3072,0,11,53.09
+Bags,Fjallraven,Poor,1.3,12,544,0,8,22.85
+Clothing,Zara,Like New,0.7,7,693,1,N/A,25.88
+Shoes,Skechers,Poor,6.3,12,612,1,9,6.01
+Books,Ex-Library,Excellent,0.4,11,2080,0,N/A,5.61
+Books,Vintage,Good,6.1,5,4049,0,8,10.99
+Home & Kitchen,Staub,Excellent,3.6,9,3436,1,12,109.98
+Bags,Kate Spade,Fair,3.1,8,4214,1,11,64.15
+Home & Kitchen,Lodge,Like New,0.5,4,1257,1,L,66.16
+Bags,Fjallraven,Good,1.4,5,2512,1,10,60.07
+Bags,JanSport,Fair,1.4,10,1929,0,XS,23.6
+Books,Ex-Library,Excellent,1.9,10,4937,0,12,4.43
+Books,Paperback,Poor,2.0,6,1689,0,7,2.05
+Clothing,Uniqlo,Fair,11.2,3,2897,0,10,6.36
+Shoes,Converse,Like New,0.9,8,877,0,One Size,65.51
+Bags,Longchamp,Excellent,5.4,2,3052,0,8,104.0
+Books,Vintage,Excellent,0.7,9,3291,1,One Size,23.16
+Bags,Vera Bradley,Good,0.5,6,1522,0,10,41.38
+Bags,Tory Burch,Excellent,0.4,10,575,1,11,143.72
+Clothing,Adidas,Poor,3.4,2,4210,0,XS,10.29
+Shoes,Puma,Good,4.4,8,627,0,8,22.78
+Books,Ex-Library,Excellent,3.5,9,2600,0,7,4.17
+Bags,Longchamp,Good,0.4,4,1573,0,One Size,93.83
+Books,Vintage,Good,2.6,9,2047,1,11,13.09
+Bags,Louis Vuitton,Excellent,5.3,9,4403,1,12,510.99
+Electronics,Bose,Good,4.0,10,3345,0,11,173.11
+Home & Kitchen,Dyson,Excellent,0.6,3,2812,1,8,101.74
+Bags,Mansur Gavriel,Excellent,0.3,5,593,1,XXL,236.08
+Shoes,Dr. Martens,Good,3.5,1,2873,0,12,40.21
+Books,Paperback,Good,1.2,6,2849,0,7,5.26
+Home & Kitchen,KitchenAid,Like New,2.2,11,2007,0,12,113.12
+Bags,Kate Spade,Fair,1.9,2,2727,0,XS,57.63
+Electronics,JBL,Good,4.4,12,3715,1,9,73.97
+Shoes,Dr. Martens,Good,1.6,2,2684,1,One Size,49.38
+Electronics,Dell,Good,5.9,3,4464,1,12,85.52
+Books,Limited Edition,Excellent,3.9,2,4094,0,L,16.61
+Bags,Fjallraven,Poor,1.4,6,2614,1,12,25.61
+Home & Kitchen,Instant Pot,Fair,0.6,9,107,1,N/A,24.02
+Books,Limited Edition,Excellent,0.0,8,446,1,XS,22.29
+Electronics,Bose,Excellent,0.0,1,688,0,11,184.73
+Home & Kitchen,IKEA,Fair,1.6,10,4350,0,One Size,13.61
+Bags,Louis Vuitton,Like New,1.3,2,4141,0,XL,500.71
+Home & Kitchen,Vitamix,Like New,2.7,8,1340,1,12,153.96
+Clothing,Uniqlo,Good,2.3,2,1497,0,12,17.48
+Bags,Coach,Good,0.8,11,201,1,N/A,107.29
+Electronics,HP,Good,0.6,5,3963,1,L,110.5
+Electronics,HP,Good,0.0,4,4199,0,N/A,97.19
+Shoes,Timberland,Excellent,0.9,1,3621,1,N/A,72.42
+Shoes,Nike,Good,3.2,7,3098,0,7,84.06
+Home & Kitchen,All-Clad,Excellent,3.8,4,4397,1,9,130.64
+Clothing,Patagonia,Good,5.4,12,2042,0,XXL,37.59
+Bags,Fossil,Excellent,1.1,7,201,0,XL,73.96
+Bags,Kate Spade,Excellent,5.6,2,54,1,L,94.71
+Books,Book Club,Poor,3.4,8,115,1,M,1.52
+Home & Kitchen,Roomba,Like New,2.0,12,1294,0,N/A,81.86
+Home & Kitchen,IKEA,Excellent,0.3,2,1778,1,M,23.73
+Electronics,HP,Excellent,4.7,11,4444,1,8,128.26
+Shoes,Adidas,Excellent,2.1,4,4374,1,One Size,86.76
+Clothing,Levi's,Poor,3.2,5,583,1,One Size,8.71
+Electronics,LG,Fair,1.9,5,2220,0,N/A,41.54
+Bags,Coach,Like New,6.4,4,1809,1,M,162.54
+Home & Kitchen,Dyson,Fair,3.8,10,1036,1,XL,39.43
+Bags,Vera Bradley,Poor,2.2,6,1037,1,9,13.07
+Electronics,Bose,Good,1.1,6,4944,0,12,139.86
+Shoes,Yeezy,Excellent,1.7,10,3320,1,10,229.33
+Home & Kitchen,Cuisinart,Good,14.4,9,598,1,7,18.57
+Shoes,Dr. Martens,Good,7.5,3,391,1,9,36.09
+Home & Kitchen,IKEA,Good,0.0,11,4191,1,N/A,25.77
+Shoes,Adidas,Poor,4.0,1,2349,1,7,23.16
+Clothing,Zara,Excellent,3.9,7,4335,0,N/A,18.26
+Home & Kitchen,Cuisinart,Excellent,5.7,1,948,1,11,46.34
+Bags,Tory Burch,Good,2.2,3,1634,0,11,101.93
+Home & Kitchen,Dyson,Poor,0.7,11,2598,0,9,31.91
+Electronics,Lenovo,Fair,1.9,1,1976,0,M,45.45
+Books,Mass Market,Excellent,0.2,4,1620,0,M,5.27
+Shoes,Skechers,Excellent,2.7,9,2423,0,L,25.82
+Electronics,Apple,Excellent,0.1,4,803,0,XS,260.57
+Electronics,Bose,Excellent,5.2,9,2367,1,XL,243.8
+Shoes,Dr. Martens,Fair,0.7,5,2940,1,One Size,37.04
+Books,Limited Edition,Fair,6.2,10,3337,0,9,8.79
+Electronics,Sony,Good,0.8,2,826,1,8,158.31
+Home & Kitchen,IKEA,Good,1.1,1,3278,1,One Size,13.08
+Electronics,Canon,Excellent,8.0,11,575,1,S,148.84
+Bags,Louis Vuitton,Excellent,2.2,11,1683,0,12,643.59
+Bags,Longchamp,Excellent,1.3,11,3061,0,S,141.01
+Home & Kitchen,Le Creuset,Excellent,0.7,4,3176,1,XS,154.75
+Home & Kitchen,IKEA,Good,2.1,11,3617,0,M,17.64
+Clothing,Zara,Good,0.9,3,975,0,L,17.81
+Books,Mass Market,Good,5.1,6,3517,1,S,2.75
+Bags,Fossil,Excellent,3.6,12,1132,0,One Size,68.14
+Books,Ex-Library,Fair,2.3,2,854,0,9,1.74
+Bags,Fossil,Excellent,2.2,10,3851,0,9,86.54
+Shoes,New Balance,Excellent,1.9,7,1767,1,N/A,66.29
+Books,Paperback,Good,0.2,8,749,1,XXL,5.24
+Bags,Coach,Good,2.6,3,195,0,7,103.59
+Electronics,Asus,Good,1.5,3,3511,1,L,64.28
+Clothing,Gucci,Excellent,1.4,6,1566,1,XXL,150.61
+Shoes,Nike,Poor,2.6,4,1943,0,12,27.84
+Shoes,Nike,Fair,4.7,12,3464,0,10,58.43
+Clothing,H&M,Good,0.2,11,2492,0,11,17.12
+Clothing,H&M,Excellent,0.2,3,2352,1,XL,14.14
+Bags,Vera Bradley,Good,9.0,12,2351,0,8,29.73
+Bags,Mansur Gavriel,Fair,3.8,9,2870,1,N/A,96.46
+Bags,Fjallraven,Fair,7.1,12,4527,0,10,32.38
+Books,Limited Edition,Fair,2.3,1,3810,1,8,10.2
+Clothing,Patagonia,Good,15.3,9,2290,1,9,16.88
+Clothing,Gap,Fair,11.8,2,3902,0,9,5.92
+Electronics,LG,Like New,2.4,7,1382,0,N/A,118.01
+Shoes,Vans,Fair,0.5,1,1070,0,One Size,28.99
+Shoes,Vans,Good,4.2,5,1345,0,8,29.8
+Books,Mass Market,Fair,2.9,1,1258,0,S,1.93
+Clothing,Gucci,Fair,6.0,8,3502,1,S,75.98
+Books,Limited Edition,Like New,9.2,8,3231,0,9,16.76
+Electronics,LG,Like New,6.5,5,4207,0,One Size,107.17
+Electronics,Samsung,Fair,0.5,3,3202,1,M,106.78
+Clothing,Patagonia,Excellent,0.1,2,4680,1,9,72.64
+Books,Graphic Novel,Poor,1.8,7,489,1,M,2.63
+Home & Kitchen,All-Clad,Poor,3.0,10,4835,0,6,28.95
+Electronics,Asus,Good,2.9,7,3770,1,L,82.8
+Shoes,Reebok,Fair,3.5,8,4059,1,N/A,17.31
+Home & Kitchen,KitchenAid,Fair,0.5,11,712,1,One Size,51.23
+Home & Kitchen,Vitamix,Excellent,5.9,4,1359,1,S,90.56
+Bags,Coach,Excellent,1.0,2,240,1,XS,153.23
+Shoes,Vans,Good,0.3,12,4447,1,6,48.66
+Electronics,Lenovo,Good,2.7,1,4157,1,10,92.83
+Bags,Michael Kors,Excellent,1.4,9,2313,0,7,96.45
+Bags,Herschel,Excellent,10.4,6,3331,0,One Size,38.3
+Bags,Mansur Gavriel,Excellent,1.1,2,1093,0,6,216.58
+Books,Vintage,Excellent,2.4,7,1563,0,N/A,17.21
+Clothing,Gap,Excellent,2.3,6,2506,0,7,28.61
+Shoes,Converse,Excellent,3.6,1,3584,0,7,44.46
+Bags,Coach,Good,0.3,12,984,1,XS,127.69
+Bags,Louis Vuitton,Excellent,0.1,10,3130,1,10,623.28
+Shoes,Dr. Martens,Poor,4.1,4,1018,0,XS,17.3
+Books,Signed Copy,Excellent,5.2,3,1828,0,12,28.3
+Clothing,North Face,Like New,7.0,4,2495,0,12,54.09
+Clothing,H&M,Poor,1.7,3,4561,0,One Size,5.01
+Electronics,Nikon,Excellent,1.2,2,3486,1,L,156.54
+Shoes,Vans,Good,5.3,4,4887,1,9,44.23
+Clothing,H&M,Excellent,0.3,10,3326,1,M,20.91
+Home & Kitchen,Cuisinart,Fair,2.0,2,2930,1,9,25.3
+Shoes,Vans,Good,5.7,5,3415,1,One Size,34.33
+Clothing,North Face,Fair,3.8,11,2661,0,6,29.73
+Bags,Fossil,Fair,0.5,11,4482,1,XXL,39.5
+Shoes,Adidas,Good,1.4,6,794,0,N/A,66.99
+Home & Kitchen,Roomba,Like New,1.7,10,2194,0,12,86.82
+Shoes,Reebok,Excellent,0.0,6,4101,1,11,51.72
+Electronics,Sony,Good,3.6,9,3557,0,8,133.76
+Home & Kitchen,IKEA,Excellent,1.6,6,945,1,M,22.64
+Books,First Edition,Excellent,1.8,10,4158,1,XXL,29.26
+Books,Mass Market,Good,9.5,1,2557,0,XS,2.12
+Bags,Longchamp,Like New,1.4,1,2763,1,One Size,131.45
+Electronics,Bose,Excellent,0.8,7,1067,1,N/A,255.23
+Home & Kitchen,KitchenAid,Excellent,2.5,10,4454,0,N/A,84.99
+Books,Book Club,Good,0.3,3,1782,1,L,4.36
+Shoes,Adidas,Poor,0.2,9,2589,1,M,31.46
+Electronics,Lenovo,Excellent,2.7,7,2741,0,9,127.44
+Books,Paperback,Excellent,3.0,11,4542,0,L,9.08
+Electronics,Lenovo,Fair,3.0,7,1557,1,6,63.41
+Shoes,Vans,Good,1.4,7,4655,1,N/A,41.77
+Clothing,Ralph Lauren,Excellent,0.9,4,1589,1,L,77.82
+Shoes,Yeezy,Good,2.4,2,1933,0,S,96.86
+Bags,Tory Burch,Fair,5.1,1,2252,1,11,54.4
+Clothing,Ralph Lauren,Like New,0.3,10,4652,1,M,84.88
+Home & Kitchen,Le Creuset,Excellent,3.8,6,3403,1,10,166.4
+Clothing,Gucci,Good,2.8,3,2869,1,8,129.35
+Home & Kitchen,OXO,Fair,3.3,1,3185,1,10,16.44
+Bags,Herschel,Excellent,7.1,12,1886,0,N/A,47.51
+Clothing,Patagonia,Good,3.6,1,1585,1,12,32.31
+Clothing,Ralph Lauren,Excellent,2.5,6,3822,0,One Size,70.05
+Shoes,Nike,Good,6.4,5,1663,0,9,69.2
+Clothing,Adidas,Good,0.8,5,3152,0,10,27.85
+Shoes,Reebok,Like New,5.4,2,3535,1,S,34.05
+Bags,Vera Bradley,Excellent,0.2,9,4289,1,XS,66.68
+Clothing,H&M,Excellent,2.6,2,2290,1,XXL,14.82
+Clothing,Zara,Excellent,0.4,4,4837,0,12,24.73
+Clothing,H&M,Fair,1.6,12,2823,1,8,11.41
+Shoes,Puma,Good,0.5,3,438,0,12,23.47
+Electronics,Asus,Poor,1.4,7,1573,1,7,33.04
+Books,Mass Market,Like New,4.2,7,1833,1,8,3.65
+Shoes,New Balance,Fair,2.3,8,119,0,7,30.34
+Electronics,Bose,Good,1.6,8,3894,1,XS,202.47
+Electronics,Apple,Fair,1.5,10,2875,1,11,195.69
+Clothing,Nike,Like New,3.7,7,2378,0,N/A,42.5
+Home & Kitchen,Staub,Excellent,0.1,3,1857,0,L,118.24
+Books,Vintage,Good,2.9,4,2261,1,XS,14.47
+Clothing,Prada,Excellent,0.3,8,598,1,L,153.5
+Shoes,Jordan,Fair,2.7,7,1154,0,XS,70.4
+Home & Kitchen,All-Clad,Good,3.4,8,3627,1,7,91.18
+Electronics,Canon,Excellent,0.2,5,1713,1,9,199.4
+Electronics,Asus,Good,0.1,4,3361,0,10,82.8
+Electronics,Apple,Good,9.3,2,3320,0,9,179.77
+Home & Kitchen,Cuisinart,Fair,0.4,1,3346,0,7,26.31
+Books,Mass Market,Good,2.5,11,396,1,L,3.65
+Clothing,Uniqlo,Good,1.6,2,4446,1,N/A,23.47
+Books,Ex-Library,Like New,4.4,5,1703,0,M,5.0
+Electronics,Dell,Fair,2.4,4,2863,0,10,70.49
+Clothing,H&M,Good,4.6,3,1303,0,XS,9.29
+Electronics,Asus,Excellent,0.3,2,151,0,N/A,93.54
+Electronics,Sony,Fair,5.8,5,1836,0,One Size,65.47
+Home & Kitchen,Le Creuset,Good,0.8,9,4838,0,10,142.52
+Electronics,Bose,Like New,5.5,6,950,1,6,201.32
+Electronics,Nikon,Excellent,0.2,7,830,1,11,158.76
+Shoes,Puma,Excellent,4.0,9,3116,1,N/A,32.66
+Home & Kitchen,Staub,Poor,0.3,10,965,0,11,25.38
+Home & Kitchen,Roomba,Excellent,3.6,12,3364,1,11,49.35
+Books,Vintage,Good,1.8,12,4909,0,XXL,14.31
+Books,Book Club,Like New,0.9,5,3233,1,XS,7.13
+Home & Kitchen,Roomba,Fair,1.0,9,1663,1,XS,41.6
+Clothing,North Face,Poor,0.2,4,4971,1,8,11.38
+Clothing,Levi's,Excellent,5.9,5,1808,1,11,24.83
+Clothing,Nike,Good,2.3,1,2804,1,10,34.52
+Electronics,HP,Good,9.7,1,2122,1,S,60.61
+Electronics,Bose,Poor,3.6,1,4348,1,11,48.62
+Books,Textbook,Like New,2.8,7,2279,0,7,13.59
+Bags,Longchamp,Excellent,8.6,11,4551,1,N/A,113.84
+Home & Kitchen,Lodge,Excellent,1.3,3,4740,1,9,49.54
+Electronics,Samsung,Fair,1.1,10,1702,1,11,102.67
+Books,Mass Market,Good,2.7,3,473,1,12,2.77
+Books,Graphic Novel,Good,3.7,6,2083,0,L,6.78
+Home & Kitchen,Staub,Excellent,0.1,7,3472,1,10,120.11
+Bags,Vera Bradley,Excellent,2.6,6,2038,1,9,55.57
+Clothing,Uniqlo,Excellent,3.1,3,2315,0,10,26.85
+Shoes,Timberland,Like New,4.4,11,2988,0,7,86.75
+Bags,Tory Burch,Good,4.9,6,4260,0,9,75.44
+Clothing,Levi's,Excellent,0.1,5,2483,1,6,34.16
+Clothing,Gucci,Excellent,10.6,8,4917,1,M,122.67
+Bags,Tory Burch,Fair,0.9,10,3418,0,XXL,75.62
+Clothing,Prada,Good,0.5,1,2025,1,10,99.97
+Home & Kitchen,Le Creuset,Like New,0.9,5,1902,1,XS,228.96
+Clothing,Patagonia,Fair,0.8,4,2672,0,XXL,26.14
+Bags,Louis Vuitton,Poor,1.4,8,4442,1,11,118.73
+Home & Kitchen,Roomba,Good,0.7,12,3537,1,12,61.21
+Electronics,HP,Excellent,13.9,8,2719,1,6,65.71
+Bags,Longchamp,Good,1.9,4,1599,1,12,106.43
+Home & Kitchen,All-Clad,Excellent,2.4,7,4825,1,11,137.14
+Electronics,Dell,Good,1.6,7,2728,1,8,99.84
+Home & Kitchen,IKEA,Good,2.6,10,3272,1,M,13.92
+Home & Kitchen,Le Creuset,Like New,0.5,12,197,0,9,167.03
+Electronics,Lenovo,Good,1.3,11,1691,0,One Size,101.96
+Home & Kitchen,KitchenAid,Good,6.7,3,2811,0,6,55.44
+Shoes,Jordan,Good,8.0,6,3061,0,XS,65.13
+Books,Signed Copy,Fair,0.3,12,4775,1,10,22.44
+Shoes,Vans,Fair,0.4,9,546,0,XS,24.86
+Clothing,Gucci,Good,0.2,1,3452,1,6,117.42
+Electronics,JBL,Good,0.1,3,4224,0,6,75.66
+Books,Paperback,Good,1.4,5,2570,0,One Size,5.18
+Shoes,Yeezy,Good,4.9,11,224,0,L,120.42
+Clothing,Adidas,Excellent,8.4,2,409,1,One Size,23.79
+Bags,Vera Bradley,Like New,2.0,4,3701,1,7,51.44
+Books,Ex-Library,Like New,3.1,6,4176,0,XL,3.58
+Clothing,Levi's,Good,0.6,8,3825,1,One Size,28.35
+Shoes,Jordan,Excellent,0.0,5,2667,1,9,131.08
+Clothing,H&M,Like New,2.4,4,3012,0,7,17.46
+Electronics,Asus,Good,1.5,3,1656,0,XS,68.0
+Electronics,Dell,Fair,2.6,8,3261,0,12,77.52
+Bags,Louis Vuitton,Excellent,13.0,4,4362,1,9,299.32
+Electronics,LG,Good,9.4,11,1371,1,8,69.42
+Home & Kitchen,IKEA,Good,0.9,2,952,0,L,16.05
+Home & Kitchen,Roomba,Good,4.0,10,3543,1,8,61.39
+Books,Ex-Library,Good,5.7,4,3243,0,One Size,2.51
+Books,Vintage,Fair,5.2,7,1662,0,11,7.44
+Books,Graphic Novel,Excellent,0.3,1,3001,0,6,11.24
+Home & Kitchen,OXO,Good,4.0,5,2863,1,L,26.7
+Books,Hardcover,Like New,3.4,2,884,1,N/A,11.71
+Clothing,Gap,Like New,1.6,8,450,1,9,22.47
+Books,Limited Edition,Excellent,5.6,4,478,0,XS,14.67
+Books,Vintage,Poor,1.0,9,3612,1,M,6.03
+Books,Mass Market,Fair,1.2,12,167,0,One Size,3.08
+Electronics,Apple,Good,0.3,3,3631,0,S,263.84
+Home & Kitchen,Staub,Good,5.1,8,437,0,10,57.94
+Electronics,Lenovo,Excellent,0.6,9,3590,0,L,143.27
+Clothing,H&M,Excellent,2.1,5,2375,0,S,18.93
+Bags,JanSport,Excellent,6.8,2,2439,1,XL,30.27
+Books,Rare Print,Good,1.2,2,957,0,6,18.64
+Books,Vintage,Excellent,0.5,5,887,1,XS,18.89
+Books,Graphic Novel,Good,3.4,1,2019,1,M,7.82
+Bags,JanSport,Like New,1.7,6,2295,0,10,46.52
+Home & Kitchen,Staub,Excellent,6.3,6,4014,1,N/A,95.07
+Shoes,Converse,Like New,4.2,12,923,0,N/A,41.01
+Clothing,Prada,Good,3.0,7,3468,1,XXL,115.14
+Shoes,Reebok,Fair,2.9,10,106,1,M,19.17
+Shoes,Vans,Excellent,0.7,2,867,1,12,56.03
+Clothing,H&M,Excellent,2.9,6,2374,1,XXL,17.45
+Clothing,Ralph Lauren,Fair,0.6,11,4508,0,One Size,34.4
+Bags,Tory Burch,Excellent,4.8,4,3229,1,XS,118.7
+Bags,Louis Vuitton,Fair,1.3,11,348,1,One Size,264.96
+Books,Textbook,Fair,5.1,2,2226,1,10,5.83
+Clothing,Ralph Lauren,Like New,3.3,11,2838,0,XXL,72.84
+Books,Ex-Library,Excellent,4.4,5,198,0,6,3.76
+Bags,Coach,Like New,3.1,5,4430,1,XL,186.59
+Home & Kitchen,Dyson,Excellent,0.2,3,328,0,9,81.96
+Home & Kitchen,Le Creuset,Good,0.1,6,4586,1,XS,118.48
+Books,Vintage,Like New,1.3,8,500,0,8,20.49
+Electronics,HP,Good,1.3,10,108,1,S,87.34
+Electronics,JBL,Good,2.0,7,4422,1,9,60.83
+Bags,Vera Bradley,Good,0.2,9,2588,1,XL,44.99
+Home & Kitchen,IKEA,Excellent,0.7,8,3726,0,10,22.32
+Clothing,Adidas,Excellent,2.4,6,3216,1,N/A,36.95
+Shoes,Yeezy,Excellent,1.5,6,3996,0,6,165.48
+Clothing,Uniqlo,Like New,0.1,9,3691,0,XS,38.89
+Shoes,Timberland,Fair,4.4,10,3141,0,10,30.93
+Home & Kitchen,All-Clad,Like New,0.0,5,3102,1,7,135.18
+Books,Rare Print,Excellent,8.5,9,3896,1,XS,24.12
+Bags,Vera Bradley,Excellent,13.5,10,2137,0,9,30.93
+Books,Graphic Novel,Like New,0.7,6,3266,1,XL,12.17
+Shoes,Jordan,Excellent,9.4,12,3439,1,10,118.44
+Home & Kitchen,Vitamix,Excellent,1.1,4,425,0,6,112.83
+Clothing,Ralph Lauren,Fair,2.5,3,3468,0,L,36.88
+Shoes,Vans,Good,0.3,9,2939,0,XS,41.35
+Clothing,Levi's,Good,2.9,8,1163,1,N/A,22.51
+Shoes,Converse,Excellent,1.4,9,1777,0,9,53.37
+Bags,Coach,Good,1.7,7,1121,1,7,96.62
+Bags,Mansur Gavriel,Fair,2.1,5,4187,1,XXL,114.29
+Home & Kitchen,OXO,Fair,0.6,7,500,1,8,18.64
+Electronics,Asus,Fair,1.4,8,4434,1,9,56.13
+Clothing,Zara,Fair,2.8,9,207,0,One Size,9.63
+Clothing,Gap,Excellent,3.0,4,3794,0,11,20.77
+Shoes,Adidas,Fair,1.1,8,1069,0,11,48.38
+Electronics,Bose,Good,2.2,7,2628,0,12,158.95
+Shoes,Vans,Good,5.9,7,2576,1,L,34.47
+Home & Kitchen,All-Clad,Excellent,2.4,1,4910,0,9,106.69
+Electronics,HP,Excellent,0.5,9,4832,1,L,171.11
+Shoes,Vans,Fair,5.0,3,800,1,12,21.05
+Books,Signed Copy,Excellent,5.6,3,3791,0,6,24.16
+Home & Kitchen,KitchenAid,Good,9.9,2,1387,0,10,38.17
+Home & Kitchen,Dyson,Fair,0.2,7,1666,0,M,61.95
+Home & Kitchen,Dyson,Excellent,15.4,4,1080,0,6,35.02
+Shoes,Yeezy,Good,2.1,11,38,0,11,128.46
+Electronics,Lenovo,Good,6.1,12,3709,0,XXL,85.7
+Shoes,Dr. Martens,Good,3.8,2,4778,0,One Size,36.19
+Bags,Tory Burch,Like New,2.0,8,2099,1,10,145.06
+Bags,Kate Spade,Excellent,1.4,7,1355,1,11,143.09
+Bags,Coach,Good,1.0,5,2413,0,N/A,74.51
+Clothing,Ralph Lauren,Good,4.2,5,1393,1,12,43.01
+Books,Vintage,Good,7.3,10,1985,0,11,10.34
+Clothing,Patagonia,Excellent,5.4,8,997,1,8,42.66
+Shoes,Dr. Martens,Excellent,1.7,10,3180,0,L,84.81
+Home & Kitchen,Lodge,Fair,4.9,8,4714,1,L,22.79
+Bags,Vera Bradley,Like New,1.4,2,1286,0,N/A,46.95
+Books,Paperback,Good,4.6,3,1947,1,11,4.04
+Shoes,Yeezy,Excellent,8.6,4,2033,1,XS,152.9
+Clothing,H&M,Good,5.9,9,1057,1,9,12.29
+Home & Kitchen,Le Creuset,Good,0.4,7,1621,1,One Size,117.36
+Home & Kitchen,Vitamix,Good,0.3,3,4451,1,XS,105.86
+Shoes,New Balance,Good,2.2,7,3198,0,10,42.83
+Clothing,Levi's,Excellent,3.4,12,2036,1,M,34.95
+Shoes,Yeezy,Excellent,6.7,6,1474,0,8,127.59
+Books,First Edition,Good,2.3,5,1613,1,One Size,19.18
+Books,Limited Edition,Good,12.0,3,3201,1,11,9.36
+Home & Kitchen,All-Clad,Fair,5.9,2,4049,0,12,45.75
+Bags,Vera Bradley,Poor,0.2,6,2422,0,S,11.99
+Bags,Louis Vuitton,Poor,0.1,3,3138,1,8,163.64
+Home & Kitchen,Vitamix,Good,0.2,1,1906,0,L,80.55
+Electronics,Lenovo,Excellent,2.7,6,1772,1,XS,131.01
+Electronics,HP,Excellent,9.0,9,4788,1,XS,100.11
+Home & Kitchen,Instant Pot,Poor,7.5,11,3143,0,L,12.29
+Electronics,Lenovo,Excellent,1.2,11,3166,1,12,127.73
+Clothing,Ralph Lauren,Poor,1.7,2,4826,1,L,20.11
+Books,Ex-Library,Good,0.4,2,124,0,8,3.17
+Home & Kitchen,Lodge,Excellent,0.9,10,131,0,6,44.11
+Home & Kitchen,Dyson,Excellent,0.1,12,4628,0,L,106.02
+Bags,Mansur Gavriel,Excellent,0.9,9,3033,1,XS,262.97
+Clothing,Nike,Fair,3.4,9,1608,0,N/A,21.45
+Bags,Kate Spade,Good,1.2,6,512,1,11,88.01
+Home & Kitchen,Roomba,Excellent,0.8,11,2221,0,11,86.33
+Books,Vintage,Like New,0.9,8,714,0,8,23.67
+Bags,Louis Vuitton,Good,0.1,3,3811,1,10,401.67
+Home & Kitchen,KitchenAid,Like New,4.1,8,3294,0,9,99.41
+Clothing,Prada,Excellent,0.1,2,4462,0,10,118.12
+Clothing,H&M,Good,3.3,6,4081,1,One Size,12.94
+Home & Kitchen,KitchenAid,Excellent,4.4,2,3332,0,7,69.7
+Electronics,HP,Good,2.3,1,1827,0,S,66.99
+Shoes,Skechers,Like New,1.9,12,3026,1,N/A,32.46
+Electronics,Sony,Fair,0.7,10,3321,0,XS,121.73
+Home & Kitchen,Staub,Good,3.6,10,1714,1,11,72.22
+Shoes,Yeezy,Fair,2.6,9,4525,0,11,92.78
+Shoes,Reebok,Good,0.4,3,3740,1,6,23.82
+Electronics,LG,Good,6.9,6,1553,0,M,62.39
+Electronics,Sony,Good,0.3,6,1584,0,10,188.0
+Home & Kitchen,Roomba,Excellent,1.9,12,4373,1,XS,102.04
+Electronics,Samsung,Fair,1.3,8,458,0,XL,83.38
+Books,Book Club,Fair,1.5,1,2134,1,One Size,2.36
+Shoes,New Balance,Excellent,6.4,8,1271,0,12,46.18
+Shoes,Skechers,Excellent,1.2,5,2171,1,11,31.79
+Books,Hardcover,Poor,0.4,7,944,1,N/A,3.24
+Books,Vintage,Like New,0.8,12,3367,0,6,25.87
+Clothing,North Face,Good,0.3,11,2665,1,L,44.39
+Shoes,Converse,Excellent,3.0,4,4630,1,S,46.26
+Home & Kitchen,OXO,Like New,0.8,11,3055,1,XL,50.2
+Books,Paperback,Excellent,3.3,11,2471,1,L,6.9
+Bags,Tory Burch,Good,7.8,8,1820,1,M,83.21
+Books,First Edition,Excellent,1.6,5,4125,1,N/A,27.39
+Books,Book Club,Good,11.8,4,1020,1,8,2.35
+Books,Limited Edition,Like New,0.6,11,289,1,L,23.69
+Shoes,Yeezy,Excellent,1.8,11,3919,1,8,209.59
+Clothing,Ralph Lauren,Fair,2.1,3,985,1,12,31.11
+Electronics,Dell,Good,3.7,4,1718,1,9,90.51
+Electronics,Dell,Excellent,1.1,8,299,0,10,135.92
+Bags,Michael Kors,Good,1.7,9,1523,1,L,82.93
+Home & Kitchen,IKEA,Excellent,16.0,7,2892,1,9,9.11
+Shoes,Adidas,Excellent,4.1,10,30,1,6,73.02
+Home & Kitchen,KitchenAid,Good,5.5,5,456,0,8,53.22
+Shoes,Reebok,Excellent,3.9,8,4828,1,L,46.35
+Shoes,Converse,Like New,7.3,6,2640,0,XS,32.48
+Home & Kitchen,IKEA,Like New,0.6,10,2446,1,L,28.79
+Home & Kitchen,Lodge,Like New,0.9,11,2865,1,9,68.12
+Books,Book Club,Like New,3.4,9,4432,1,9,7.26
+Bags,Michael Kors,Excellent,0.2,2,2784,0,8,110.13
+Home & Kitchen,Roomba,Good,0.6,5,4003,1,12,73.02
+Electronics,Apple,Fair,19.9,5,4807,0,S,60.58
+Books,Vintage,Excellent,3.4,5,2838,0,8,16.52
+Books,Graphic Novel,Excellent,0.4,2,4003,0,L,11.66
+Books,Signed Copy,Fair,4.8,12,2202,0,One Size,17.17
+Shoes,Jordan,Good,3.1,6,3801,1,10,97.18
+Books,Rare Print,Excellent,6.8,9,4113,1,7,24.11
+Bags,Vera Bradley,Excellent,4.0,2,2544,1,S,38.5
+Bags,Fossil,Like New,11.1,7,1198,1,XL,69.63
+Clothing,North Face,Good,2.2,5,3060,1,11,44.88
+Clothing,Prada,Excellent,1.2,10,4453,1,N/A,170.35
+Bags,Fjallraven,Fair,0.1,10,4114,0,M,46.04
+Shoes,Dr. Martens,Poor,0.1,5,2477,1,XXL,22.38
+Electronics,Asus,Excellent,10.1,7,1887,0,XS,71.55
+Clothing,Nike,Fair,7.0,6,558,0,12,17.08
+Shoes,Converse,Like New,3.0,11,2569,1,12,58.83
+Books,Limited Edition,Excellent,1.0,7,3368,1,One Size,20.44
+Shoes,Dr. Martens,Good,5.2,5,2810,0,12,41.23
+Electronics,LG,Poor,0.0,12,105,0,8,32.16
+Home & Kitchen,Cuisinart,Excellent,0.3,7,3920,1,XL,78.82
+Clothing,Levi's,Like New,5.9,4,4893,1,XS,32.64
+Electronics,Apple,Excellent,2.8,3,3311,0,N/A,333.2
+Books,Limited Edition,Excellent,2.6,2,2121,0,9,19.41
+Electronics,Asus,Excellent,7.6,5,4893,1,S,75.61
+Books,Rare Print,Good,1.2,12,1242,0,7,23.97
+Shoes,Skechers,Excellent,0.5,1,2303,1,6,29.38
+Bags,Coach,Good,2.6,1,4949,1,One Size,99.23
+Clothing,H&M,Fair,7.0,8,361,0,XS,7.48
+Bags,Vera Bradley,Good,1.3,11,4742,1,8,56.37
+Clothing,H&M,Excellent,0.5,3,2057,0,L,18.01
+Books,Book Club,Like New,0.5,4,1345,0,XXL,6.7
+Electronics,Sony,Fair,0.4,10,2962,1,XXL,132.29
+Electronics,Bose,Good,8.4,1,702,1,9,91.79
+Clothing,Gucci,Excellent,0.7,7,591,0,6,140.48
+Home & Kitchen,KitchenAid,Excellent,0.8,8,3270,0,9,90.17
+Clothing,Gap,Good,1.7,10,3492,0,One Size,15.92
+Clothing,Patagonia,Like New,0.9,7,2959,1,8,76.35
+Bags,Longchamp,Excellent,6.5,3,4569,1,XL,124.22
+Clothing,Zara,Excellent,0.1,9,4324,0,S,23.51
+Shoes,Adidas,Poor,0.4,2,1220,1,10,27.51
+Shoes,Adidas,Poor,5.1,8,4731,1,6,25.28
+Electronics,Sony,Poor,3.2,11,3321,1,XXL,48.56
+Electronics,Canon,Like New,4.9,8,774,1,S,140.24
+Bags,Coach,Good,3.4,4,1716,1,11,112.53
+Bags,Longchamp,Fair,3.5,4,1707,1,L,66.98
+Shoes,Nike,Good,9.7,12,2079,1,S,68.86
+Books,Paperback,Like New,0.2,7,4274,1,8,9.53
+Shoes,New Balance,Excellent,20.0,10,905,1,One Size,25.29
+Electronics,LG,Good,0.0,4,4071,0,11,102.9
+Shoes,Puma,Poor,1.5,1,3609,0,7,9.54
+Shoes,Adidas,Like New,2.0,7,4265,0,11,108.91
+Clothing,Zara,Good,4.5,11,1561,1,S,15.8
+Clothing,Ralph Lauren,Fair,0.2,3,1957,1,6,36.48
+Bags,Fossil,Good,4.2,12,4513,1,12,59.44
+Books,Limited Edition,Good,0.9,9,3748,0,9,21.15
+Books,First Edition,Fair,1.4,4,334,0,6,13.5
+Shoes,Converse,Like New,1.4,8,4752,1,8,65.96
+Clothing,Nike,Good,2.2,8,4661,0,N/A,31.41
+Bags,Mansur Gavriel,Excellent,3.4,5,1310,0,XXL,124.3
+Shoes,Reebok,Like New,1.6,8,3841,1,6,55.15
+Books,Hardcover,Good,3.5,1,1962,1,S,6.62
+Shoes,New Balance,Poor,2.8,6,981,1,M,22.04
+Shoes,Reebok,Fair,1.9,12,2941,1,8,29.07
+Clothing,Gap,Good,0.4,6,253,0,M,12.46
+Home & Kitchen,KitchenAid,Good,0.4,6,807,1,XXL,70.38
+Bags,Louis Vuitton,Like New,0.5,1,166,0,XXL,504.72
+Electronics,HP,Good,1.6,8,1690,0,One Size,113.32
+Clothing,Ralph Lauren,Like New,3.2,7,1437,1,6,66.76
+Shoes,Jordan,Excellent,2.9,5,1464,1,One Size,135.1
+Books,Textbook,Good,1.5,4,1502,0,10,11.28
+Books,Signed Copy,Like New,5.2,7,4257,1,S,32.43
+Shoes,Jordan,Excellent,3.6,9,2250,1,12,156.7
+Bags,Herschel,Good,1.9,9,3925,0,M,47.27
+Clothing,Adidas,Excellent,0.5,12,4167,0,One Size,30.84
+Electronics,Dell,Fair,0.3,4,4704,1,12,83.6
+Home & Kitchen,Le Creuset,Excellent,2.2,3,701,1,8,137.11
+Electronics,Dell,Good,1.1,10,2513,1,N/A,107.52
+Books,Hardcover,Excellent,6.4,10,342,0,7,7.71
+Electronics,Samsung,Excellent,2.2,10,2530,1,12,234.22
+Clothing,Nike,Fair,1.8,12,1824,1,7,29.74
+Home & Kitchen,KitchenAid,Good,5.0,3,324,1,9,49.89
+Bags,Fjallraven,Good,2.1,9,3075,1,7,59.3
+Home & Kitchen,All-Clad,Like New,12.6,8,4316,0,N/A,87.12
+Shoes,Jordan,Excellent,1.3,5,797,1,6,116.05
+Bags,Fjallraven,Good,1.9,4,4941,1,XL,62.56
+Home & Kitchen,Vitamix,Excellent,2.4,11,3322,1,9,111.81
+Shoes,New Balance,Good,4.5,12,1187,0,11,39.95
+Home & Kitchen,Vitamix,Excellent,4.3,10,4860,1,One Size,152.84
+Shoes,New Balance,Like New,1.2,5,3694,0,8,84.87
+Bags,Herschel,Fair,7.3,3,2473,0,XS,20.83
+Books,Book Club,Good,2.9,7,1688,0,9,3.58
+Electronics,Bose,Excellent,2.0,11,2815,0,M,204.75
+Electronics,Samsung,Good,7.8,3,3534,0,S,98.94
+Shoes,Puma,Good,0.3,9,1067,0,10,36.02
+Books,Vintage,Excellent,2.8,1,1834,1,7,12.37
+Bags,Kate Spade,Excellent,1.2,8,1434,1,7,119.83
+Shoes,New Balance,Like New,5.5,2,1955,1,9,61.69
+Clothing,Patagonia,Good,4.0,3,1142,0,7,31.87
+Books,Book Club,Excellent,6.7,3,4613,1,XXL,4.08
+Home & Kitchen,Lodge,Good,1.0,6,882,1,M,36.29
+Bags,Fjallraven,Excellent,0.5,7,2539,1,One Size,87.16
+Books,Ex-Library,Like New,17.0,12,3256,0,6,1.96
+Shoes,Jordan,Excellent,3.5,6,147,1,M,93.98
+Books,Mass Market,Good,1.2,2,1223,0,9,3.51
+Clothing,H&M,Fair,6.9,12,1232,0,10,6.62
+Electronics,Nikon,Good,8.9,6,3063,1,6,107.47
+Clothing,Nike,Excellent,5.6,1,1360,0,M,31.56
+Home & Kitchen,Cuisinart,Good,0.6,7,671,1,7,49.88
+Shoes,Yeezy,Poor,0.4,8,2400,1,M,52.61
+Books,Limited Edition,Good,6.8,11,33,1,7,11.93
+Books,Graphic Novel,Poor,6.0,3,3039,1,10,2.69
+Home & Kitchen,OXO,Excellent,2.5,9,3346,0,10,31.7
+Home & Kitchen,Vitamix,Good,2.1,4,4919,1,XXL,83.18
+Clothing,Zara,Excellent,0.9,9,168,1,One Size,24.32
+Books,Graphic Novel,Good,2.5,11,3667,0,8,7.79
+Bags,JanSport,Excellent,3.7,2,1198,0,S,31.94
+Home & Kitchen,OXO,Excellent,3.7,5,1216,1,9,27.97
+Home & Kitchen,Vitamix,Excellent,3.5,10,2006,1,L,117.3
+Books,Book Club,Excellent,2.7,5,3188,0,XXL,5.23
+Home & Kitchen,Roomba,Excellent,2.5,12,3809,0,10,72.57
+Bags,Fossil,Like New,3.1,10,3648,0,XS,90.57
+Electronics,Nikon,Good,0.4,9,4606,0,12,143.72
+Electronics,Lenovo,Fair,5.3,11,4477,0,12,59.98
+Shoes,Yeezy,Like New,1.3,4,168,0,L,155.5
+Home & Kitchen,Instant Pot,Good,0.6,11,4016,1,10,38.88
+Home & Kitchen,Le Creuset,Fair,2.2,4,964,0,One Size,62.02
+Books,Signed Copy,Poor,5.7,2,2978,0,S,8.82
+Clothing,Prada,Excellent,10.9,11,2859,1,9,103.07
+Home & Kitchen,Instant Pot,Good,3.7,8,2525,1,11,31.44
+Bags,Mansur Gavriel,Good,4.9,11,2860,0,One Size,168.22
+Home & Kitchen,Le Creuset,Poor,0.2,11,2485,1,6,56.9
+Bags,Coach,Fair,1.1,10,4052,1,One Size,98.6
+Clothing,Ralph Lauren,Good,3.3,8,1478,0,12,41.5
+Shoes,Puma,Fair,2.3,3,710,0,M,18.88
+Clothing,Levi's,Excellent,6.3,3,1558,0,XL,26.6
+Shoes,Adidas,Excellent,4.6,11,443,1,M,73.28
+Electronics,HP,Fair,3.2,12,3095,1,XXL,67.21
+Bags,Tory Burch,Excellent,5.3,3,2009,0,L,107.02
+Home & Kitchen,OXO,Fair,1.0,9,1783,0,XXL,17.76
+Books,Graphic Novel,Good,0.8,6,391,0,10,8.95
+Bags,Fossil,Fair,1.2,4,1399,0,11,38.96
+Books,Hardcover,Fair,2.2,7,1901,0,9,6.01
+Books,Rare Print,Good,0.3,7,518,0,N/A,20.2
+Bags,Tory Burch,Like New,3.2,3,4814,1,11,124.76
+Books,Ex-Library,Good,0.8,11,2623,0,7,3.3
+Books,Signed Copy,Good,5.0,8,3521,0,One Size,19.11
+Clothing,Adidas,Fair,1.7,12,3050,0,XL,23.14
+Electronics,Asus,Good,5.4,2,145,1,One Size,63.44
+Bags,Vera Bradley,Like New,1.3,6,629,0,N/A,57.02
+Home & Kitchen,Lodge,Fair,0.8,11,4255,1,12,37.25
+Home & Kitchen,Le Creuset,Good,0.7,7,2706,0,11,119.79
+Books,Paperback,Like New,2.4,9,1847,1,XXL,8.4
+Clothing,Gucci,Good,0.2,2,2048,1,M,105.46
+Bags,Tory Burch,Excellent,2.8,8,2933,0,XL,130.78
+Shoes,Vans,Excellent,0.9,6,1831,1,S,51.69
+Shoes,Yeezy,Fair,1.0,4,2309,0,10,93.19
+Electronics,Dell,Excellent,1.8,7,2431,0,XS,109.12
+Bags,Vera Bradley,Excellent,0.3,10,4888,1,One Size,61.25
+Home & Kitchen,Roomba,Good,7.6,5,1026,1,XXL,38.6
+Home & Kitchen,IKEA,Excellent,0.4,12,1042,0,11,22.6
+Books,Ex-Library,Excellent,9.2,8,487,1,L,2.83
+Electronics,Sony,Excellent,3.2,4,451,1,M,195.58
+Shoes,Timberland,Good,8.9,7,998,1,10,33.92
+Bags,Longchamp,Good,2.4,8,1394,0,XXL,94.25
+Electronics,Asus,Fair,0.3,10,2503,0,7,55.5
+Bags,Vera Bradley,Excellent,2.9,7,2796,1,6,68.68
+Electronics,LG,Good,0.7,1,4159,1,L,89.1
+Electronics,Bose,Like New,0.9,3,478,0,XL,218.85
+Clothing,H&M,Good,1.5,6,4088,1,S,13.27
+Bags,JanSport,Good,0.1,10,701,0,L,32.51
+Clothing,Gap,Like New,0.7,4,3393,0,XS,31.25
+Electronics,LG,Excellent,5.6,2,1659,0,L,91.18
+Home & Kitchen,IKEA,Like New,0.4,12,2619,1,XXL,35.57
+Home & Kitchen,Roomba,Excellent,0.1,9,2373,1,8,94.45
+Clothing,Ralph Lauren,Like New,0.1,1,2367,1,S,67.07
+Home & Kitchen,IKEA,Excellent,0.6,12,4713,0,12,26.39
+Clothing,Zara,Excellent,3.5,3,914,1,9,18.59
+Home & Kitchen,Staub,Good,7.3,8,35,1,11,58.83
+Shoes,Converse,Excellent,3.7,12,3745,1,9,46.48
+Electronics,Dell,Good,0.2,6,1744,1,8,106.74
+Electronics,LG,Like New,0.0,8,3677,0,8,142.11
+Electronics,Dell,Good,1.6,4,589,0,One Size,95.77
+Home & Kitchen,Lodge,Like New,2.7,3,2194,0,11,41.12
+Shoes,Vans,Good,0.2,3,2908,0,N/A,46.11
+Clothing,Nike,Good,1.8,4,631,0,11,26.33
+Home & Kitchen,Staub,Fair,1.3,1,4780,0,XL,64.37
+Clothing,Gucci,Excellent,4.4,2,3561,0,11,153.31
+Home & Kitchen,Cuisinart,Fair,0.5,5,3791,0,S,34.41
+Shoes,New Balance,Excellent,0.9,6,2175,1,XL,73.56
+Electronics,Sony,Good,1.5,1,4616,1,XL,114.57
+Electronics,Lenovo,Fair,0.3,10,2904,1,8,74.26
+Bags,Herschel,Fair,1.3,5,4036,1,7,34.79
+Shoes,Adidas,Like New,1.5,12,2568,1,11,113.98
+Shoes,Jordan,Like New,0.1,6,1951,0,12,151.43
+Home & Kitchen,All-Clad,Excellent,3.8,6,36,1,N/A,110.44
+Clothing,Patagonia,Good,0.7,8,1560,0,XL,46.8
+Clothing,Levi's,Good,3.4,10,3739,0,12,19.97
+Bags,Louis Vuitton,Excellent,0.4,10,964,1,7,620.73
+Electronics,Nikon,Good,2.4,11,4964,1,XL,156.45
+Electronics,Bose,Excellent,4.0,4,2405,0,10,199.94
+Shoes,Skechers,Excellent,1.0,6,2301,0,M,26.52
+Shoes,Adidas,Like New,2.8,7,3310,1,XXL,91.55
+Clothing,H&M,Good,0.9,6,3782,1,11,12.55
+Shoes,Yeezy,Fair,1.9,4,2589,0,One Size,75.18
+Books,Paperback,Good,1.8,6,2785,1,8,5.91
+Electronics,Asus,Good,1.8,4,1391,1,7,76.59
+Bags,Herschel,Excellent,0.0,5,2805,0,6,66.02
+Clothing,Gucci,Excellent,1.9,1,434,1,XS,156.84
+Clothing,Adidas,Good,0.5,6,2622,0,L,27.27
+Bags,Longchamp,Good,4.2,3,1316,0,XS,70.13
+Shoes,Skechers,Like New,0.5,10,3723,1,XL,46.87
+Clothing,Nike,Fair,0.2,2,2093,1,11,22.26
+Books,Rare Print,Good,4.6,2,2358,0,XL,15.53
+Shoes,Dr. Martens,Good,8.1,9,2807,0,XL,37.19
+Electronics,Lenovo,Fair,0.0,2,2444,1,XS,70.45
+Clothing,Gap,Like New,0.7,4,1799,1,XL,28.28
+Bags,Longchamp,Like New,4.1,3,3567,1,10,177.34
+Bags,Fossil,Poor,1.0,9,1911,0,XS,24.61
+Electronics,Sony,Good,1.3,2,1006,0,8,121.16
+Home & Kitchen,KitchenAid,Good,0.1,5,3205,0,11,61.6
+Bags,Vera Bradley,Like New,0.5,1,1011,0,N/A,48.26
+Electronics,Bose,Good,1.9,1,4507,0,S,160.71
+Bags,JanSport,Poor,3.1,2,3341,1,11,11.33
+Books,Mass Market,Excellent,1.7,8,2596,0,XL,5.58
+Shoes,Skechers,Excellent,3.0,6,4542,1,L,29.31
+Bags,Fjallraven,Fair,1.4,6,4363,1,12,44.0
+Bags,Michael Kors,Like New,1.2,12,4715,1,9,148.75
+Books,Rare Print,Like New,1.0,9,2392,0,6,38.53
+Bags,Kate Spade,Excellent,1.8,5,3515,1,XS,158.66
+Books,Book Club,Poor,1.5,4,493,1,L,1.69
+Shoes,Vans,Fair,1.6,4,4831,0,6,31.3
+Electronics,Sony,Good,0.1,11,1968,1,One Size,227.85
+Books,Paperback,Good,14.9,6,4866,1,12,2.31
+Clothing,Uniqlo,Poor,13.3,12,4953,0,6,3.99
+Electronics,Asus,Good,0.5,1,971,1,XL,82.74
+Electronics,JBL,Good,4.5,6,3659,1,M,64.01
+Clothing,H&M,Excellent,7.2,6,795,1,6,12.39
+Books,Vintage,Fair,4.9,12,4904,0,11,9.45
+Home & Kitchen,Dyson,Excellent,3.9,2,676,1,12,77.33
+Bags,Michael Kors,Excellent,0.4,10,912,1,XL,143.95
+Bags,Herschel,Good,2.0,4,4153,0,9,49.81
+Books,Vintage,Fair,0.9,9,1665,0,XS,9.64
+Bags,Fossil,Good,1.1,12,2407,0,11,75.79
+Clothing,Adidas,Excellent,5.6,11,2886,1,XL,32.29
+Books,Ex-Library,Poor,4.8,4,4472,1,S,1.0
+Home & Kitchen,Le Creuset,Excellent,3.7,10,679,1,XXL,143.01
+Electronics,Canon,Excellent,4.2,7,4789,1,7,174.65
+Electronics,Asus,Good,1.7,4,2714,1,6,65.84
+Clothing,North Face,Poor,3.7,10,1855,0,XXL,12.46
+Shoes,Dr. Martens,Good,0.0,8,551,1,L,64.71
+Home & Kitchen,Lodge,Good,0.3,1,1124,0,6,31.06
+Shoes,Timberland,Like New,7.2,5,1628,0,S,56.54
+Books,Mass Market,Like New,4.5,7,2586,0,One Size,6.38
+Bags,Tory Burch,Like New,1.6,10,2130,1,11,159.75
+Books,Book Club,Good,2.6,10,4602,0,12,4.28
+Shoes,Converse,Excellent,2.9,6,2846,0,S,36.5
+Home & Kitchen,Vitamix,Good,1.0,2,4053,1,10,94.71
+Shoes,Jordan,Good,0.6,11,401,0,6,104.29
+Shoes,Jordan,Fair,0.6,2,2510,1,XS,88.58
+Clothing,Prada,Good,11.0,9,3830,0,One Size,81.52
+Bags,Tory Burch,Excellent,5.0,3,4343,1,7,115.45
+Clothing,Gucci,Excellent,0.5,4,4977,1,S,183.54
+Electronics,Apple,Fair,2.6,5,2603,1,10,164.41
+Home & Kitchen,Cuisinart,Excellent,5.5,11,2680,1,S,68.08
+Shoes,Timberland,Excellent,12.1,11,2887,1,6,42.24
+Home & Kitchen,All-Clad,Good,3.8,3,2842,1,9,85.16
+Clothing,Gap,Excellent,1.9,3,4072,1,XS,19.64
+Electronics,Canon,Good,5.0,2,4749,1,7,121.72
+Shoes,Puma,Good,2.5,8,3579,0,10,25.38
+Home & Kitchen,Instant Pot,Good,1.1,3,2134,0,10,34.17
+Electronics,Samsung,Excellent,3.5,11,4097,1,One Size,194.07
+Clothing,Prada,Good,6.0,10,721,1,8,103.42
+Bags,Michael Kors,Like New,0.4,8,4521,1,M,151.52
+Home & Kitchen,Cuisinart,Like New,8.1,11,4577,0,M,52.14
+Books,Rare Print,Good,0.3,11,2706,0,12,27.05
+Home & Kitchen,Vitamix,Good,3.2,1,1124,0,8,84.74
+Shoes,Puma,Excellent,1.0,10,164,0,M,39.05
+Clothing,Prada,Excellent,0.3,1,782,1,11,139.11
+Shoes,Dr. Martens,Excellent,4.9,8,3573,0,6,47.23
+Electronics,Canon,Good,0.1,11,4604,0,8,128.13
+Home & Kitchen,Instant Pot,Fair,2.4,7,73,1,8,25.27
+Home & Kitchen,KitchenAid,Good,1.3,4,1634,1,XL,74.24
+Books,Signed Copy,Good,5.1,5,2718,1,One Size,22.58
+Bags,Michael Kors,Excellent,3.3,6,3620,0,12,107.17
+Books,Rare Print,Excellent,1.1,8,2317,0,12,31.85
+Home & Kitchen,Roomba,Like New,2.5,10,4820,1,10,97.04
+Books,Ex-Library,Like New,6.2,3,4375,1,S,3.03
+Bags,Fjallraven,Good,19.2,10,425,1,7,19.8
+Clothing,H&M,Excellent,6.0,3,2377,0,XXL,14.3
+Home & Kitchen,Cuisinart,Fair,0.3,6,550,0,M,27.95
+Books,Hardcover,Like New,1.9,3,3313,1,12,12.58
+Clothing,Adidas,Excellent,3.0,9,1787,0,11,38.67
+Electronics,Apple,Fair,3.5,5,2176,0,10,141.36
+Clothing,Levi's,Fair,4.3,6,2176,1,N/A,14.17
+Bags,Fjallraven,Like New,2.3,7,2334,1,XS,96.94
+Home & Kitchen,Cuisinart,Fair,2.0,3,286,1,One Size,27.26
+Shoes,Skechers,Excellent,7.4,10,3727,1,12,24.08
+Books,Textbook,Excellent,7.1,2,2382,1,12,12.63
+Books,Hardcover,Good,0.3,1,3470,0,XL,6.62
+Shoes,Dr. Martens,Good,3.8,7,1885,0,XL,43.87
+Electronics,Bose,Excellent,5.7,10,2187,1,11,196.11
+Books,Hardcover,Excellent,12.0,12,1497,1,XS,6.57
+Bags,Louis Vuitton,Excellent,0.3,1,2884,0,8,522.45
+Home & Kitchen,Vitamix,Good,9.1,1,4643,1,XL,56.84
+Home & Kitchen,Lodge,Excellent,7.1,8,1719,0,XS,37.02
+Clothing,Zara,Good,1.4,11,2985,1,N/A,18.16
+Bags,Fjallraven,Good,2.0,9,3834,0,6,63.63
+Bags,Mansur Gavriel,Good,5.7,3,3920,0,XL,112.26
+Bags,Vera Bradley,Excellent,7.5,12,2208,1,One Size,44.71
+Shoes,Skechers,Excellent,2.7,9,3774,0,11,28.16
+Clothing,H&M,Excellent,2.1,7,4600,1,7,20.53
+Electronics,Samsung,Excellent,0.4,7,2812,0,N/A,141.43
+Clothing,North Face,Excellent,1.7,8,2946,1,7,49.14
+Books,Graphic Novel,Excellent,3.7,6,1869,1,XS,10.21
+Shoes,Yeezy,Excellent,4.0,12,3255,1,XS,202.2
+Electronics,Dell,Good,0.6,3,267,0,6,92.41
+Electronics,HP,Good,3.2,2,4495,0,6,81.6
+Electronics,Bose,Fair,2.0,2,2427,1,One Size,106.99
+Books,Vintage,Fair,0.3,9,1968,0,10,8.46
+Home & Kitchen,Lodge,Good,1.1,1,1325,0,7,31.48
+Shoes,Reebok,Fair,5.6,3,2332,0,6,20.21
+Clothing,North Face,Excellent,2.9,8,645,0,N/A,56.07
+Clothing,Prada,Excellent,12.4,10,100,1,L,67.83
+Home & Kitchen,KitchenAid,Good,2.6,4,4109,0,12,81.92
+Electronics,Sony,Poor,4.2,4,4921,1,7,49.56
+Clothing,Levi's,Good,2.8,12,2272,0,L,27.37
+Books,Signed Copy,Good,5.4,8,4509,0,7,23.72
+Clothing,Gucci,Good,0.4,9,1968,0,L,110.66
+Bags,Vera Bradley,Excellent,0.9,4,4759,0,XS,47.91
+Electronics,Bose,Good,4.2,12,807,1,6,146.11
+Books,Paperback,Good,1.5,9,3588,1,11,5.43
+Bags,Tory Burch,Excellent,2.2,3,1366,1,11,107.5
+Books,Rare Print,Excellent,2.1,5,2695,0,7,27.73
+Shoes,New Balance,Good,10.5,11,1219,0,One Size,33.46
+Bags,Fossil,Excellent,0.3,8,2893,1,12,85.18
+Electronics,HP,Good,1.0,1,1650,1,XXL,90.28
+Electronics,Apple,Excellent,7.8,5,2704,1,One Size,257.72
+Clothing,Levi's,Excellent,2.7,8,4861,0,10,34.76
+Bags,Longchamp,Good,1.4,1,1922,1,XXL,94.43
+Books,Rare Print,Good,0.6,6,3927,0,L,21.58
+Home & Kitchen,Vitamix,Good,0.9,4,323,0,8,100.91
+Shoes,Vans,Excellent,5.4,3,638,1,XXL,35.89
+Electronics,Samsung,Good,2.9,3,2468,1,10,112.35
+Clothing,Adidas,Like New,1.1,7,4688,1,10,58.39
+Bags,Michael Kors,Excellent,2.8,5,1610,1,S,91.37
+Electronics,Lenovo,Good,0.8,7,2336,1,L,117.83
+Bags,Michael Kors,Excellent,1.1,2,17,0,M,79.29
+Electronics,Bose,Good,5.3,6,2516,0,10,135.19
+Home & Kitchen,Staub,Good,5.8,4,166,1,XL,55.48
+Shoes,Vans,Fair,5.6,12,962,0,S,23.5
+Home & Kitchen,Instant Pot,Good,2.8,9,3639,0,12,26.87
+Clothing,Ralph Lauren,Excellent,3.6,4,1739,1,11,51.15
+Shoes,Converse,Good,4.7,7,1283,0,9,31.6
+Bags,Mansur Gavriel,Like New,1.7,9,898,0,N/A,241.81
+Books,Paperback,Like New,2.2,7,787,0,XL,6.19
+Electronics,Lenovo,Excellent,9.0,8,913,1,9,88.87
+Bags,Louis Vuitton,Fair,2.6,3,854,0,9,203.95
+Clothing,Nike,Good,5.6,7,1132,0,N/A,26.48
+Clothing,Levi's,Excellent,0.2,7,834,0,10,35.02
+Shoes,Puma,Good,7.6,9,2052,1,11,24.23
+Home & Kitchen,IKEA,Excellent,1.3,2,4014,0,L,22.08
+Clothing,H&M,Good,7.2,6,399,1,S,9.36
+Home & Kitchen,Lodge,Excellent,0.5,10,1459,1,One Size,48.21
+Home & Kitchen,IKEA,Good,3.0,2,2680,1,9,15.42
+Books,Ex-Library,Like New,0.6,10,317,0,7,4.7
+Home & Kitchen,IKEA,Excellent,2.2,11,4716,1,One Size,23.14
+Clothing,H&M,Good,1.4,7,4354,0,10,15.67
+Bags,Fossil,Good,6.9,10,4548,0,9,55.33
+Electronics,Dell,Good,3.1,4,1499,0,One Size,68.99
+Shoes,Converse,Excellent,3.2,5,3313,0,8,41.68
+Clothing,Gucci,Good,9.8,9,1158,0,XXL,78.95
+Home & Kitchen,All-Clad,Good,1.4,1,1128,0,L,90.38
+Electronics,Dell,Good,2.4,1,3141,0,11,89.84
+Electronics,Sony,Good,1.7,9,1067,1,6,142.66
+Bags,JanSport,Good,2.0,10,1819,0,9,35.5
+Bags,Fossil,Excellent,1.0,4,461,1,11,73.26
+Home & Kitchen,Dyson,Good,1.4,8,3060,0,9,87.58
+Bags,Mansur Gavriel,Good,7.6,12,3421,1,XS,130.91
+Shoes,Adidas,Like New,1.4,5,4685,0,8,112.83
+Bags,Kate Spade,Good,1.2,9,2620,0,9,101.01
+Books,First Edition,Excellent,1.9,7,969,1,XXL,29.51
+Electronics,Nikon,Good,5.8,10,1619,0,9,105.52
+Shoes,Yeezy,Excellent,5.8,3,2999,0,XL,127.75
+Bags,JanSport,Excellent,4.9,2,3874,0,XS,29.45
+Electronics,JBL,Like New,5.1,1,897,0,XXL,76.41
+Bags,Michael Kors,Excellent,1.8,5,1913,1,7,104.79
+Home & Kitchen,Vitamix,Excellent,1.1,3,505,1,8,113.16
+Books,Hardcover,Like New,1.4,9,1921,0,12,13.83
+Electronics,Bose,Good,3.1,5,3768,1,XL,138.11
+Books,Paperback,Excellent,0.2,7,1652,1,11,6.65
+Electronics,LG,Excellent,1.9,5,3458,1,11,130.87
+Electronics,JBL,Excellent,8.0,1,3967,0,8,60.93
+Home & Kitchen,All-Clad,Fair,3.7,9,1510,1,11,63.3
+Bags,JanSport,Excellent,0.9,10,248,1,One Size,45.13
+Bags,Louis Vuitton,Excellent,6.1,3,2468,1,6,437.21
+Home & Kitchen,Vitamix,Good,9.2,5,483,0,L,62.57
+Shoes,Yeezy,Fair,8.7,1,424,0,S,57.5
+Bags,Louis Vuitton,Excellent,1.4,9,2478,0,11,652.95
+Home & Kitchen,IKEA,Excellent,2.2,8,2606,0,One Size,22.05
+Bags,Louis Vuitton,Fair,4.7,2,1417,1,XS,197.41
+Electronics,Nikon,Good,0.3,4,1011,0,9,103.66
+Books,First Edition,Excellent,20.0,8,4100,1,10,11.28
+Electronics,Lenovo,Like New,4.3,12,4334,0,11,180.35
+Clothing,Nike,Good,1.2,11,2647,0,10,38.96
+Home & Kitchen,All-Clad,Excellent,0.9,4,1883,0,11,88.68
+Shoes,Nike,Good,5.2,3,4525,1,10,80.77
+Electronics,JBL,Excellent,0.4,4,1290,1,M,104.91
+Electronics,Apple,Fair,1.0,3,1701,1,XXL,159.04
+Bags,Michael Kors,Good,0.8,11,4505,1,XS,109.48
+Bags,JanSport,Poor,2.9,11,2804,1,11,14.09
+Shoes,Adidas,Good,11.8,12,3394,0,XS,48.19
+Shoes,Puma,Like New,1.2,5,1356,0,11,39.22
+Home & Kitchen,Instant Pot,Poor,6.9,1,2673,1,6,8.27
+Home & Kitchen,KitchenAid,Good,0.9,6,3690,1,XXL,61.27
+Electronics,Dell,Like New,7.5,1,2424,1,8,114.13
+Electronics,Dell,Poor,1.2,1,1800,0,9,32.75
+Clothing,Gucci,Good,1.9,11,1960,0,XXL,134.74
+Books,Hardcover,Fair,5.8,8,188,1,12,4.5
+Shoes,Nike,Fair,1.8,9,3146,0,9,55.68
+Electronics,Lenovo,Good,4.1,1,2389,1,M,88.67
+Home & Kitchen,Vitamix,Excellent,6.6,10,137,0,XXL,82.13
+Clothing,Prada,Fair,1.6,5,4434,0,L,71.99
+Bags,Coach,Good,4.7,5,4209,0,One Size,85.14
+Books,Paperback,Good,2.5,11,1586,0,7,6.64
+Books,Rare Print,Good,5.2,7,4629,0,8,22.04
+Clothing,Ralph Lauren,Like New,6.9,9,4720,0,L,85.5
+Clothing,Ralph Lauren,Good,3.6,5,3390,1,7,45.95
+Clothing,Adidas,Good,0.7,3,2195,1,10,31.4
+Electronics,HP,Fair,4.4,4,1063,1,One Size,56.08
+Shoes,Skechers,Like New,0.6,2,4141,1,N/A,35.74
+Books,Vintage,Good,6.0,9,3798,0,7,14.21
+Shoes,New Balance,Good,0.2,7,244,0,N/A,49.59
+Electronics,LG,Good,8.5,12,813,0,M,58.24
+Books,Mass Market,Good,1.7,7,3588,0,11,3.91
+Shoes,Vans,Like New,4.3,7,3936,1,11,52.36
+Clothing,Patagonia,Excellent,15.2,2,601,1,8,22.64
+Electronics,Apple,Fair,2.0,8,2205,0,9,198.14
+Electronics,Sony,Like New,1.0,7,1568,0,12,224.32
+Clothing,Gap,Good,3.2,4,4570,0,12,15.75
+Bags,JanSport,Poor,15.4,6,2986,0,12,5.01
+Home & Kitchen,All-Clad,Excellent,5.1,9,4339,1,N/A,101.78
+Electronics,Canon,Good,5.0,3,857,0,XL,98.45
+Books,Signed Copy,Excellent,1.9,6,3363,0,M,34.22
+Home & Kitchen,IKEA,Excellent,4.7,11,3159,0,One Size,22.73
+Books,Vintage,Excellent,8.9,3,1358,1,N/A,13.33
+Bags,Vera Bradley,Good,2.5,8,3753,0,9,42.24
+Home & Kitchen,Cuisinart,Poor,2.1,6,1676,1,N/A,19.38
+Shoes,Adidas,Good,2.8,12,379,0,XS,70.2
+Bags,Louis Vuitton,Good,0.0,8,4120,1,M,508.78
+Shoes,Nike,Excellent,6.1,8,110,0,L,85.6
+Shoes,Timberland,Fair,0.8,3,1060,1,XS,31.42
+Electronics,LG,Like New,1.1,12,4144,0,9,148.25
+Books,Vintage,Like New,3.8,1,1284,0,N/A,16.88
+Home & Kitchen,Le Creuset,Good,2.2,8,1907,0,M,113.46
+Electronics,Apple,Excellent,0.4,5,1231,0,N/A,314.46
+Books,Signed Copy,Fair,4.4,2,4418,0,9,15.86
+Electronics,Sony,Good,2.1,5,2725,0,M,127.75
+Shoes,Nike,Good,6.2,8,4002,0,One Size,59.82
+Clothing,Gucci,Fair,1.8,11,1773,0,XXL,99.15
+Books,Graphic Novel,Like New,1.6,9,989,1,7,13.06
+Shoes,Converse,Poor,4.4,11,2607,0,10,12.07
+Home & Kitchen,Roomba,Good,2.5,6,2679,1,N/A,55.4
+Electronics,Asus,Excellent,2.2,6,3030,0,9,76.73
+Electronics,Samsung,Excellent,0.3,7,1901,1,One Size,202.2
+Shoes,Puma,Good,0.3,10,3623,1,11,27.23
+Home & Kitchen,Instant Pot,Excellent,0.5,12,1499,0,N/A,44.6
+Shoes,Yeezy,Fair,5.7,12,1055,1,8,85.35
+Electronics,Apple,Fair,8.7,11,4730,1,L,151.6
+Home & Kitchen,Instant Pot,Like New,2.1,10,1461,1,11,66.55
+Shoes,Dr. Martens,Excellent,0.3,6,2109,1,XXL,72.15
+Electronics,Canon,Good,1.7,6,1712,0,12,138.17
+Bags,Vera Bradley,Excellent,5.6,8,2690,1,6,51.11
+Bags,Mansur Gavriel,Excellent,0.0,2,1039,1,11,252.19
+Clothing,Prada,Excellent,2.3,12,782,1,One Size,179.32
+Shoes,Yeezy,Fair,2.8,11,2724,1,11,98.04
+Shoes,Adidas,Excellent,3.5,8,4222,1,XS,75.54
+Clothing,Levi's,Good,5.6,6,1160,0,L,16.18
+Books,Textbook,Fair,0.3,9,1716,1,M,9.09
+Books,Rare Print,Poor,6.1,2,4661,1,9,6.35
+Clothing,Gap,Excellent,0.3,6,4911,1,XL,25.86
+Clothing,H&M,Like New,2.2,7,3606,0,N/A,18.46
+Clothing,Ralph Lauren,Like New,2.4,7,922,0,XXL,65.26
+Shoes,Puma,Good,5.6,8,4139,0,9,27.93
+Clothing,Levi's,Excellent,2.0,9,2321,0,M,37.99
+Bags,Kate Spade,Fair,8.5,6,4906,1,11,58.14
+Home & Kitchen,KitchenAid,Excellent,6.5,10,4349,1,M,91.86
+Home & Kitchen,KitchenAid,Good,0.4,7,1393,0,One Size,76.98
+Bags,Vera Bradley,Fair,4.6,5,321,1,10,20.62
+Bags,Longchamp,Excellent,3.5,6,2696,0,12,110.13
+Electronics,Asus,Excellent,2.9,10,2371,1,N/A,102.92
+Bags,Tory Burch,Fair,0.6,10,2699,0,6,83.82
+Electronics,Canon,Excellent,1.2,8,3927,1,10,200.32
